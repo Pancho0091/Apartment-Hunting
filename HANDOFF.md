@@ -1,0 +1,35 @@
+# Handoff — Dec 18, 2026
+
+State of the apartment search when this work moved from a claude.ai chat to Claude Code.
+
+## Deadlines
+- **Dec 30, 2026:** written 30-day notice to The Jayne, signed by all leaseholders (renewal offer lapsed Nov 13).
+- **Jan 29, 2027:** lease ends.
+
+## Requirements (current)
+Cats allowed (non-negotiable), in-unit washer AND dryer, enclosed 1BR, 700+ sq ft, parking, ≤ $2,300/mo all-in
+after specials, not income- or age-restricted. AC and dishwasher dropped. Areas: LA proper, Long Beach, Signal Hill,
+Orange County — not the San Fernando or San Gabriel valleys.
+
+## Where things are
+- This repo, branch `dec-2026-merge` (PR #6 into `main`): app + data with the December sweeps merged.
+  Rebuild: `python3 -I scripts/build_data.py data/research && python3 -I scripts/build_html.py`;
+  check: `PW=$(npm root -g)/playwright/index.mjs node scripts/check.mjs /tmp/shots`.
+- `data/research/dec2026/`: 50 vetted candidates, 80 ruled-out buildings, raw sweep / due-diligence / red-team files.
+- claude.ai artifacts (snapshots, not synced with the repo): "Apartment Search 2027" dashboard and
+  "Apartment Search 2027 app" (this app as of Dec 18).
+- A standalone summary page was saved to the Desktop (OneDrive) as `Apartment-Search-2027.html` — not this app.
+
+## Top picks (Dec 15; every one still needs a phone check)
+Rosemont Heights #204 (Echo Park), 3430 11th Ave front (West Adams), Lyman Place 1118-A (East Hollywood),
+Avant C217 (South Park), The Hamilton #304 (Boyle Heights — apply only via the official portal),
+1809 S Manhattan #6, 406 S St Andrews #2, Kingsley Diplomat #1D, 201 S Alexandria #202 (Koreatown),
+La Pat Apartments #17 (Westminster). Rosemont and Lyman are managed by North Oak (BBB F) — get terms in writing.
+
+## Open items
+- Merge PR #6.
+- Most listings have "enclosed bedroom" unconfirmed; new Dec listings sit at their neighborhood's center on the map.
+- Not yet covered: Reddit, Facebook Marketplace, HotPads/Trulia/Realtor.com (blocked to automated reads) —
+  needs a browser pass.
+- Offered but not done: notice letter to The Jayne and leasing-office inquiry emails as Gmail drafts.
+- The repo is public: keep income and other personal details out of committed files.
