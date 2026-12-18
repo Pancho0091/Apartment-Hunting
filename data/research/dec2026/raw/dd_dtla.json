@@ -1,0 +1,1222 @@
+{
+ "checked_date": "2026-12-15",
+ "region": "Downtown LA",
+ "method_notes": "Reddit returned no hits via WebSearch and reddit.com blocked direct fetches. Yelp and Google review pages were not accessible. LucidRents loaded only for Glo. Crime counts were computed from LAPD's official NIBRS open dataset (radius 0.25 mi, 12 months to Nov 30 2026) using OpenStreetMap geocodes. LAHD property-activity reports need an APN and were not pulled.",
+ "crime_counts_0p25mi_12mo": {
+  "Avant": {
+   "MV theft": 51,
+   "Theft from MV": 42,
+   "MV parts": 8,
+   "Robbery": 28,
+   "Agg assault": 43,
+   "Burglary": 17,
+   "Other larceny(23H)": 63,
+   "Theft from bldg(23D)": 2,
+   "all": 528,
+   "person": 221,
+   "shot": 3,
+   "veh_crime_in_parking_garage_lot": 33,
+   "same_block_all": 3,
+   "same_block_top": [
+    [
+     "594(B)(1) - PC - F - Vandalism ($400 Or ",
+     2
+    ],
+    [
+     "484(A) - PC - M - Petty Theft - All Othe",
+     1
+    ]
+   ],
+   "same_block_premises": [
+    [
+     "Commercial / Office Building / Other Commerical",
+     1
+    ],
+    [
+     "Parking underground/building",
+     1
+    ],
+    [
+     "Convention Center",
+     1
+    ]
+   ]
+  },
+  "Glo": {
+   "MV theft": 48,
+   "Theft from MV": 110,
+   "MV parts": 18,
+   "Robbery": 29,
+   "Agg assault": 88,
+   "Burglary": 34,
+   "Other larceny(23H)": 92,
+   "Theft from bldg(23D)": 4,
+   "all": 845,
+   "person": 360,
+   "shot": 6,
+   "veh_crime_in_parking_garage_lot": 71,
+   "same_block_all": 32,
+   "same_block_top": [
+    [
+     "594(B)(1) - PC - F - Vandalism ($400 Or ",
+     3
+    ],
+    [
+     "459 - PC - F - BFMV- Burglary From Motor",
+     3
+    ],
+    [
+     "243(A) - PC - M - Battery On Person - Si",
+     2
+    ],
+    [
+     "459 - PC - F - Burglary - Non-Residentia",
+     2
+    ]
+   ],
+   "same_block_premises": [
+    [
+     "Apartment/Condominium/Townhouse",
+     11
+    ],
+    [
+     "Street/Parkway",
+     6
+    ],
+    [
+     "Sidewalk",
+     3
+    ],
+    [
+     "Parking Lot / Garage / Drop Lot",
+     3
+    ]
+   ]
+  },
+  "One Santa Fe": {
+   "MV theft": 20,
+   "Theft from MV": 114,
+   "MV parts": 3,
+   "Robbery": 2,
+   "Agg assault": 5,
+   "Burglary": 13,
+   "Other larceny(23H)": 36,
+   "Theft from bldg(23D)": 2,
+   "all": 298,
+   "person": 47,
+   "shot": 0,
+   "veh_crime_in_parking_garage_lot": 55,
+   "same_block_all": 29,
+   "same_block_top": [
+    [
+     "594(B)(1) - PC - F - Vandalism ($400 Or ",
+     10
+    ],
+    [
+     "459 - PC - F - BFMV- Burglary From Motor",
+     7
+    ],
+    [
+     "487(D)(1) - PC - F - Grand Theft Auto - ",
+     3
+    ],
+    [
+     "602(O) - PC - M - Trespass - Refuse To L",
+     1
+    ]
+   ],
+   "same_block_premises": [
+    [
+     "Street/Parkway",
+     4
+    ],
+    [
+     "Apartment/Condominium/Townhouse",
+     4
+    ],
+    [
+     "Parking underground/building",
+     4
+    ],
+    [
+     "Train Depot/Terminal other than MTA",
+     3
+    ]
+   ]
+  },
+  "South Park by Windsor": {
+   "MV theft": 89,
+   "Theft from MV": 275,
+   "MV parts": 13,
+   "Robbery": 54,
+   "Agg assault": 82,
+   "Burglary": 30,
+   "Other larceny(23H)": 144,
+   "Theft from bldg(23D)": 4,
+   "all": 1309,
+   "person": 366,
+   "shot": 3,
+   "veh_crime_in_parking_garage_lot": 215,
+   "same_block_all": 0,
+   "same_block_top": [],
+   "same_block_premises": []
+  },
+  "Pegasus": {
+   "MV theft": 70,
+   "Theft from MV": 190,
+   "MV parts": 11,
+   "Robbery": 77,
+   "Agg assault": 103,
+   "Burglary": 26,
+   "Other larceny(23H)": 257,
+   "Theft from bldg(23D)": 4,
+   "all": 2293,
+   "person": 666,
+   "shot": 0,
+   "veh_crime_in_parking_garage_lot": 157,
+   "same_block_all": 43,
+   "same_block_top": [
+    [
+     "487(C) - PC - F - Grand Theft From Perso",
+     8
+    ],
+    [
+     "487(A) - PC - F - Grand Theft - 23H",
+     3
+    ],
+    [
+     "594(B)(1) - PC - F - Vandalism ($400 Or ",
+     3
+    ],
+    [
+     "978.5 - PC - M - Bench Warrant/Failure T",
+     2
+    ]
+   ],
+   "same_block_premises": [
+    [
+     "Street/Parkway",
+     10
+    ],
+    [
+     "Bar, Cocktail Lounge, Restaurant",
+     7
+    ],
+    [
+     "Night Club (open evenings only)",
+     5
+    ],
+    [
+     "MTA B Red Line -7th and Metro Center",
+     4
+    ]
+   ]
+  },
+  "Eleven Eleven Wilshire": {
+   "MV theft": 59,
+   "Theft from MV": 102,
+   "MV parts": 20,
+   "Robbery": 35,
+   "Agg assault": 105,
+   "Burglary": 33,
+   "Other larceny(23H)": 86,
+   "Theft from bldg(23D)": 4,
+   "all": 888,
+   "person": 396,
+   "shot": 5,
+   "veh_crime_in_parking_garage_lot": 75,
+   "same_block_all": 32,
+   "same_block_top": [
+    [
+     "594(B)(1) - PC - F - Vandalism ($400 Or ",
+     3
+    ],
+    [
+     "459 - PC - F - BFMV- Burglary From Motor",
+     3
+    ],
+    [
+     "243(A) - PC - M - Battery On Person - Si",
+     2
+    ],
+    [
+     "459 - PC - F - Burglary - Non-Residentia",
+     2
+    ]
+   ],
+   "same_block_premises": [
+    [
+     "Apartment/Condominium/Townhouse",
+     11
+    ],
+    [
+     "Street/Parkway",
+     6
+    ],
+    [
+     "Sidewalk",
+     3
+    ],
+    [
+     "Parking Lot / Garage / Drop Lot",
+     3
+    ]
+   ]
+  },
+  "Wilshire Valencia": {
+   "MV theft": 50,
+   "Theft from MV": 49,
+   "MV parts": 11,
+   "Robbery": 59,
+   "Agg assault": 92,
+   "Burglary": 16,
+   "Other larceny(23H)": 67,
+   "Theft from bldg(23D)": 3,
+   "all": 1046,
+   "person": 393,
+   "shot": 3,
+   "veh_crime_in_parking_garage_lot": 24,
+   "same_block_all": 33,
+   "same_block_top": [
+    [
+     "487(D)(1) - PC - F - Grand Theft Auto - ",
+     4
+    ],
+    [
+     "459 - PC - F - BFMV- Burglary From Motor",
+     4
+    ],
+    [
+     "243(A) - PC - M - Battery On Person - Si",
+     3
+    ],
+    [
+     "594(B)(1) - PC - F - Vandalism ($400 Or ",
+     3
+    ]
+   ],
+   "same_block_premises": [
+    [
+     "Street/Parkway",
+     9
+    ],
+    [
+     "Apartment/Condominium/Townhouse",
+     8
+    ],
+    [
+     "Parking Lot / Garage / Drop Lot",
+     6
+    ],
+    [
+     "Sidewalk",
+     3
+    ]
+   ]
+  },
+  "South Park Lofts": {
+   "MV theft": 99,
+   "Theft from MV": 319,
+   "MV parts": 15,
+   "Robbery": 85,
+   "Agg assault": 116,
+   "Burglary": 30,
+   "Other larceny(23H)": 222,
+   "Theft from bldg(23D)": 7,
+   "all": 1773,
+   "person": 521,
+   "shot": 2,
+   "veh_crime_in_parking_garage_lot": 259,
+   "same_block_all": 0,
+   "same_block_top": [],
+   "same_block_premises": []
+  },
+  "Trademark": {
+   "MV theft": 42,
+   "Theft from MV": 133,
+   "MV parts": 3,
+   "Robbery": 43,
+   "Agg assault": 103,
+   "Burglary": 21,
+   "Other larceny(23H)": 171,
+   "Theft from bldg(23D)": 4,
+   "all": 1292,
+   "person": 463,
+   "shot": 0,
+   "veh_crime_in_parking_garage_lot": 87,
+   "same_block_all": 0,
+   "same_block_top": [],
+   "same_block_premises": []
+  },
+  "1400 FIG": {
+   "MV theft": 55,
+   "Theft from MV": 70,
+   "MV parts": 9,
+   "Robbery": 29,
+   "Agg assault": 56,
+   "Burglary": 17,
+   "Other larceny(23H)": 120,
+   "Theft from bldg(23D)": 2,
+   "all": 735,
+   "person": 296,
+   "shot": 3,
+   "veh_crime_in_parking_garage_lot": 66,
+   "same_block_all": 20,
+   "same_block_top": [
+    [
+     "530.5(A) - PC - F - Identity Theft - 26F",
+     4
+    ],
+    [
+     "487(A) - PC - F - Grand Theft - 23H",
+     3
+    ],
+    [
+     "484(A) - PC - M - Petty Theft - All Othe",
+     3
+    ],
+    [
+     "602(M) - PC - M - Trespass - Occupy Prop",
+     1
+    ]
+   ],
+   "same_block_premises": [
+    [
+     "Apartment/Condominium/Townhouse",
+     9
+    ],
+    [
+     "Victim's Residence",
+     2
+    ],
+    [
+     "Residence / Home / Driveway",
+     2
+    ],
+    [
+     "Alley",
+     1
+    ]
+   ]
+  },
+  "WREN": {
+   "MV theft": 83,
+   "Theft from MV": 162,
+   "MV parts": 11,
+   "Robbery": 26,
+   "Agg assault": 46,
+   "Burglary": 35,
+   "Other larceny(23H)": 87,
+   "Theft from bldg(23D)": 3,
+   "all": 784,
+   "person": 219,
+   "shot": 2,
+   "veh_crime_in_parking_garage_lot": 79,
+   "same_block_all": 21,
+   "same_block_top": [
+    [
+     "459 - PC - F - BFMV- Burglary From Motor",
+     4
+    ],
+    [
+     "243(A) - PC - M - Battery On Person - Si",
+     2
+    ],
+    [
+     "594(B)(1) - PC - F - Vandalism ($400 Or ",
+     2
+    ],
+    [
+     "487(D)(1) - PC - F - Grand Theft Auto - ",
+     2
+    ]
+   ],
+   "same_block_premises": [
+    [
+     "Street/Parkway",
+     14
+    ],
+    [
+     "Sidewalk",
+     3
+    ],
+    [
+     "Commercial / Office Building / Other Commerical",
+     2
+    ],
+    [
+     "Other Business",
+     1
+    ]
+   ]
+  }
+ },
+ "buildings": [
+  {
+   "name": "Avant",
+   "address": "1420 S Figueroa St, Los Angeles, CA 90015",
+   "management_company": "Essex Property Trust (Essex Apartment Homes)",
+   "reviews": {
+    "summary": "Ratings are few and split: Apartments.com shows 1.4/5 from 7 reviews (6 one-star, 1 four-star) but no review text is visible, while VeryApt shows 8.6/10 from 5 (mostly 2020-2023 student reviews). No 2025-2026 review text was found. Yelp and Google could not be checked.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "1.4/5",
+      "count": 7,
+      "date_range": "undated (text hidden)"
+     },
+     {
+      "source": "ApartmentFinder",
+      "rating": "no average shown",
+      "count": 7,
+      "date_range": "n/a"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "8.6/10",
+      "count": 5,
+      "date_range": "Jan 2020 - Oct 2023"
+     }
+    ],
+    "top_complaints": [
+     "Package theft: 'packages sometimes get stolen' and the reviewer warned heavy online shoppers (VeryApt, Oct 4 2023)",
+     "Soundproofing 'good but not perfect' (VeryApt, Oct 2023)",
+     "Apartments.com's 1.4/5 shows unhappy residents, but the reasons cannot be read"
+    ],
+    "top_praise": [
+     "'good security' in the unit and building (VeryApt, Oct 2023)",
+     "Controlled access, key-fob entry, courtesy/night patrol, smart locks (Essex amenities page)",
+     "Shared workspace and conference room (good for WFH)"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "Essex is a large public REIT. No lawsuits or LAHD cases specific to this building were found. Essex is not on the RealPage settling-defendants list ClassAction.org published, and its status in that litigation was not verified. The building opened in 2014, so it is likely exempt from the RSO (post-1978) and covered by state AB 1482 only once it is 15+ years old (unverified). An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 528 offenses, of which 221 crimes against persons. Theft from vehicle 42, vehicle theft 51, vehicle crimes coded at parking lots or garages 33, robbery 28, aggravated assault 43, burglary 17, other larceny (incl. porch/package-type theft) 63, shooting victims 3. This is the 2nd-lowest total of the 11 DTLA addresses checked. Person crimes and robberies are moderate, and garage/lot vehicle crime is among the lowest in the set (33). The block sits by LA Live and the Convention Center, so event-night crowds and traffic are expected. No news reports of incidents at 1420 S Figueroa were found. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "PACKAGE THEFT (extra check): one resident review (VeryApt, Oct 2023) reports packages 'sometimes get stolen'. Essex's amenities page lists no package lockers or concierge, and a JLL retail floor plan shows only a 'mail/package room'. Ask whether there are Luxer/Amazon lockers and how the room is secured. This is the main risk for a heavy Amazon user.",
+    "Apartments.com renter rating is 1.4/5 (7 reviews) with no readable text, so the reasons are unknown",
+    "Parking: assigned garage $150/mo ($195 EV)",
+    "Cat: $500 deposit, $50/mo per cat",
+    "Noise: Soundscore 64/100 (busy traffic), Figueroa/Pico corridor plus LA Live/Convention Center events",
+    "Unit C217 is available now, so the January start date must be negotiated"
+   ],
+   "requirement_recheck": "Cats allowed (up to 2, $500 deposit, $50/mo cat, spayed/neutered) per Apartments.com and ApartmentFinder. In-home W/D per the Essex site. No contradictions.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No serious legal or safety flags and crime is mid-to-low for DTLA, but one resident review reports package theft and no locker system is documented, which matters for a heavy Amazon user.",
+   "sources": [
+    {
+     "title": "VeryApt reviews - Avant",
+     "url": "https://www.veryapt.com/ApartmentReview-a15998-avant-los-angeles"
+    },
+    {
+     "title": "Apartments.com - Avant",
+     "url": "https://www.apartments.com/avant-los-angeles-ca/dzvg37h"
+    },
+    {
+     "title": "Essex - Avant amenities (parking $150)",
+     "url": "https://www.essexapartmenthomes.com/apartments/los-angeles/avant/amenities"
+    },
+    {
+     "title": "ApartmentFinder - Avant",
+     "url": "https://www.apartmentfinder.com/California/Los-Angeles-Apartments/Avant-Apartments"
+    },
+    {
+     "title": "JLL retail brochure (shows mail/package room)",
+     "url": "https://res.cloudinary.com/jll-global-sandbox/image/upload/v1740699907/MyListing/public/prod/v7odgr85den0hqevwzyx.pdf"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Glo",
+   "address": "1050 Wilshire Blvd, Los Angeles, CA 90017",
+   "management_company": "Equity Residential per Equity's site and HotPads. Apartments.com now shows a Vivmark Residential logo, so management may have changed; confirm.",
+   "reviews": {
+    "summary": "The signals conflict. Equity's own testimonial page shows 4.1/5 from 1,353 resident testimonials, which is a curated sample (latest Jan 2026, almost all positive). LucidRents, an aggregator of uncertain reliability, gives a 'D' (2.3/10) with recent complaints about unresponsive management, roaches, lost packages and dirty elevators. VeryApt shows 6.9/10 from 7 reviews (2016-2021).",
+    "ratings": [
+     {
+      "source": "Equity Residential testimonials (curated)",
+      "rating": "4.1/5",
+      "count": 1353,
+      "date_range": "2018 - Jan 2026"
+     },
+     {
+      "source": "LucidRents (low-reliability aggregator)",
+      "rating": "2.3/10 (D)",
+      "count": "10 or 67 (page inconsistent)",
+      "date_range": "Dec 2025 - ~late 2026 (relative dates)"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "6.9/10",
+      "count": 7,
+      "date_range": "2016 - Nov 2021"
+     }
+    ],
+    "top_complaints": [
+     "LucidRents: front desk 'loses packages'; roaches reported by two reviewers (~mid-2026)",
+     "LucidRents: emergency maintenance ignored, staff 'totally incompetent' (~2026), dog waste in elevators",
+     "Equity sample: fixes 'not usually long term solutions' (Dec 29 2025)",
+     "VeryApt: 'Shoddy appliances in unit', no guest parking (Nov 2021); elevators and parking 'a bit annoying' (Oct 2019)"
+    ],
+    "top_praise": [
+     "Equity sample: staff 'very helpful' and concerns resolved efficiently (Jan 2026)",
+     "Evening security guard and front desk; staff help with packages (older Equity testimonials)",
+     "Walkable to Metro (7th/Metro) and restaurants; pool with skyline view"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "Equity Residential is a settling defendant in the RealPage antitrust class action. The management company is among 37 settling defendants in the federal RealPage rent-pricing antitrust class action (In re RealPage). Settlements total $359.9M, preliminarily approved Nov 2025 and May 2026, with a claim deadline of Jan 29 2027 for renters Oct 2018 to Nov 2025. These are settlements, not findings of liability, and they are company-wide, not specific to this building. No building-specific lawsuits, LAHD cases or major news incidents were found for 1050 Wilshire. Built ~2008, likely not RSO (unverified). An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search. LucidRents includes one allegation of harassment by management; this is an unverified review, not a case.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 845 offenses, of which 360 crimes against persons. Theft from vehicle 110, vehicle theft 48, vehicle crimes coded at parking lots or garages 71, robbery 29, aggravated assault 88, burglary 34, other larceny (incl. porch/package-type theft) 92, shooting victims 6. Shares a block with 1111 Wilshire. Aggravated assaults (88) are high for the set, and there were 6 shooting victims within 0.25 mi, the most in the set. The nearest same-block reports were mostly apartment-premise incidents and vehicle break-ins. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "Possible management change (Equity to Vivmark) means policies and fees could change at lease signing",
+    "Aggregator reviews mention lost packages, roaches and elevator cleanliness. Building-level 2025-26 reviews outside Equity's curated page are thin and of uncertain reliability.",
+    "Parking price not confirmed (underground garage); no guest parking",
+    "Cat: $500 deposit, $45/mo (HotPads)"
+   ],
+   "requirement_recheck": "Cats OK (up to 3, $500 deposit, $45/mo) per HotPads. Unit A-409 shows in-unit W/D in prior data. Apartments.com listed no Glo pet policy. No contradictions.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No legal or major safety incidents, but the review picture conflicts (curated positives versus aggregator complaints about packages, pests and maintenance) and management may have changed.",
+   "sources": [
+    {
+     "title": "Equity Residential - Glo reviews",
+     "url": "https://equityapartments.com/los-angeles/mid-city-west/glo-apartments-reviews"
+    },
+    {
+     "title": "LucidRents - 1050 Wilshire",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/downtown/1050-wilshire-blvd"
+    },
+    {
+     "title": "VeryApt - Glo",
+     "url": "https://veryapt.com/ApartmentReview-a2569-glo-los-angeles"
+    },
+    {
+     "title": "Apartments.com - Glo",
+     "url": "https://www.apartments.com/glo-los-angeles-ca/g9l29py/"
+    },
+    {
+     "title": "ClassAction.org: $359.9M RealPage settlements (settling defendants list)",
+     "url": "https://www.classaction.org/news/359.9m+-realpage-settlements-partially-resolve-class-action-litigation-over-alleged-price-fixing-conspiracy-for-rental-propert"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "One Santa Fe",
+   "address": "300 S Santa Fe Ave, Los Angeles, CA 90013",
+   "management_company": "Berkshire Communities / Berkshire Residential Investments. Berkshire sold the property in 2020 to an unnamed Canadian institutional investor and still manages it.",
+   "reviews": {
+    "summary": "Ratings are middling. RentCafe shows 3.5/5 from 14 reviews (maintenance and staff 4.5, amenities 3.0). Apartments.com shows 2.7/5 from 7 (3 five-star, 4 one-star) with no readable text. VeryApt has no reviews.",
+    "ratings": [
+     {
+      "source": "RentCafe",
+      "rating": "3.5/5",
+      "count": 14,
+      "date_range": "undated"
+     },
+     {
+      "source": "Apartments.com",
+      "rating": "2.7/5",
+      "count": 7,
+      "date_range": "undated"
+     }
+    ],
+    "top_complaints": [
+     "No guest parking (RentCafe review)",
+     "Amenities rated lowest (3.0/5 on RentCafe)",
+     "Apartments.com shows 4 one-star reviews, but their text is hidden"
+    ],
+    "top_praise": [
+     "Maintenance and staff rated 4.5/5 (RentCafe)",
+     "Award-winning Michael Maltzan building in the Arts District, walkable to Arts District cafes"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "No lawsuits, code cases or news incidents specific to One Santa Fe were found. (A 2019 Real Deal story about an artist collective suing a developer concerns a different Santa Fe-area building, not this one.) Berkshire was not on the RealPage settlement list ClassAction.org published, and its status was not verified. Built 2014, likely not RSO. An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 298 offenses, of which 47 crimes against persons. Theft from vehicle 114, vehicle theft 20, vehicle crimes coded at parking lots or garages 55, robbery 2, aggravated assault 5, burglary 13, other larceny (incl. porch/package-type theft) 36, shooting victims 0. This is the LOWEST total and the lowest person-crime count (47) of the 11 DTLA addresses. The main local issue is car break-ins: 114 thefts from vehicles, with 55 vehicle crimes at lots or garages, including 4 coded in underground/building parking at this location's block. Robbery (2) and aggravated assault (5) are very low. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "MARKET-RATE CHECK (extra): unit 1-3-687 appears on RentCafe's market-rate 'One Santa Fe' listing with a real unit number and a market price ($2,281+, 713 sf, available now). Affordable units are marketed on a separate 'One Santa Fe Affordable' page as 'Aff' plans with 'Income Limits Apply', 'Ask for pricing' and placeholder unit IDs (WAIT0/1/2). So 1-3-687 is very likely market-rate (medium-high confidence); confirm in writing at application.",
+    "Mandatory monthly fees per Apartments.com (Oct 2026 copy): trash $35 + utility billing $5.40 + LA government fee $2.83, about $43/mo, which puts the total near $2,324 before parking and pet rent",
+    "Required renters insurance with $300k liability",
+    "Pet: $500 one-time fee (RentCafe) or $500 deposit (Apartments.com), $50/mo, $30/yr pet screening",
+    "Parking price not published",
+    "Noise: the building sits beside the LA River rail corridor and Arts District nightlife (verify train noise on a tour)",
+    "Car break-ins are the dominant nearby crime: don't leave items in the car"
+   ],
+   "requirement_recheck": "Cats OK (max 2, $50/mo). In-home W/D confirmed on Apartments.com. Market-rate status is very likely but should be confirmed.",
+   "dd_verdict": "green",
+   "dd_reason": "It has the lowest violent and person crime of the DTLA set, no legal flags, and unit 1-3-687 is listed as a market-rate unit separately from the affordable program; mandatory fees (~$43/mo) push the real total slightly over $2,300.",
+   "sources": [
+    {
+     "title": "RentCafe - One Santa Fe (market-rate)",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/one-santa-fe-residential/default.aspx"
+    },
+    {
+     "title": "RentCafe - One Santa Fe Affordable",
+     "url": "https://www.rentcafe.com/housing/ca/los-angeles/one-santa-fe-affordable/default.aspx"
+    },
+    {
+     "title": "Apartments.com - One Santa Fe (fees)",
+     "url": "https://www.apartments.com/one-santa-fe-los-angeles-ca/4q9v7cl"
+    },
+    {
+     "title": "ConnectCRE - Berkshire divests One Santa Fe (2020)",
+     "url": "https://www.connectcre.com/stories/berkshire-residential-divests-one-santa-fe-in-dtla-arts-district/"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "South Park by Windsor",
+   "address": "939 S Hill St, Los Angeles, CA 90015",
+   "management_company": "Windsor Communities (GID)",
+   "reviews": {
+    "summary": "No building-level review text was obtained. LucidRents (93 reviews) failed to load. RentCafe shows a 4.0/5 'company rating' from 437 reviews, which likely covers all Windsor properties. Windsor's own site shows 3.9/5.",
+    "ratings": [
+     {
+      "source": "Windsor site",
+      "rating": "3.9/5",
+      "count": "not shown",
+      "date_range": "n/a"
+     },
+     {
+      "source": "RentCafe (likely company-wide)",
+      "rating": "4.0/5",
+      "count": 437,
+      "date_range": "n/a"
+     }
+    ],
+    "top_complaints": [
+     "No building-specific complaints were retrievable (LucidRents fetch failed)"
+    ],
+    "top_praise": [
+     "Category scores of 4.5 for maintenance, staff, location and amenities (RentCafe, company-level)",
+     "Private-access subterranean parking, EV charging"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "Windsor Property Management Co. is a settling defendant in the RealPage antitrust class action. The management company is among 37 settling defendants in the federal RealPage rent-pricing antitrust class action (In re RealPage). Settlements total $359.9M, preliminarily approved Nov 2025 and May 2026, with a claim deadline of Jan 29 2027 for renters Oct 2018 to Nov 2025. These are settlements, not findings of liability, and they are company-wide, not specific to this building. No building-specific lawsuits or news incidents were found. Built ~2013, likely not RSO. An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 1309 offenses, of which 366 crimes against persons. Theft from vehicle 275, vehicle theft 89, vehicle crimes coded at parking lots or garages 215, robbery 54, aggravated assault 82, burglary 30, other larceny (incl. porch/package-type theft) 144, shooting victims 3. CAR CRIME IS THE ISSUE HERE: 275 thefts from vehicles and 215 vehicle crimes coded at parking lots or garages within 0.25 mi, 2nd-highest in the set. Robbery (54) and aggravated assault (82) are mid-to-high. The Hill/Olympic area is busy with nightlife on weekends. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "Very high nearby car break-in and garage/lot vehicle crime: ask about garage access control and any recent break-ins",
+    "Pet rent $75/mo per pet, the highest in the DTLA set; no deposit listed",
+    "Unit 412 is available now ($2,275). Unit 309 (Jan 6) is $2,319, over the cap.",
+    "No package-locker system is documented on the Windsor or RentCafe pages; ask"
+   ],
+   "requirement_recheck": "Cats OK (up to 2, under 100 lb) per Windsor and RentCafe. In-unit W/D per prior data. No contradictions.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No building-specific legal or safety incidents, but building-level reviews couldn't be read and the surrounding blocks have some of the highest garage/car break-in counts in the set.",
+   "sources": [
+    {
+     "title": "RentCafe - South Park by Windsor",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/south-park-by-windsor/default.aspx"
+    },
+    {
+     "title": "Windsor - South Park by Windsor",
+     "url": "https://www.windsorcommunities.com/properties/south-park-by-windsor/"
+    },
+    {
+     "title": "ClassAction.org: $359.9M RealPage settlements (settling defendants list)",
+     "url": "https://www.classaction.org/news/359.9m+-realpage-settlements-partially-resolve-class-action-litigation-over-alleged-price-fixing-conspiracy-for-rental-propert"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Pegasus",
+   "address": "612 S Flower St, Los Angeles, CA 90017",
+   "management_company": "Equity Residential per HotPads and Equity's site. Apartments.com (current) lists Vivmark Residential, so management may have changed; confirm.",
+   "reviews": {
+    "summary": "Equity's curated testimonial page shows 4.2/5 (~250 entries, latest Mar 2026) praising the front desk, security guard and package handling. Apartments.com shows 2.2/5 from 5 reviews (2 four-star, 3 one-star; the manager replied to at least one) with no text visible.",
+    "ratings": [
+     {
+      "source": "Equity Residential testimonials (curated)",
+      "rating": "4.2/5",
+      "count": "~250 shown",
+      "date_range": "2011 - Mar 2026"
+     },
+     {
+      "source": "Apartments.com",
+      "rating": "2.2/5",
+      "count": 5,
+      "date_range": "undated"
+     }
+    ],
+    "top_complaints": [
+     "Unit over 'an annoyingly noisy machinery courtyard' (Jul 2023)",
+     "'There were some issues here in Pegasus too' (Aug 2025)",
+     "Conflicting leasing info on parking (2017)"
+    ],
+    "top_praise": [
+     "'Any service requests... resolved quickly' (Mar 2026)",
+     "24-hour attended front desk/doorman; packages 'handled with the most care' (2020)",
+     "Rooftop pool; historic 1949 Mobil building converted to apartments in 2003"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "Equity Residential is a settling defendant in the RealPage antitrust class action. The management company is among 37 settling defendants in the federal RealPage rent-pricing antitrust class action (In re RealPage). Settlements total $359.9M, preliminarily approved Nov 2025 and May 2026, with a claim deadline of Jan 29 2027 for renters Oct 2018 to Nov 2025. These are settlements, not findings of liability, and they are company-wide, not specific to this building. No building-specific lawsuits or code cases were found. A Jan 2026 Matthews brochure markets two ground-floor restaurant suites for lease (not a building sale). An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 2293 offenses, of which 666 crimes against persons. Theft from vehicle 190, vehicle theft 70, vehicle crimes coded at parking lots or garages 157, robbery 77, aggravated assault 103, burglary 26, other larceny (incl. porch/package-type theft) 257, shooting victims 0. This is the HIGHEST count of the 11 addresses (2,293 offenses, 666 person crimes, 77 robberies) because the building is a block from 7th St/Metro Center and the Financial District nightlife strip. Same-block reports are dominated by grand theft from person, bar/nightclub incidents and the Metro station. There are no shooting victims within 0.25 mi. A 24-hour front desk mitigates building-entry risk. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "BEDROOM (extra check): the floor-plan image for unit 1-1201 (Zillow listing thumbnail) shows the bedroom separated from the living room by a wide opening closed with bi-fold doors, not a solid wall with a standard door. It has its own walls and closet and can be closed off, but privacy and sound isolation will be weaker than a conventional 1BR. Treat it as a conditional pass and see it in person.",
+    "IN-UNIT W/D VARIES BY UNIT: Equity's site lists many Pegasus 1BRs without in-unit W/D. The 1-1201 floor plan does show a W/D closet off the bath, but confirm in the lease.",
+    "Management in transition (Equity or Vivmark?)",
+    "Highest street crime and foot traffic in the set (7th/Metro), plus courtyard machinery noise in some units",
+    "Parking price unpublished (underground garage; Equity copy says to use the Wilshire structure during move-in)"
+   ],
+   "requirement_recheck": "Cats OK (up to 3, $500 deposit, $45/mo). W/D: unit-specific, and 1-1201 shows W/D in its plan. Bedroom is enclosed only by bi-fold doors (borderline for 'true 1BR').",
+   "dd_verdict": "yellow",
+   "dd_reason": "The floor plan shows the bedroom closed off by wide bi-fold doors rather than a real wall and door, and the block has the highest crime and foot-traffic counts in the set, offset by a 24-hour front desk and good package handling.",
+   "sources": [
+    {
+     "title": "Unit 1-1201 floor-plan image (Zillow)",
+     "url": "https://photos.zillowstatic.com/fp/190da4b5757f5d851a448bc214936a77-o_a.jpg"
+    },
+    {
+     "title": "Zillow - Pegasus",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/pegasus/5XjVzT"
+    },
+    {
+     "title": "Equity - Pegasus (unit W/D varies)",
+     "url": "https://www.equityapartments.com/los-angeles/financial-district/pegasus-apartments"
+    },
+    {
+     "title": "Equity - Pegasus reviews",
+     "url": "https://equityapartments.com/los-angeles/financial-district/pegasus-apartments-reviews"
+    },
+    {
+     "title": "Apartments.com - Pegasus",
+     "url": "https://www.apartments.com/pegasus-los-angeles-ca/hdpmn63/"
+    },
+    {
+     "title": "Matthews retail leasing brochure (Jan 2026)",
+     "url": "https://cms.matthews.com/wp-content/uploads/2026/01/612-S-Flower-St-Pegasus-Apartments-Marketing-Package.pdf"
+    },
+    {
+     "title": "ClassAction.org: $359.9M RealPage settlements (settling defendants list)",
+     "url": "https://www.classaction.org/news/359.9m+-realpage-settlements-partially-resolve-class-action-litigation-over-alleged-price-fixing-conspiracy-for-rental-propert"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Eleven Eleven Wilshire",
+   "address": "1111 Wilshire Blvd, Los Angeles, CA 90017",
+   "management_company": "Holland Partner Group (Holland Residential)",
+   "reviews": {
+    "summary": "Apartments.com shows 1.0/5 from 3 reviews (all one-star, text hidden). VeryApt shows 7.9/10 from 9-10 reviews (2019-Nov 2024), mostly USC students.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "1.0/5",
+      "count": 3,
+      "date_range": "undated"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "7.9/10",
+      "count": 10,
+      "date_range": "Feb 2019 - Nov 2024"
+     }
+    ],
+    "top_complaints": [
+     "'I also got my package stolen couple times' (VeryApt, Oct 19 2023)",
+     "'wish there was tighter security like a doorman' (Nov 2021); 'a bit more security' (Oct 2023)",
+     "Management 'did not take us seriously' about upstairs noise (Oct 2023); thin walls (2019)"
+    ],
+    "top_praise": [
+     "'The apartments are nice and fairly modern'; no pest problems (Nov 2024)",
+     "'Maintenance staff is usually available' (2019)",
+     "Price/value"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "No lawsuits, LAHD cases or news incidents tied to 1111 Wilshire were found. The Wilshire-fire and lawsuit hits in search were Barrington Plaza (11740 Wilshire, Westside), a different building. Holland is not on the RealPage settlement list ClassAction.org published, and its status was not verified. An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 888 offenses, of which 396 crimes against persons. Theft from vehicle 102, vehicle theft 59, vehicle crimes coded at parking lots or garages 75, robbery 35, aggravated assault 105, burglary 33, other larceny (incl. porch/package-type theft) 86, shooting victims 5. Same block as Glo: 105 aggravated assaults (2nd-highest in the set), 102 thefts from vehicles and 75 vehicle crimes at lots or garages. The address sits at the Financial District / Westlake edge near the 110 freeway. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "PACKAGE THEFT reported by a resident (2023), and no package lockers are mentioned on listings",
+    "No doorman; residents asked for more security",
+    "Noise: thin walls/upstairs neighbors, plus the adjacent 110 freeway",
+    "Rent of $2,299 sits exactly at the cap before parking (price unpublished). The special ('4 Weeks Free + 2-Week Look & Lease', move in by Dec 29 2026) needs a December move-in.",
+    "Cat: $50/mo; deposit 'varies' ($500 on Apartments.com)"
+   ],
+   "requirement_recheck": "Cats OK (common house cats, $50/mo). W/D: Apartments.com FAQ says in-unit W/D but doesn't say every unit has one; unit 542 was listed with W/D in prior data. Confirm.",
+   "dd_verdict": "yellow",
+   "dd_reason": "A resident reports packages stolen more than once and wishes for a doorman, Apartments.com's few ratings are all one-star, and nearby assault counts are among the highest in the set.",
+   "sources": [
+    {
+     "title": "VeryApt - 1111 Wilshire",
+     "url": "https://www.veryapt.com/ApartmentReview-a26210-1111-wilshire-los-angeles"
+    },
+    {
+     "title": "Apartments.com - 1111 Wilshire",
+     "url": "https://www.apartments.com/1111-wilshire-los-angeles-ca/wjz543l"
+    },
+    {
+     "title": "ApartmentFinder - 1111 Wilshire",
+     "url": "https://apartmentfinder.com/California/Los-Angeles-Apartments/1111-Wilshire-Apartments"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Wilshire Valencia",
+   "address": "1515 Wilshire Blvd, Los Angeles, CA 90017 (Westlake South)",
+   "management_company": "SRG Residential (Sares Regis Group). Some directories say 'by Greystar'.",
+   "reviews": {
+    "summary": "Ratings are generally good: Apartments.com shows 4.0/5 from 21 reviews (13 five-star, 3 one-star). VeryApt shows 8.0/10 from 3 reviews (2019-Oct 2024), praising 24/7 security, the secure garage and package lockers. RentCafe shows only an SRG company-wide 4.0 (862 reviews).",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "4.0/5",
+      "count": 21,
+      "date_range": "undated"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "8.0/10",
+      "count": 3,
+      "date_range": "Oct 2019 - Oct 2024"
+     },
+     {
+      "source": "RentCafe (SRG company-wide)",
+      "rating": "4.0/5",
+      "count": 862,
+      "date_range": "n/a"
+     }
+    ],
+    "top_complaints": [
+     "Management 'wasn't extremely helpful'; parking issues at move-in (2019)",
+     "VeryApt's Westlake neighborhood reviews describe encampments and feeling unsafe walking"
+    ],
+    "top_praise": [
+     "24/7 building security, secure garage, secure package lockers; next-day repairs (Oct 2024)",
+     "Quiet, good pool; good value"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "Sares Regis Management Company, L.P. is a settling defendant in the RealPage antitrust class action. The management company is among 37 settling defendants in the federal RealPage rent-pricing antitrust class action (In re RealPage). Settlements total $359.9M, preliminarily approved Nov 2025 and May 2026, with a claim deadline of Jan 29 2027 for renters Oct 2018 to Nov 2025. These are settlements, not findings of liability, and they are company-wide, not specific to this building. No building-specific lawsuits or news incidents were found for 1515 Wilshire. Built ~2018 by Astani Enterprises, so not RSO. An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 1046 offenses, of which 393 crimes against persons. Theft from vehicle 49, vehicle theft 50, vehicle crimes coded at parking lots or garages 24, robbery 59, aggravated assault 92, burglary 16, other larceny (incl. porch/package-type theft) 67, shooting victims 3. MACARTHUR PARK (extra check): the building is about 0.4 mi in a straight line from the park's southeast corner at Wilshire and Alvarado, roughly a 7-9 minute walk (OpenStreetMap geocodes). LAist (Oct 29 2026) reports violent crime near the park fell ~19% in 2025 versus 2024 and firearm crimes through Sep 2026 were under half of 2025's. It also reports the underground drug market 'has not been brought down', overdoses remain high, task-force busts in Mar and May 2026 seized fentanyl, and a man was shot Oct 12 2026. The Mayor's office installed a fence on Alvarado after a Jan 22 2025 shooting that wounded five; planters and bollards replaced it in May 2026. Federal immigration sweeps hit the park on Jul 7 2025. Within 0.25 mi of the building: 59 robberies and 92 aggravated assaults (high), but relatively low vehicle crime (49 thefts from vehicles, 24 at lots or garages). City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "MacArthur Park drug market and street disorder are ~0.4 mi away (official and news sources). Walking west toward Alvarado is the weak direction, and street robbery/assault counts are high for the set.",
+    "W/D CONTRADICTION: the Apartments.com feature list says 'In Unit Washer & Dryer' but its FAQ says no in-unit laundry. RentCafe (Dec 2026) lists 'In Unit Washer & Dryer'. Confirm for unit 207.",
+    "Price: $1,948+ base. RentCafe shows '2 Months Free... offers vary by floor plan' without saying whether the special is already in the figure.",
+    "Fees: valet trash $25/mo + utility billing ~$4.15-4.95/mo; parking $100/mo",
+    "Unit 207 available Dec 22 2026"
+   ],
+   "requirement_recheck": "Cats OK (max 2, 50 lb, $500 deposit, $50/mo). In-unit W/D: RentCafe yes, Apartments.com contradictory, so confirm.",
+   "dd_verdict": "yellow",
+   "dd_reason": "The building itself reviews well (security, garage, package lockers), but it sits ~0.4 mi from MacArthur Park's still-active drug market with high nearby robbery and assault counts, and one listing contradicts the in-unit W/D.",
+   "sources": [
+    {
+     "title": "LAIST - MacArthur Park: drug arrests, fence, crime trends (Oct 29 2026)",
+     "url": "https://laist.com/news/criminal-justice/macarthur-park-la-drug-arrests-fence-vendors-ice"
+    },
+    {
+     "title": "CalMatters - MacArthur Park cleanup (Dec 11 2025)",
+     "url": "https://calmatters.org/commentary/2025/12/los-angeles-macarthur-park-cleanup/"
+    },
+    {
+     "title": "Mayor's office (~Mar 2025): violent crime -57% in 5 weeks after Jan 2025 intervention, MacArthur Park area",
+     "url": "https://mayor.lacity.gov/news/mayor-bass-announces-drop-violent-crime-macarthur-park-area-city-action-january"
+    },
+    {
+     "title": "RentCafe - Wilshire Valencia (unit 207, W/D, 2 months free)",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/wilshire-valencia0/default.aspx"
+    },
+    {
+     "title": "Apartments.com - Wilshire Valencia (fees, W/D contradiction)",
+     "url": "https://www.apartments.com/wilshire-valencia-los-angeles-ca/h4511e3/"
+    },
+    {
+     "title": "VeryApt - Wilshire Valencia",
+     "url": "https://www.veryapt.com/ApartmentReview-a15941-wilshirevalencia-los-angeles"
+    },
+    {
+     "title": "ClassAction.org: $359.9M RealPage settlements (settling defendants list)",
+     "url": "https://www.classaction.org/news/359.9m+-realpage-settlements-partially-resolve-class-action-litigation-over-alleged-price-fixing-conspiracy-for-rental-propert"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "South Park Lofts",
+   "address": "818 S Grand Ave, Los Angeles, CA 90017",
+   "management_company": "Cirrus Asset Management, Inc. (per Apartments.com and Zillow). It is also listed on Greystar's search pages, so the operator is ambiguous.",
+   "reviews": {
+    "summary": "Reviews are few and weak: Apartments.com shows 1.0/5 from 2 reviews (text hidden), and VeryApt shows 6.5/10 from 2 student reviews (2019, Oct 2023).",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "1.0/5",
+      "count": 2,
+      "date_range": "undated"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "6.5/10",
+      "count": 2,
+      "date_range": "Feb 2019 - Oct 2023"
+     }
+    ],
+    "top_complaints": [
+     "'The bedroom doors are really thin, so you hear everything from the common space' (Feb 2019)",
+     "Area 'dirty and at times feels unsafe' (Oct 2023)"
+    ],
+    "top_praise": [
+     "'quite large' units, in-unit laundry, relatively affordable (Oct 2023)",
+     "Nice rooftop; 24/7 package lockers listed"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "No lawsuits or code cases were found. NEWS: on Oct 23 2021 a shooting at the South Park Lofts building (818 S Grand Ave) killed a 20-year-old man and wounded two others; the suspects fled (NBC LA). No later incidents were found. An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 1773 offenses, of which 521 crimes against persons. Theft from vehicle 319, vehicle theft 99, vehicle crimes coded at parking lots or garages 259, robbery 85, aggravated assault 116, burglary 30, other larceny (incl. porch/package-type theft) 222, shooting victims 2. 2nd-HIGHEST total in the set and the HIGHEST vehicle crime: 319 thefts from vehicles and 259 vehicle crimes coded at parking lots or garages within 0.25 mi, plus 85 robberies and 116 aggravated assaults. This is the 7th/8th & Grand/Hope corridor near FIDM and Whole Foods. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "BEDROOM (extra check): the only plan image found (Zillow thumbnail shared by the 683 sf and 772 sf 1BR units) is a 3D rendering. It shows the bedroom walled on three sides with a row of pivoting panels on the fourth side ('Revolving Bedroom Doors' per Apartments.com), not a standard door. A 2019 resident says the bedroom doors are 'really thin'. Not a conventional enclosed bedroom, so it is borderline under the requirement. A tour is needed.",
+    "2021 fatal shooting at the building",
+    "Highest garage/lot car-crime count nearby; parking is a surface lot ($125) or covered ($175), so ask whether it is gated",
+    "Price inconsistency: Apartments.com $1,999 for unit 704 vs Zillow (Oct 2026) $2,303; '1 Month Free' special listed",
+    "Ownership/manager ambiguity (Cirrus vs Greystar listing)"
+   ],
+   "requirement_recheck": "Cats OK (max 2, $500 deposit, $50/mo each). In-unit W/D per Zillow and Apartments.com. True enclosed 1BR is questionable (pivot-panel bedroom wall).",
+   "dd_verdict": "yellow",
+   "dd_reason": "The bedroom is closed off by thin pivoting panels rather than a real door, the building had a fatal shooting in 2021, and its blocks have the highest garage/car break-in counts in the set.",
+   "sources": [
+    {
+     "title": "1BR plan rendering (Zillow, South Park Lofts)",
+     "url": "https://photos.zillowstatic.com/fp/7fe90a540a63ddb8b0539d7ffb1530ef-o_a.jpg"
+    },
+    {
+     "title": "Zillow - South Park Lofts",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/south-park-lofts/5XjKKD"
+    },
+    {
+     "title": "Apartments.com - South Park Lofts",
+     "url": "https://www.apartments.com/south-park-lofts-los-angeles-ca/839j743/"
+    },
+    {
+     "title": "VeryApt - South Park Lofts",
+     "url": "https://www.veryapt.com/ApartmentReview-a24137-south-park-lofts-los-angeles"
+    },
+    {
+     "title": "NBC LA - three people shot at 818 S Grand (Oct 2021)",
+     "url": "https://nbclosangeles.com/news/local/three-people-shot-at-downtown-la-apartment-building/2729806/?amp=1"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Trademark",
+   "address": "437 S Hill St, Los Angeles, CA 90013",
+   "management_company": "Bozzuto",
+   "reviews": {
+    "summary": "Ratings are strong: Bozzuto's review page shows 306 ratings (234 five-star, 39 one-star, about 4.35/5 computed), mostly Google-sourced and praising the front desk and maintenance. VeryApt shows 10/10 from 3 (2021-2022).",
+    "ratings": [
+     {
+      "source": "Bozzuto review page (Google-sourced)",
+      "rating": "~4.35/5 (computed from distribution)",
+      "count": 306,
+      "date_range": "undated"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "10/10",
+      "count": 3,
+      "date_range": "Dec 2021 - Oct 2022"
+     }
+    ],
+    "top_complaints": [
+     "'Can sometimes hear neighbors' (Sep 2022)",
+     "39 one-star ratings exist, but their text was not visible"
+    ],
+    "top_praise": [
+     "Front desk and maintenance 'always quick to respond' (Google via Bozzuto)",
+     "Concierge, controlled access, pool/jacuzzi/fire pit",
+     "'Management are extremely nice, capable' (Dec 2021)"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "Bozzuto Management Co. is a settling defendant in the RealPage antitrust class action. The management company is among 37 settling defendants in the federal RealPage rent-pricing antitrust class action (In re RealPage). Settlements total $359.9M, preliminarily approved Nov 2025 and May 2026, with a claim deadline of Jan 29 2027 for renters Oct 2018 to Nov 2025. These are settlements, not findings of liability, and they are company-wide, not specific to this building. No building-specific lawsuits, LAHD cases or news incidents were found for 437 S Hill. New construction (~2020), not RSO. An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 1292 offenses, of which 463 crimes against persons. Theft from vehicle 133, vehicle theft 42, vehicle crimes coded at parking lots or garages 87, robbery 43, aggravated assault 103, burglary 21, other larceny (incl. porch/package-type theft) 171, shooting victims 0. High theft and person-crime totals typical of the Historic Core / Pershing Square edge: 133 thefts from vehicles, 87 vehicle crimes at lots or garages, 171 other larcenies, 103 aggravated assaults and 43 robberies. There were 0 shooting victims within 0.25 mi. The Pershing Square Metro station is adjacent. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "Price: unit 224 is $2,331 total including ~$15 required fees (Zillow), slightly over the cap. The special ('6 weeks free + $1,500 look & lease on select residences') must be confirmed for 224.",
+    "Street crime and foot traffic around Pershing Square/Broadway; car break-ins nearby",
+    "Neighbor noise mentioned (2022)",
+    "Parking price unpublished"
+   ],
+   "requirement_recheck": "BEDROOM CONFIRMED: the unit 224 floor-plan image (Zillow) shows a fully walled bedroom with a swing door, a walk-in closet and a W/D closet. Cats OK (max 2, 50 lb, $500 deposit, $50/mo). Pass on layout and W/D.",
+   "dd_verdict": "green",
+   "dd_reason": "It has strong, high-volume ratings, a concierge and no legal or incident flags, and the floor plan proves a real enclosed bedroom; the only caveats are typical Historic Core street crime and a price a few dollars over cap.",
+   "sources": [
+    {
+     "title": "Unit 224 floor plan (Zillow)",
+     "url": "https://photos.zillowstatic.com/fp/0375414afe2f93e55a578329dd630df9-o_a.jpg"
+    },
+    {
+     "title": "Zillow - Trademark",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/trademark/9TyMR6"
+    },
+    {
+     "title": "Bozzuto - Trademark reviews",
+     "url": "https://www.bozzuto.com/apartments-for-rent/ca/los-angeles/trademark/reviews"
+    },
+    {
+     "title": "Bozzuto - Trademark",
+     "url": "https://bozzuto.com/apartments-for-rent/ca/los-angeles/trademark"
+    },
+    {
+     "title": "VeryApt - Trademark",
+     "url": "https://veryapt.com/ApartmentReview-a29821-trademark-apartments-los-angeles"
+    },
+    {
+     "title": "ClassAction.org: $359.9M RealPage settlements (settling defendants list)",
+     "url": "https://www.classaction.org/news/359.9m+-realpage-settlements-partially-resolve-class-action-litigation-over-alleged-price-fixing-conspiracy-for-rental-propert"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "1400 FIG",
+   "address": "1400 S Figueroa St, Los Angeles, CA 90015",
+   "management_company": "CTM Apartment Services",
+   "reviews": {
+    "summary": "Very few reviews: Apartments.com shows 3.8/5 from 5 (2 five-star, 2 four-star, 1 one-star; the manager responded) with no text visible. No other review sources were found.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "3.8/5",
+      "count": 5,
+      "date_range": "undated"
+     }
+    ],
+    "top_complaints": [
+     "No complaint text available (1 one-star review, text hidden)"
+    ],
+    "top_praise": [
+     "Newer building (~2020); every home has W/D",
+     "Gated garage parking"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "No lawsuits, code cases or news incidents were found for 1400 S Figueroa. CTM Apartment Services is not on the RealPage settlement list. New construction, not RSO. An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 735 offenses, of which 296 crimes against persons. Theft from vehicle 70, vehicle theft 55, vehicle crimes coded at parking lots or garages 66, robbery 29, aggravated assault 56, burglary 17, other larceny (incl. porch/package-type theft) 120, shooting victims 3. This is next door to Avant (similar area), with somewhat more incidents: 56 aggravated assaults, 29 robberies, 70 thefts from vehicles and 66 vehicle crimes at lots or garages. Same-block reports include several identity-theft and theft cases at apartment premises. The block is near LA Live and Convention Center event traffic. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "Availability uncertain: Apartments.com (Oct 2026 copy) shows plan B7 (729 sf) as 'Call for Rent / Not Available' and no unit 218",
+    "Parking: assigned garage $175/mo",
+    "Security deposit $1,500 (Apartments.com)",
+    "No package lockers documented ('Package Service' only)"
+   ],
+   "requirement_recheck": "Cats OK (max 2 combined with dogs, $300 deposit, $35/mo). In-unit W/D in every home (Apartments.com). B7 is a 1BR per prior data, but the layout was not re-verified here.",
+   "dd_verdict": "green",
+   "dd_reason": "No legal, incident or review red flags (though reviews are thin), and the area is mid-range for DTLA; the main question is whether a 729 sf B7 unit is actually available.",
+   "sources": [
+    {
+     "title": "Apartments.com - 1400 FIG",
+     "url": "https://www.apartments.com/1400-fig-apartments-los-angeles-ca/838zj23/"
+    },
+    {
+     "title": "Point2 - 1400 FIG",
+     "url": "https://www.point2homes.com/US/Apartment-Buildings/CA/Los-Angeles/Downtown-Los-Angeles/1400-FIG-Apartments/151300831.html"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "WREN",
+   "address": "1230 S Olive St, Los Angeles, CA 90015",
+   "management_company": "Cushman & Wakefield",
+   "reviews": {
+    "summary": "Ratings are mixed: RentCafe shows 4.0/5 from 10 (noise lowest at 3.0), VeryApt shows 7.0/10 from 5-6 (2019-Nov 2024), and Apartments.com has no ratings.",
+    "ratings": [
+     {
+      "source": "RentCafe",
+      "rating": "4.0/5",
+      "count": 10,
+      "date_range": "undated"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "7.0/10",
+      "count": 6,
+      "date_range": "Feb 2019 - Nov 2024"
+     }
+    ],
+    "top_complaints": [
+     "Leasing office 'will NOT answer you' (Nov 2024); disputed pay-or-quit notices and ledger (2024)",
+     "Garage door broken two months but still charged $175 parking (Nov 2024)",
+     "Car window smashed in garage (RentCafe review); upstairs noise, including nailing at 4 AM; 'often loud' from the nearby fire station (Nov 2024)"
+    ],
+    "top_praise": [
+     "'Very good value in Downtown L.A.' (Apr 2024)",
+     "Parcel Pending package lockers; pool/jacuzzi, gym",
+     "Responsive management (older reviews)"
+    ]
+   },
+   "reddit": "WebSearch (including site:reddit.com queries) returned no Reddit threads about this building, and reddit.com blocked direct fetches. Not found.",
+   "legal": "NEWS: on Jul 31 2024 LAPD investigated an assault/attempted murder of a woman at the WREN Apartments (S Hill St near Pico; detectives focused on a ground-floor unit). ABC7 reported no arrest at the time. No lawsuits or code cases were found. Cushman & Wakefield is not on the RealPage settlement list. Built 2017, not RSO. An LAHD property activity (code case) lookup was not run because it needs the APN; no LAHD case was found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 784 offenses, of which 219 crimes against persons. Theft from vehicle 162, vehicle theft 83, vehicle crimes coded at parking lots or garages 79, robbery 26, aggravated assault 46, burglary 35, other larceny (incl. porch/package-type theft) 87, shooting victims 2. High vehicle crime: 162 thefts from vehicles, 83 vehicle thefts (2nd-highest), 79 vehicle crimes at lots or garages. Person crime is moderate for the set (219), with 26 robberies and 46 aggravated assaults. City average for a 0.25-mi circle over the same 12 months is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts, so every DTLA address runs several times the city average, which is normal for dense downtown blocks. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. They include Group B offenses and reflect foot traffic (Metro stations, bars, LA Live), not only residents' risk. Package theft is not coded separately; it falls under 'all other larceny' (23H).",
+   "practical_red_flags": [
+    "2024 attempted murder inside the building (ABC7)",
+    "Garage break-in reported by a resident; broken garage door complaint",
+    "Noise: fire station nearby, upstairs neighbors",
+    "Price: unit 390 $2,383 base (Dec RentCafe) is over the cap. The special ('up to 4 weeks free if you move in within 30 days') needs a move-in by about mid-January.",
+    "Fees: $4/mo utility billing fee plus usage-billed water, sewer and trash; $30 pet screening",
+    "Management responsiveness complaints"
+   ],
+   "requirement_recheck": "Cats OK (max 2, 70 lb, $500 refundable deposit, $50/mo). Stacked W/D in units. Unit 390 is a 738 sf A2 1BR.",
+   "dd_verdict": "yellow",
+   "dd_reason": "A 2024 attempted murder in the building, a resident-reported garage break-in, and complaints about unresponsive management and noise, on blocks with high car-theft counts.",
+   "sources": [
+    {
+     "title": "ABC7 - attempted murder at WREN Apartments (Jul 31 2024)",
+     "url": "https://abc7.com/15128140"
+    },
+    {
+     "title": "RentCafe - WREN",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/wren0/default.aspx"
+    },
+    {
+     "title": "VeryApt - WREN",
+     "url": "https://www.veryapt.com/ApartmentReview-a15949-wren-los-angeles"
+    },
+    {
+     "title": "Apartments.com - WREN",
+     "url": "https://www.apartments.com/wren-los-angeles-ca/brwblvb"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  }
+ ]
+}

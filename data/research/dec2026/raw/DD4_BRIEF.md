@@ -1,0 +1,9 @@
+# Sweep 4 — vet + due diligence + red team on NEW finds
+
+Read BRIEF3.md (requirements) and DDZ_BRIEF.md and DD_BRIEF.md (due-diligence scope and verdict schema) in this folder. Same rules: no contacting anyone, no forms, no sign-ins; don't work around blocked sites.
+
+You are the skeptic. For each lead below, try to KILL it. Confirm on the best available source (building/manager page, Apartments.com unit page, Zillow search card, Craigslist post):
+1. Still active (Dec 2026)? 2. Cats allowed (written policy)? 3. Washer AND dryer IN this unit (not hookups/shared/select units unconfirmed)? 4. Enclosed bedroom (not loft/alcove/sliding panels)? 5. 700+ sq ft? 6. Off-street parking and its cost? 7. All-in monthly (base + mandatory fees + parking + ~cat rent) ≤ $2,300? Is advertised price already net of a concession?
+Then due diligence: reviews (Apartments.com/Google/Yelp snippets via search), legal (lawsuits, LAHD/LucidRents violations for LA, owner settlements), crime (LA: LAPD NIBRS ¼-mile counts via data.lacity.org as in prior work — scripts/data may exist in ../kt/ and r2/mc/; LB/OC: qualitative), rent control (LA RSO: LA city + built before Oct 1978), scam flags (price far below comps, Gmail contacts, out-of-state phone, "owner abroad", reposted photos, unit number mismatch, address mismatch).
+
+Output JSON array, one object per lead, using the DDZ_BRIEF schema plus: "est_all_in", "parking_monthly", "pet_rent", "fees_monthly", "net_effective", "base_rent", "sqft", "year_built", "rso", "reviews", "legal", "crime", "scam_flags", "cat_policy", "special", "available", "listing_url", "photo_url", "why" (one sentence pitch), "flags" (one sentence of the biggest risks), "to_confirm", and "verdict": "top" | "keep with flags" | "confirm first" | "cut" with "cut_reason". Final reply ≤150 words.

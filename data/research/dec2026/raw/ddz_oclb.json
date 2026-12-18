@@ -1,0 +1,413 @@
+{
+ "checked_date": "2026-12-15",
+ "listings": [
+  {
+   "name": "Casa Monterrey Apartments",
+   "address": "6551 Warner Ave, Huntington Beach, CA 92647 (Warner Ave & Edwards St)",
+   "unit": "107 (Atlantic plan)",
+   "still_active": true,
+   "listing_updated": "Zillow shows '4 days on Zillow' as of Dec 15, so it was relisted about Dec 11 (first listed Aug 29, 2026). Apartments.com and Zillow building pages also list #107 as available now.",
+   "sqft": 780,
+   "base_rent": 2295,
+   "mandatory_fees": "No monthly fees itemized. Utilities are not included. The pages say 'fees may apply'. $500 security deposit.",
+   "concession": "none",
+   "net_effective": 2295,
+   "price_is_net": false,
+   "parking": "Covered, assigned. The apartments.com FAQ says parking is free for residents. A second vehicle costs $100/mo (limited). Zillow building page: 'Covered Parking For Some Cars' plus street parking. Confirm that #107 includes a covered space at $0.",
+   "cats": "Allowed, max 2. $300 deposit plus $50/mo pet rent per pet. The listing copy repeats the dog breed list and a 50 lb limit under cats, which looks like a copy-paste error and doesn't matter for a cat.",
+   "in_unit_wd": "unverified",
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [],
+   "reviews_summary": "Apartments.com: 3.7 from 6 renter reviews (3 five-star, 2 three-star, 1 one-star); review text was not visible. Zillow building page has no reviews. Owner since Sept 2016 is Saratoga Capital Inc. (San Jose), which bought the 208-unit complex for about $60M (OCBJ, Oct 2016). Built 1970, remodeled 2015.",
+   "reddit": "Nothing found for Casa Monterrey or Saratoga Capital.",
+   "legal": "No lawsuits, code cases or news incidents found. Not LA RSO (Huntington Beach). State AB 1482 rent cap and just-cause rules likely apply (built 1970, corporate owner). HB code enforcement records not searched.",
+   "crime_area": "Not checked at the address level. HBPD data is on a third-party crime map that couldn't be queried here. The site is on Warner Ave, a busy arterial, at Edwards St in west-central Huntington Beach, a suburban, mostly residential area. No news reports of incidents at the complex were found.",
+   "red_flags": [
+    "W/D conflict: Zillow says in-unit W/D, but the building's own features list says 'Stackable Washer/Dryer In Select Units' and the description mentions four on-site laundry rooms. #107 is $200 cheaper than #046, the same 780 sf plan. Confirm #107 has its own machines.",
+    "Large 208-unit, 2-story 1970 garden complex with no package lockers or package handling mentioned. Ask how packages are handled.",
+    "Unit 107 is likely ground floor (1xx), so expect more foot traffic and noise.",
+    "All-in is above the cap once the cat is added: $2,295 + $50 pet rent = $2,345 before utilities."
+   ],
+   "all_in_monthly": "$2,345 + utilities (base $2,295 + $50 cat rent; first parking space reportedly free)",
+   "verdict": "confirm first",
+   "reason": "Cat and parking terms look fine, but the building's own pages say W/D is only in 'select units' and #107 is priced $200 under an identical unit, so the machines must be confirmed.",
+   "listing_url": "https://www.zillow.com/homedetails/6551-Warner-Ave-107-Huntington-Beach-CA-92647/464804003_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/eb3f89d190d0881cc351ad183e1ad8aa-cc_ft_1536.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing #107",
+     "url": "https://www.zillow.com/homedetails/6551-Warner-Ave-107-Huntington-Beach-CA-92647/464804003_zpid/"
+    },
+    {
+     "title": "Apartments.com Casa Monterrey",
+     "url": "https://www.apartments.com/casa-monterrey-huntington-beach-ca/2te7cwc"
+    },
+    {
+     "title": "Zillow building page",
+     "url": "https://www.zillow.com/apartments/huntington-beach-ca/casa-monterrey/5XjSNx"
+    },
+    {
+     "title": "WestsideRentals",
+     "url": "https://www.westsiderentals.com/huntington-beach-ca/casa-monterrey-apartments-2te7cwc"
+    },
+    {
+     "title": "OCBJ: San Jose investor buys Surf City rentals for $60M",
+     "url": "https://www.ocbj.com/news/weekly-news/san-jose-investor-buys-surf-city-rentals-60m/"
+    }
+   ]
+  },
+  {
+   "name": "15642 Pasadena Ave Apartments",
+   "address": "15642 Pasadena Ave, Tustin, CA 92780",
+   "unit": "6",
+   "still_active": true,
+   "listing_updated": "Listed Oct 23, 2026 at $2,400, cut to $2,300 on Nov 16. 52 days on Zillow as of Dec 15.",
+   "sqft": 700,
+   "base_rent": 2300,
+   "mandatory_fees": "None listed. Owner pays water and trash, and the Zillow building page says heat is included. Tenant pays gas and electric. $40 Zillow application fee.",
+   "concession": "none",
+   "net_effective": 2300,
+   "price_is_net": false,
+   "parking": "Detached 1-car garage included in rent ($0). The building page mentions a 'detached 2 car garage available'.",
+   "cats": "Zillow says 'Cats, small dogs OK', with no fees stated. CONFLICT: apartments.com's listing for this address says 'Pets: Not allowed' (that listing shows 11 units, built 1989, nothing available, so it may be stale or describe the whole parcel).",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "Low risk: price is at market, address disclosed, 50+ days listed with normal price cuts. Leasing agent named only as 'Jesse'; no management company named."
+   ],
+   "reviews_summary": "No meaningful reviews. Apartments.com shows 3.0 from 1 review (text not visible). Small building: Zillow says 4 units, apartments.com 11 units (records conflict). The parcel mixes apartments and 3BR townhomes; a 3BR townhome there was listed on MLS for $3,300 to $3,600.",
+   "reddit": "Nothing found.",
+   "legal": "No lawsuits, code cases or news about the address found. Not RSO (Tustin). AB 1482 likely applies (built about 1989–90).",
+   "crime_area": "Not checked at the address level (Tustin PD uses a third-party crime map). One notable incident nearby: a fatal drive-by shooting at Pasadena Ave & Carlann Circle on Aug 13, 2023 (New Santa Ana), within a few blocks. Pasadena Ave is a dense apartment corridor in southwest Tustin near the 5 freeway.",
+   "red_flags": [
+    "Pet policy conflicts between Zillow and apartments.com. Get 'cats allowed' in writing before applying.",
+    "Exactly at the $2,300 cap. Pet rent, if any, would push it over.",
+    "Enclosed bedroom not verified from photos (listing says 'single level one bedroom'). Confirm a door.",
+    "Exactly 700 sf, the minimum.",
+    "Small owner-run building with no package room or lockers. Packages go to the door or a mailbox."
+   ],
+   "all_in_monthly": "$2,300 + gas/electric (+ any cat rent, unknown). Garage included.",
+   "verdict": "confirm first",
+   "reason": "Price, garage and in-unit W/D fit, but apartments.com says no pets at this address, so the cat must be confirmed in writing.",
+   "listing_url": "https://www.zillow.com/homedetails/15642-Pasadena-Ave-6-Tustin-CA-92780/2056423156_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/cd8d4d9e873565e324a7e8eb48a8d547-cc_ft_1536.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing #6",
+     "url": "https://www.zillow.com/homedetails/15642-Pasadena-Ave-6-Tustin-CA-92780/2056423156_zpid/"
+    },
+    {
+     "title": "Zillow building page",
+     "url": "https://www.zillow.com/b/15642-pasadena-ave-tustin-ca-5j4Vv8"
+    },
+    {
+     "title": "Apartments.com 15642 Pasadena Ave (says no pets)",
+     "url": "https://www.apartments.com/15642-pasadena-ave-tustin-ca/m53qwbh"
+    },
+    {
+     "title": "MLSListings 3BR townhome at same address",
+     "url": "https://www.mlslistings.com/property/crsb25236106/15642-pasadena-tustin-ca-92780"
+    },
+    {
+     "title": "New Santa Ana: drive-by at Pasadena Ave & Carlann Cr (2023)",
+     "url": "https://newsantaana.com/a-tustin-man-was-fatally-shot-in-the-back-by-a-drive-by-shooter"
+    }
+   ]
+  },
+  {
+   "name": "Long Beach 90813 (undisclosed address, Saint Mary's)",
+   "address": "Undisclosed. Zillow map centers near 33.7805, -118.1821 (Saint Mary's, 90813).",
+   "unit": "unverified",
+   "still_active": true,
+   "listing_updated": "Listed Dec 12, 2026; updated Dec 14 (2 days on Zillow).",
+   "sqft": 750,
+   "base_rent": 2200,
+   "mandatory_fees": "None listed. Water included; tenant pays gas and electric. Deposit $2,200. $40 Zillow application fee.",
+   "concession": "none",
+   "net_effective": 2200,
+   "price_is_net": false,
+   "parking": "One driveway space per the description; facts list a detached garage. Cost not stated, presumably included.",
+   "cats": "'Cats and dogs OK'. Fees not stated.",
+   "in_unit_wd": "unverified",
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "Address withheld.",
+    "No owner, agent or manager name; only 'contact manager' and Zillow messaging.",
+    "Price history: same listing was $3,300 on Sep 1, 2026 ($3,000 briefly), removed Oct 20, relisted Dec 12 at $2,200 (down 33%). A $1,100 swing for the same 750 sf unit is unusual.",
+    "Generic template text ('freshly updated and is ready for its next tenant', 'Security Deposit: 2,200' with no $ sign).",
+    "Mitigating: it takes Zillow applications ($40 via Zillow), and nothing asks for wire/Zelle or payment before a viewing. Photo cross-check on other sites not possible without the address."
+   ],
+   "reviews_summary": "Not reviewable (no address or building name).",
+   "reddit": "Not searchable without an address.",
+   "legal": "Unknown (no address). Long Beach has no local rent control; AB 1482 and Long Beach tenant protections may apply depending on building type and age.",
+   "crime_area": "LBPD crime map (Jun 10–Dec 3, 2026, about 6 months) within 0.25 mi of the Zillow map point: 144 incidents, including 38 simple assaults, 18 aggravated assaults, 16 vehicle thefts, 9 burglaries, 7 robberies, 4 thefts from vehicles and 4 rapes. Point is approximate because the address is hidden. Saint Mary's/central LB is denser and busier than OC suburbs.",
+   "red_flags": [
+    "'Private laundry room' plus 'shared patio' suggests a small multi-unit or rear unit. Confirm the W/D are inside this unit, not a separate room shared or outside.",
+    "Shown as 'Apartment' with 1 bed, but no floor plan. Confirm the bedroom has a door.",
+    "Never pay a deposit or application fee before an in-person tour with the address and keys; apply only through Zillow."
+   ],
+   "all_in_monthly": "$2,200 + gas/electric (+ unknown cat rent). Driveway parking presumably included.",
+   "verdict": "confirm first",
+   "reason": "Fits on paper at $2,200, but a withheld address, no named landlord and a $3,300→$2,200 price history are classic scam markers; verify the address and see the unit in person before paying anything.",
+   "listing_url": "https://www.zillow.com/homedetails/Long-Beach-CA-90813/464962449_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/38687ba581d74bc55777ec00d792042c-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing (undisclosed address)",
+     "url": "https://www.zillow.com/homedetails/Long-Beach-CA-90813/464962449_zpid/"
+    },
+    {
+     "title": "LBPD Police_Crime_Mapping ArcGIS service",
+     "url": "https://services6.arcgis.com/yCArG7wGXGyWLqav/ArcGIS/rest/services/Police_Crime_Mapping/FeatureServer"
+    }
+   ]
+  },
+  {
+   "name": "317 Linden Ave #3",
+   "address": "317 Linden Ave, Long Beach, CA 90802 (East Village / downtown LB; listing calls it 'Willmore City')",
+   "unit": "3 (upstairs)",
+   "still_active": true,
+   "listing_updated": "Listed Nov 1, 2026; updated Dec 7 (44 days on Zillow).",
+   "sqft": 950,
+   "base_rent": 2295,
+   "mandatory_fees": "None listed. Owner pays water and trash; tenant pays gas and electric. $40 Zillow application fee.",
+   "concession": "none",
+   "net_effective": 2295,
+   "price_is_net": false,
+   "parking": "UNRESOLVED. Zillow parking facts say only 'Contact manager'; the description never mentions parking, a garage or a space. The parcel is a 6-unit, 1921 building (LA County Assessor), so there may be few or no off-street spaces. If only street parking, it fails the parking requirement. East Village street parking is scarce.",
+   "cats": "'Cats, small dogs OK'. Fees not stated.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "Low risk: address disclosed, 1921 6-unit building matches assessor record, normal listing period. Was last listed in 2017 at $1,595. No manager named. The listing also says 'Section 8 Vouchers are welcome' (not a red flag)."
+   ],
+   "reviews_summary": "No reviews (small 6-unit building). The apartments.com 'Linden Apartments' page found in search is a different building (1124 Linden Ave, no pets, no laundry).",
+   "reddit": "Nothing found for this address.",
+   "legal": "No lawsuits or news found. Not LA RSO (Long Beach). As a 1921 multi-unit building, AB 1482 rent cap and just-cause rules likely apply. LB code enforcement history not checked.",
+   "crime_area": "LBPD crime map (Jun 10–Dec 3, 2026, about 6 months), 0.25 mi radius: 344 incidents, including 60 simple assaults, 41 vandalism, 36 aggravated assaults, 27 vehicle thefts, 22 burglaries, 21 thefts from vehicles, 16 robberies, 14 thefts from buildings, 8 arsons. 6 on the 300 block of Linden. This is a busy downtown/East Village area, and car break-ins matter if you park on the street.",
+   "red_flags": [
+    "Parking is the deal-breaker question. Ask the manager for a dedicated space, its cost and location.",
+    "1921 building: likely old wiring and single-pane windows; no elevator; no package lockers. Packages go to an exterior mailbox or door in a busy downtown area.",
+    "Upstairs unit with a big front picture window facing Linden Ave; street noise possible.",
+    "Bedroom door not verified (vintage layout with built-ins and a walk-in closet usually means a separate bedroom). Confirm."
+   ],
+   "all_in_monthly": "$2,295 + gas/electric (+ unknown cat rent, + parking if offered).",
+   "verdict": "confirm first",
+   "reason": "Large 950 sf historic upstairs unit with in-unit W/D at $2,295, but nothing shows any off-street parking at this 6-unit 1921 building. Street-only means cut.",
+   "listing_url": "https://www.zillow.com/homedetails/317-Linden-Ave-APT-3-Long-Beach-CA-90802/2094540631_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/7a5f8cedc75f35c225fb9f4336e21231-cc_ft_1536.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing #3",
+     "url": "https://www.zillow.com/homedetails/317-Linden-Ave-APT-3-Long-Beach-CA-90802/2094540631_zpid/"
+    },
+    {
+     "title": "LA County Assessor parcel 7281-010-016 (1921, 6 units)",
+     "url": "https://portal.assessor.lacounty.gov/parceldetail/7281010016"
+    },
+    {
+     "title": "LBPD Police_Crime_Mapping ArcGIS service",
+     "url": "https://services6.arcgis.com/yCArG7wGXGyWLqav/ArcGIS/rest/services/Police_Crime_Mapping/FeatureServer"
+    }
+   ]
+  },
+  {
+   "name": "1126 Cornwell Street",
+   "address": "1126 N Cornwell St, Los Angeles, CA 90033 (Lincoln Heights / Boyle Heights edge, by LAC+USC)",
+   "unit": "309",
+   "still_active": true,
+   "listing_updated": "Updated Dec 13, 2026. Listed Aug 3, 2026 at $2,595, cut to $2,495 Oct 23, then $2,295 net Dec 10 (133 days on Zillow).",
+   "sqft": 775,
+   "base_rent": 2495,
+   "mandatory_fees": "None itemized ('fees may apply'). Utilities likely separate.",
+   "concession": "1 month free on a 13-month lease; the $2,295 shown already includes it.",
+   "net_effective": 2295,
+   "price_is_net": true,
+   "parking": "Gated, controlled-access parking; an older listing says 1 assigned space. Cost not stated.",
+   "cats": "'Cats, small dogs OK'. Fees not stated.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [],
+   "reviews_summary": "No reviews found on Zillow, apartments.com or elsewhere. New 2024 building with 38 units (LA County Assessor), so no reviews is expected. Zillow's '1923' year is wrong: that is an older house on a neighboring parcel. Leasing appears to be Jenson Capital (agent email on Weichert listing; apartments.com logo).",
+   "reddit": "Nothing found.",
+   "legal": "No lawsuits, LAHD cases or news found. Not RSO (built 2024). Also exempt from AB 1482 until 15 years old, so rent increases at renewal are not capped by law.",
+   "crime_area": "LAPD NIBRS offenses within 0.25 mi, Dec 1, 2025–Nov 30, 2026: 103 total (33 against persons), 4 robberies, 8 aggravated assaults, 3 thefts from vehicles, 12 vehicle thefts, 3 burglaries, 12 other larcenies, 1 shooting victim. Lowest of the LA addresses in this batch, near the city average for a 0.25-mi circle (~91).",
+   "red_flags": [
+    "Gross rent is $2,495 (Zillow building page base), above the $2,450 near-miss limit, so this is a 'stretch'. Net $2,295 holds only for a 13-month lease, and month-13 renewal pricing is likely based on $2,495.",
+    "With $50-ish cat rent (not confirmed) net would pass $2,300.",
+    "No RSO and no AB 1482 cap: expect a large renewal increase.",
+    "Next to the LAC+USC medical campus and near the I-10/I-5/I-710 interchange, with sirens and helicopter traffic likely."
+   ],
+   "all_in_monthly": "About $2,295 net (gross $2,495) + utilities + cat rent (unknown) + parking (unknown)",
+   "verdict": "cut",
+   "reason": "Gross $2,495 is above the $2,450 limit, so the deal only fits on net-effective math before cat rent and parking, and as new construction it has no rent-increase cap.",
+   "listing_url": "https://www.zillow.com/homedetails/1126-Cornwell-St-309-Los-Angeles-CA-90033/464315534_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/71d5f91c62b7d9295017bd616a716df4-cc_ft_1536.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing #309",
+     "url": "https://www.zillow.com/homedetails/1126-Cornwell-St-309-Los-Angeles-CA-90033/464315534_zpid/"
+    },
+    {
+     "title": "Zillow building page (309 at $2,495)",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/1126-cornwell-street/CgxY8C"
+    },
+    {
+     "title": "Apartments.com",
+     "url": "https://www.apartments.com/new-luxury-modern-1-2-bedroom-apartments-los-angeles-ca/cfkw11e/"
+    },
+    {
+     "title": "Weichert listing (2024 build, Jenson Capital)",
+     "url": "https://www.weichert.com/120032097"
+    },
+    {
+     "title": "LA County Assessor 5202-007-027 (2024, 38 units)",
+     "url": "https://portal.assessor.lacounty.gov/parceldetail/5202007027"
+    },
+    {
+     "title": "LAPD NIBRS Offenses (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "E on Hoover",
+   "address": "1157 S Hoover St, Los Angeles, CA 90006 (Pico-Union / south Koreatown)",
+   "unit": "501",
+   "still_active": true,
+   "listing_updated": "Listed Dec 15, 2026 (hours old). Available Jan 15, 2027; 12-month lease.",
+   "sqft": "980 per Zillow, unverified. Other 1BRs here are listed at 560 sf on apartments.com and HotPads.",
+   "base_rent": "unverified (gross not disclosed)",
+   "mandatory_fees": "None itemized. Utilities not included. $55 application fee; $750 deposit.",
+   "concession": "'Advertised Rate on Select Units is After Free Rent has been Taken into Consideration.' Amount not stated.",
+   "net_effective": 2300,
+   "price_is_net": true,
+   "parking": "Zillow says covered parking; cost not stated. The only rated review (Nov 2024) gives parking 1/5 and says 'No parking'. Parking may be limited or extra.",
+   "cats": "Allowed, max 2. $500 deposit plus $50/mo per pet.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "Not a scam concern (managed by Moss & Company), but the 980 sf figure is suspicious. The building's other 1BRs are 560 sf (#502 at $2,123 gross on apartments.com), so 980 sf may be a data error or a penthouse-style plan."
+   ],
+   "reviews_summary": "Apartments.com 2.3 from 3 reviews (two 1-star; text not visible). RentCafe has 1 review, 3.0 (Nov 2024): 'No parking and area not so great once inside it is nice' (parking, location and noise each 1/5). Built 2023, 48 units, 5 stories. Managed by Moss & Company (65-year-old SoCal property manager). Its company-wide RentCafe rating is 4.0 from 205 reviews.",
+   "reddit": "Nothing found for E on Hoover or Moss & Company.",
+   "legal": "No lawsuits, LAHD cases or news for the building or Moss & Company found. Not RSO (2023 build); exempt from AB 1482 until 15 years old.",
+   "crime_area": "LAPD NIBRS offenses within 0.25 mi, Dec 1, 2025–Nov 30, 2026: 449 total (154 against persons), 24 robberies, 42 aggravated assaults, 22 thefts from vehicles, 33 vehicle thefts, 18 burglaries, 34 other larcenies, 19 vehicle crimes at parking lots/garages, 0 shooting victims. About 5x the city average for a 0.25-mi circle; typical for dense Pico-Union/Koreatown.",
+   "red_flags": [
+    "$2,300 is net of an unstated amount of free rent, so gross is likely above $2,300 and could be above $2,450. Ask for the gross and the free-rent terms.",
+    "With $50 cat rent, net is already $2,350, over the cap.",
+    "Listed as 'Furnished: Yes'. Confirm you can rent it unfurnished, or whether furniture is in the price.",
+    "Weak reviews on parking and location; parking cost unknown.",
+    "Sqft discrepancy (980 vs 560 for other 1BRs). Confirm the floor plan and that the bedroom has a door."
+   ],
+   "all_in_monthly": "At least $2,350 net ($2,300 net + $50 cat) + utilities + parking (unknown); gross unknown",
+   "verdict": "cut",
+   "reason": "The $2,300 is already net of free rent (gross unknown, likely higher), cat rent takes it over the cap, and the only reviews flag parking and the area. Keep only if the gross turns out ≤ $2,450 with parking included.",
+   "listing_url": "https://www.zillow.com/homedetails/1157-S-Hoover-St-501-Los-Angeles-CA-90006/2059112775_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/b9f59e6271c85c52c57adfecb1ee2fb8-cc_ft_1536.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing #501",
+     "url": "https://www.zillow.com/homedetails/1157-S-Hoover-St-501-Los-Angeles-CA-90006/2059112775_zpid/"
+    },
+    {
+     "title": "Zillow building page",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca-e-on-hoover-5jx54f"
+    },
+    {
+     "title": "Apartments.com E on Hoover",
+     "url": "https://www.apartments.com/e-on-hoover-los-angeles-ca/8yjv9j0/"
+    },
+    {
+     "title": "RentCafe E on Hoover",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/e-on-hoover/default.aspx"
+    },
+    {
+     "title": "HotPads E on Hoover",
+     "url": "https://hotpads.com/e-on-hoover-los-angeles-ca-90006-24gv6h3/pad"
+    },
+    {
+     "title": "LAPD NIBRS Offenses (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    },
+    {
+     "title": "BusinessWire: Moss Company marks 65 years",
+     "url": "https://www.businesswire.com/news/home/20260105824898/en/Moss-Company-Marks-65-Years-as-One-of-Southern-Californias-Most-Enduring-Property-Management-Firms"
+    }
+   ]
+  },
+  {
+   "name": "E on Grand",
+   "address": "1249 S Grand Ave, Los Angeles, CA 90015 (South Park, DTLA, by Pico/Grand Expo station and Loyola Law School)",
+   "unit": "416",
+   "still_active": true,
+   "listing_updated": "Listed Nov 24, 2026; updated Dec 13 (21 days on Zillow). Available Jan 11, 2027; 12-month lease.",
+   "sqft": 720,
+   "base_rent": "unverified (gross not disclosed)",
+   "mandatory_fees": "None itemized. Utilities not stated. $55 application fee.",
+   "concession": "'Advertised Rate on Select Units is After Concession has been Taken into Consideration.' In Nov 2026 the building's special was '1 Month Free off the 6th Month on Select Units'.",
+   "net_effective": 2250,
+   "price_is_net": true,
+   "parking": "Covered garage; cost not stated. ForRent shows an unexplained '$500 Covered' charge. A 2024 review calls leaving the garage 'a nightmare'.",
+   "cats": "Allowed, max 2. $500 deposit plus $50/mo per pet.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "Not a scam concern (Moss & Company-managed 2017/2018 building). The listing is marked 'Furnished: Yes', apparently a building-wide flag ('Furnished Units Available')."
+   ],
+   "reviews_summary": "VeryApt: 8.0/10 from 9 reviews (2019–Oct 2025), almost all Loyola Law/USC students. Praise: quick maintenance, fob elevator, night guard, location by the Expo line. Complaints: a 2024 review reports repeated double charges, a lease copy withheld 2 months and doors that didn't lock; basic gym, tiny pool; 'loud, but typical for DTLA'. No 24/7 doorman. ForRent: 5.0 from 2 reviews. Moss & Company company rating 4.0 from 205 on RentCafe.",
+   "reddit": "Nothing found.",
+   "legal": "No lawsuits, LAHD cases or news found for the building or Moss & Company. Not RSO (2017/2018). Exempt from AB 1482 until about 2032–33.",
+   "crime_area": "LAPD NIBRS offenses within 0.25 mi, Dec 1, 2025–Nov 30, 2026: 1,223 total (347 against persons), 50 robberies, 93 aggravated assaults, 186 thefts from vehicles, 100 vehicle thefts, 29 burglaries, 159 other larcenies, 143 vehicle crimes at parking lots/garages, 4 shooting victims. Highest of the addresses checked here and above the 528–845 range of the other DTLA buildings in wave 2. Car break-ins are the standout.",
+   "red_flags": [
+    "Price is net of a concession. If it is 1 month free on 12, gross is about $2,455, just over the $2,450 near-miss limit. Get the gross and confirm #416 is one of the 'select units'.",
+    "Net with cat rent = $2,300 exactly, before parking (likely extra in DTLA) and utilities.",
+    "Very high vehicle crime within 0.25 mi (186 thefts from vehicles, 100 vehicle thefts in 12 months).",
+    "Student-heavy building (Loyola Law). No staffed front desk 24/7, so ask about package lockers.",
+    "720 sf, just over the minimum. Confirm the bedroom is enclosed."
+   ],
+   "all_in_monthly": "$2,300 net ($2,250 + $50 cat) + utilities + parking (unknown, likely $100+ in DTLA, unverified); gross likely about $2,455",
+   "verdict": "cut",
+   "reason": "$2,250 is net of a concession (gross likely about $2,455, over the near-miss limit), parking is unpriced on top, and the 0.25-mi radius has the highest vehicle crime of any address checked.",
+   "listing_url": "https://www.zillow.com/homedetails/1249-S-Grand-Ave-APT-416-Los-Angeles-CA-90015/456689719_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/a753a55da366b1580c46ddd9060fca39-cc_ft_1536.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing #416",
+     "url": "https://www.zillow.com/homedetails/1249-S-Grand-Ave-APT-416-Los-Angeles-CA-90015/456689719_zpid/"
+    },
+    {
+     "title": "Zillow building page (Nov special)",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/e-on-grand/CkBBD9"
+    },
+    {
+     "title": "RentCafe E on Grand",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/e-on-grand1/default.aspx"
+    },
+    {
+     "title": "HotPads E on Grand",
+     "url": "https://hotpads.com/e-on-grand-los-angeles-ca-90015-249h8g6/pad"
+    },
+    {
+     "title": "ForRent E on Grand",
+     "url": "https://www.forrent.com/ca/los-angeles/e-on-grand/fg3jrxs"
+    },
+    {
+     "title": "VeryApt reviews",
+     "url": "https://www.veryapt.com/ApartmentReview-a18760-e-on-grand-los-angeles?reviews_page=1"
+    },
+    {
+     "title": "LAPD NIBRS Offenses (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  }
+ ]
+}

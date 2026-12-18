@@ -1,0 +1,268 @@
+{
+ "region": "Long Beach (all neighborhoods) + Signal Hill",
+ "candidates": [
+  {
+   "name": "Urban Village Apartments",
+   "address": "1081 Long Beach Blvd, Long Beach, CA 90813",
+   "neighborhood": "North Downtown / Willmore-adjacent",
+   "city": "Long Beach",
+   "year_built": 2014,
+   "unit": "A3 #0427 (avail Jan 16, 2027); also A3 #0225 (now), A2 #0419 (Feb 7, 2027)",
+   "floorplan": "A3 / A2 1BR/1BA",
+   "sqft": 712,
+   "base_rent": 2285,
+   "mandatory_fees_monthly": 5,
+   "fees_detail": "Utility billing fee $4.15-$4.95/mo + usage-based electric/gas/water/sewer/trash; renters liability insurance required; package locker $10 one-time",
+   "concession": "none",
+   "concession_terms": null,
+   "net_effective_monthly": 2290,
+   "price_includes_concession": false,
+   "available_date": "2027-01-16 (#0427); now (#0225); 2027-02-07 (#0419)",
+   "parking_monthly": "$50-$150 per vehicle",
+   "cats_allowed": true,
+   "pet_policy": "Cats & dogs, max 2; $500 deposit per pet; $50-$75/mo pet rent; breed restrictions (dogs)",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "unverified",
+   "package_handling": "Package lockers ($10 one-time)",
+   "internet": "unverified (listing says only 'cable ready')",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.urbanvillagelb.com/floorplans",
+   "second_source_url": "https://www.apartments.com/urban-village-apartments-long-beach-ca/0bwhjk2/",
+   "photo_url": "https://images1.apartments.com/i2/mHo-jqY4_zeaYhhoagT4snM8fHX5eRibio09n4oQBlI/116/urban-village-long-beach-ca-1-bedroom.jpg",
+   "listing_updated": "Building site live Dec 14, 2026; apartments.com 2026-12-15",
+   "tier": "candidate",
+   "confidence": "medium",
+   "notes": "CATS NOW CONFIRMED (apartments.com Dec 15). Price edge case: building site shows A3 from $2,285 / A2 from $2,290 (range up to $2,639, likely lease-term dependent), but apartments.com unit prices are $2,311 (#0225, #0427) and $2,316 (#0419), i.e. $11-16 over the cap. Ask for the $2,285 term. Building site intro says every home has in-unit laundry; apartments.com FAQ wording is 'units with in-unit W/D'. Confirm machines in #0427. No special. A5 806 sf is $2,344+ (site) / $2,481 (#0202). Sits on the A Line street-running segment (train bells)."
+  },
+  {
+   "name": "Ambassador Executive Residences (historic Ambassador Apartments)",
+   "address": "35 N Alboni Pl, Unit 107, Long Beach, CA 90802",
+   "neighborhood": "Alamitos Beach",
+   "city": "Long Beach",
+   "year_built": 1925,
+   "unit": "107",
+   "floorplan": "1BR/1BA",
+   "sqft": 750,
+   "base_rent": 2150,
+   "mandatory_fees_monthly": 99,
+   "fees_detail": "$99/mo flat utility fee covering electricity, gas, water, sewer, trash (description); the 'utilities included' section shows no fee, a conflict",
+   "concession": "Free secure garage parking for 6 months",
+   "concession_terms": "Terms/deadline unverified",
+   "net_effective_monthly": 2249,
+   "price_includes_concession": false,
+   "available_date": "2027-01-15",
+   "parking_monthly": "$100/mo assigned garage (free first 6 months)",
+   "cats_allowed": true,
+   "pet_policy": "Cats: 'Allowed' (apartments.com Dec 15). No cat fee or pet rent listed; FAQ says weight limits and extra fees may apply",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "City Rentals (cityrentalsonline.com) per prior research",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.apartments.com/ambassador-executive-residences-llc-long-beach-ca/1se0816/",
+   "second_source_url": "https://www.cityrentalsonline.com/historic-ambassador-apartments",
+   "photo_url": "https://images1.apartments.com/i2/WyO0vuRKNCSU4cccTF2pcLKHAnQXgcJ5HcXxv2olDFg/111/ambassador-executive-residences-llc-long-beach-ca-lobby.jpg",
+   "listing_updated": "2026-12-15 (apartments.com metadata)",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "CATS NOW CONFIRMED. W/D IS THE BLOCKER: amenities say 'Laundry Facilities' and description says 'Onsite Laundry', while features list 'Washer/Dryer' and the FAQ says 'units with in-unit W/D'. Red team rated in-unit W/D very likely false. Must confirm machines inside #107 before ranking. 1925 building, no AC listed; 'Executive Residences' could mean furnished. All-in about $2,249 + $100 parking after month 6."
+  },
+  {
+   "name": "23 N Alboni Pl (townhome-style 1BR)",
+   "address": "23 N Alboni Pl, Long Beach, CA 90802",
+   "neighborhood": "Alamitos Beach",
+   "city": "Long Beach",
+   "year_built": "unverified",
+   "unit": "23",
+   "floorplan": "1BR/1BA townhome-style",
+   "sqft": 750,
+   "base_rent": 2250,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "None listed; security deposit $2,250",
+   "concession": "none",
+   "concession_terms": null,
+   "net_effective_monthly": 2250,
+   "price_includes_concession": false,
+   "available_date": "Conflict: Rentler 'available now' (listing flagged for review); apartments.com (Dec 15) 'Check back soon'",
+   "parking_monthly": "unverified (not mentioned by any source)",
+   "cats_allowed": true,
+   "pet_policy": "Cats allowed; small pets considered; $25/mo pet rent per pet (apartments.com); Rentler lists cats and dogs allowed, deposit N/A",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "Private landlord",
+   "package_handling": "none (private landlord)",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.apartments.com/23-n-alboni-pl-long-beach-ca/c1346zf/",
+   "second_source_url": "https://www.rentler.com/places-for-rent/ca/long-beach/23-n-alboni-pl/11262360",
+   "photo_url": "https://images1.apartments.com/i2/hBKCfhDy-lS4x5BdeFE0VNCxyw1zurQNBFNSLp-N6QM/116/23-n-alboni-pl-long-beach-ca-buildingphoto.jpg",
+   "listing_updated": "apartments.com 2026-12-15; Rentler stored copy, undated ('3 days')",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "CATS NOW CONFIRMED ($25/mo). Parking (hard requirement) still unconfirmed anywhere; Alamitos Beach is street-parking-scarce. Availability is conflicting. Treat as lead to confirm parking + availability."
+  },
+  {
+   "name": "Skyview Apartments",
+   "address": "1867 Temple Ave, Unit 33, Signal Hill, CA 90755",
+   "neighborhood": "Signal Hill",
+   "city": "Signal Hill",
+   "year_built": 1964,
+   "unit": "33",
+   "floorplan": "1BR/1BA",
+   "sqft": 750,
+   "base_rent": 2295,
+   "mandatory_fees_monthly": 41,
+   "fees_detail": "$41/mo Resident Benefits Package (renters insurance + rewards)",
+   "concession": "'Unit Special' flag, terms not shown",
+   "concession_terms": "unverified",
+   "net_effective_monthly": 2336,
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "$75/mo assigned garage (description elsewhere says $50)",
+   "cats_allowed": true,
+   "pet_policy": "Cats and dogs; $75/mo per pet; max 2 (prior pass, apartments.com)",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "unverified",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://apartments.com/skyview-apartments-signal-hill-ca/8fr30b0",
+   "second_source_url": null,
+   "photo_url": "https://images1.apartments.com/i2/0y8tsEonWsCxSUCSQRKWo6f1O72ppaCVCjCHwKWc6aA/116/skyview-apartments-signal-hill-ca-twilight-exterior.jpg",
+   "listing_updated": "2026-12-15 (apartments.com metadata; still in LB/Signal Hill 1BR+cat+W/D filter Dec 15)",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "Not re-fetched this sweep (rate limit); still appears in apartments.com cat + W/D filtered results Dec 15. W/D conflict: description says 'community laundry machines on every floor' vs FAQ in-unit. Base $2,295 but $41 RBP is mandatory, so all-in $2,336 + pet rent $75. Confirm machines in #33."
+  },
+  {
+   "name": "08 Cherry Apartments",
+   "address": "833 Cherry Ave, Long Beach, CA 90813",
+   "neighborhood": "Rose Park / Cherry Ave corridor",
+   "city": "Long Beach",
+   "year_built": "unverified",
+   "unit": "833 Cherry (unit # not given)",
+   "floorplan": "1BR/1BA",
+   "sqft": 718,
+   "base_rent": 1995,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "'fees may apply'",
+   "concession": "none",
+   "concession_terms": null,
+   "net_effective_monthly": 1995,
+   "price_includes_concession": false,
+   "available_date": "1 unit, no date",
+   "parking_monthly": "included (garage, per PadMapper)",
+   "cats_allowed": "unverified",
+   "pet_policy": "Pets under 40 lbs per Zillow (cat-specific terms unverified)",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "unverified",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.padmapper.com/buildings/p485922/08-cherry-apartments-at-833-cherry-ave-long-beach-ca-90813",
+   "second_source_url": "https://www.zillow.com/apartments/long-beach-ca/08-cherry-apartments/CZ7KNJ",
+   "photo_url": "https://img.zumpercdn.com/928010616/1280x960?auto=format",
+   "listing_updated": "PadMapper Dec 14-15 (prior pass); not re-fetched this sweep",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "Carried from prior pass, not re-verified (fetch limit). W/D conflict: PadMapper 'In-Unit Laundry' vs Zillow 'shared on-site laundry'. Cheap with garage included; one call to confirm W/D + cats + availability."
+  }
+ ],
+ "ruled_out": [
+  {
+   "name": "The Pacific (230 W 3rd St, 2020)",
+   "reason": "Cats allowed (max 2, $500 fee, $75/mo) and stacked W/D in-unit, but cheapest 700+ sf 1BR is Gilbert #626 716 sf $2,385 (now), then Atoll #303 $2,410, Marquesas #412 $2,445 (Jan 7). Harbor Group site now shows 'from' $2,412+. No move-in special (only 'hometown hero' discounts for teachers/first responders/military). Base > $2,300 with no concession -> fails. Also $25 valet trash + $2 pest mandatory; garage $125. Watch for a special. Sources: apartmentfinder (Dec 15), harborgroupmanagement.com."
+  },
+  {
+   "name": "The Magnolia (500 W Broadway)",
+   "reason": "Cats OK ($50/mo, max 2), parking $0, but 700+ sf 1BRs start $2,604 (720 sf) / $2,614 (715 sf). Current special '4-6 weeks free on selected units' -> best net about $2,304 on 12 months before pet rent; base > $2,450. Fails. (Zumper, Dec 4 copy)"
+  },
+  {
+   "name": "Volta on Pine (635 Pine Ave)",
+   "reason": "Cats OK ($75/mo, $0 fee), in-unit W/D, but January-window 700+ sf units are $2,541-$2,690 (#525 742 sf $2,585 Jan 9; #224 808 sf $2,690 Jan 2); the $2,404 #225 is not available until Jan 2028. 'Up to 1 month free' -> net ~$2,386+. Parking $100-$200. Fails (RentCafe, Dec)."
+  },
+  {
+   "name": "IMT Gallery 421",
+   "reason": "Cats OK (max 2, $500 dep, $75/mo), in-unit W/D, but A1 720 sf is $2,565 (Jan 9) / $2,640 (Jan 18, Feb 3); no special; ~$150 parking; ~$26/mo in fixed fees. Fails (apartments.com Dec 15)."
+  },
+  {
+   "name": "The Alamitos (Harbor Group)",
+   "reason": "Wallis 734 sf from $2,597; 'up to 6 weeks free' holiday special -> net ~$2,297 before mandatory fees, base > $2,450; W/D in-unit unconfirmed (apartments.com FAQ earlier said no in-unit laundry). Fails base cap and likely W/D."
+  },
+  {
+   "name": "Elevate Long Beach",
+   "reason": "No in-unit washer/dryer (shared on-site laundry per prior apartments.com FAQ); priced 1BRs 588-613 sf. 1 month free special does not fix W/D."
+  },
+  {
+   "name": "Aster (250 E Broadway)",
+   "reason": "700+ sf 1BRs $2,950-$3,385 total monthly (Neptune 710 sf $2,950). 'Up to 6 weeks free + $500 look-and-lease' still far over. RentCafe (Dec 6 copy)."
+  },
+  {
+   "name": "Resa Long Beach",
+   "reason": "Cats OK (max 2, $500 dep, $50/mo), in-unit W/D, but 700+ sf 1BRs $3,038+ (U3 800 sf). 6 weeks free + $1,500 look-and-lease nowhere near. RentCafe (Dec 13)."
+  },
+  {
+   "name": "Burano (442 W Ocean Blvd)",
+   "reason": "Prior pass: 710 sf $2,752+, 816 sf $3,030+, up to 4 weeks free. Dec 15 apartments.com gives only a building-wide 'from $2,277' with no 1BR unit list, no special, cat policy not stated. Not competitive."
+  },
+  {
+   "name": "Oceanaire (150 W Ocean Blvd)",
+   "reason": "1BR $2,772 total monthly with 8 weeks free -> net ~$2,346. Fails (apartments.com filter page Dec 15; unit sqft unverified)."
+  },
+  {
+   "name": "3901 E 11th St Unit 06 / 07",
+   "reason": "$2,295 / $2,320, cats OK ($25/mo), parking $50, but on-site shared laundry only; sqft not listed. Fails W/D."
+  },
+  {
+   "name": "347 Junipero Ave (Carroll Park cottage)",
+   "reason": "$2,250 total, cats OK, but street parking only and 6-month lease; no laundry info. Fails parking."
+  },
+  {
+   "name": "120 W 9th St (Pine & Ninth, craigslist)",
+   "reason": "955 sf 1BR + sunroom, in-unit W/D, cats OK, avail 12/27, '1st month free', but $2,395 base and free street parking only. Fails parking."
+  },
+  {
+   "name": "1107 E Broadway (Ernst & Haas, craigslist Dec 14)",
+   "reason": "780 sf, $1,995, in-unit stackable W/D, cats OK, but street parking only; 6-month term. Fails parking."
+  },
+  {
+   "name": "'Lovely Upgraded 1 Bed/1 Bath Just Moments To CSULB' (craigslist, 808 sf condo, $1,650)",
+   "reason": "Posted 4 times with identical text, no address, contact hidden, far below market for 808 sf with W/D + 2 parking. Likely scam pattern; do not pursue without an address and verified owner."
+  },
+  {
+   "name": "231 Grand Ave (Belmont Heights)",
+   "reason": "Units 2 (750 sf $1,995) and 5 (900 sf $2,100) use a shared laundry room; parking not mentioned (prior pass)."
+  },
+  {
+   "name": "1829 E 4th St Unit 9",
+   "reason": "875 sf, $2,450, pets allowed, but street parking only per prior pass."
+  },
+  {
+   "name": "1111 Orizaba Ave Unit A",
+   "reason": "900 sf, $2,095, in-unit W/D, but 'street parking only' per prior pass."
+  },
+  {
+   "name": "Avana on Pine",
+   "reason": "1BR 662 sf under 700; 950 sf over budget (prior pass)."
+  },
+  {
+   "name": "Edison Long Beach",
+   "reason": "1BRs 620-670 sf (prior pass)."
+  }
+ ],
+ "notes": "Sweep 3, Dec 14-15 2026. Cat policy now confirmed for Urban Village (max 2, $500 dep, $50-75/mo), Ambassador #107 (allowed, fees unstated), 23 N Alboni ($25/mo); Skyview (cats OK, prior). No Long Beach/Signal Hill unit currently confirmed on ALL hard rules: Urban Village is closest (cats + W/D + parking confirmed; unit prices $2,311-2,316 vs site 'from $2,285'). Ambassador fails-or-passes on W/D; 23 N Alboni on parking. Downtown lease-ups with January specials (Magnolia 4-6 wks, Alamitos 6 wks, Volta 1 mo, Resa/Aster 6 wks, Oceanaire 8 wks) all have 700+ sf base rents $2,585-$3,000+, so none reach the near-miss or stretch tiers; The Pacific ($2,385, no special) is the one to watch if it posts a concession. Broad sweep (apartments.com cat+W/D filter for LB and Signal Hill, Belmont Heights condos, Signal Hill 1BR condos, Redfin Cal Heights/Bixby Knolls condos, craigslist LGB 1BR+W/D+cats, Zumper LB) found many in-unit-W/D owner rentals but they failed on street-only parking (Alamitos Beach/Bixby Park/Rose Park are street-parking areas) or shared laundry. WebFetch hourly rate limit hit near the end; NOT checked (worth a follow-up): 1028 E 3rd St #5 (Bixby Park, 760 sf, $2,200, Zumper), The Harrison 3234 E Broadway (Bluff Park, $2,375), The Bluffs 3009 E 3rd St ($2,195), 8th Street Residences 336 E 8th St ($2,195), Del Rio 338 Linden Ave ($2,195), Palm Court 101 Cherry Ave ($2,295), Bay Shore 19 Bay Shore Ave ($2,250), Ocean Shores 40 Cedar Walk (Redfin shows 1BR $2,302 'laundry in unit' vs RentCafe base from $2,527). These came from a Zumper page whose cat/W-D filters may not have applied, so treat as raw leads. Skyview and 08 Cherry were not re-fetched this sweep. No workarounds used."
+}

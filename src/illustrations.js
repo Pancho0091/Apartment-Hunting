@@ -565,6 +565,11 @@
       P("M13.2 9.6a2.3 2.3 0 0 1 2-1.3", 'stroke-width=".7"') + P("M2.5 18.5h19M4.5 18.5V21M19.5 18.5V21M6 18.5v-2M11 18.5v-2M18 18.5v-2", 'stroke-width="1.1"') + P("M20.6 2.4v2.6M19.3 3.7h2.6", 'stroke-width=".8"'),
     parking: P("M5.5 2.5h13a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3v-13a3 3 0 0 1 3-3z") + P("M4.5 4.5h15v15h-15z", 'stroke-width=".5" opacity=".6"') +
       P("M9.5 17V7h3.4a3 3 0 0 1 0 6H9.5", 'stroke-width="1.6"'),
+    cats: P("M5.2 9.6L4.6 3.4l4.6 3.4a8.6 8.6 0 0 1 5.6 0l4.6-3.4-.6 6.2a7.8 7.8 0 0 1 1.3 4.4c0 4.4-3.6 7.3-8.1 7.3s-8.1-2.9-8.1-7.3a7.8 7.8 0 0 1 1.3-4.4z") +
+      P("M5.6 5.6l2 1.6M18.4 5.6l-2 1.6", tint(T.amber, 0.35)) + C(9.1, 12.6, 1, 'fill="currentColor" stroke="none"') + C(14.9, 12.6, 1, 'fill="currentColor" stroke="none"') +
+      P("M11.1 15.2h1.8L12 16.2zM12 16.2v1.2M9.4 18.2c1.2.8 4 .8 5.2 0", 'stroke-width=".8"') + P("M2 14.6l4.6.6M2.4 17.4l4.4-.8M22 14.6l-4.6.6M21.6 17.4l-4.4-.8", 'stroke-width=".6"'),
+    bedroom: P("M4 21.2V3.2h16v18") + P("M2.5 21.2h19") + P("M7 21.2V6h10v15.2", tint(T.sage, 0.35)) + P("M7 21.2V6h10v15.2") +
+      C(14.8, 13.8, .9, 'fill="currentColor" stroke="none"') + P("M9.2 8.5h5.6M9.2 10.5h5.6", 'stroke-width=".6" opacity=".7"'),
     packages: P("M12 2.8l8.5 4.3v9.8L12 21.2l-8.5-4.3V7.1z") + P("M3.5 7.1L12 11.4l8.5-4.3M12 11.4v9.8") + P("M7.7 4.9l8.6 4.4v3.8", 'stroke-width="1.2"') +
       P("M12 11.4l8.5-4.3v9.8L12 21.2z", tint(T.amber, 0.22)) + P("M14.2 15.6l3.6-1.8M14.2 17.4l2.4-1.2", 'stroke-width=".7"')
   };
@@ -589,7 +594,8 @@
       leaf(12, 10, deg(-90), 8, 4, { bg: false, shade: 1, hn: 4 });
   })();
   var REQ_ALIAS = { washer: "wd", laundry: "wd", "w/d": "wd", "washer/dryer": "wd", dryer: "wd", air: "ac", aircon: "ac", "a/c": "ac", cooling: "ac",
-    dishwasher: "dw", dishes: "dw", park: "parking", garage: "parking", car: "parking", package: "packages", parcel: "packages", parcels: "packages", lockers: "packages" };
+    dishwasher: "dw", dishes: "dw", park: "parking", garage: "parking", car: "parking", package: "packages", parcel: "packages", parcels: "packages", lockers: "packages",
+    cat: "cats", pets: "cats", pet: "cats", bed: "bedroom", door: "bedroom", "1br": "bedroom" };
   var FACT_ALIAS = { commute: "drive", road: "drive", cafe: "coffee", cafes: "coffee", noise: "quiet", calm: "quiet", crime: "safety", safe: "safety",
     airport: "lax", plane: "lax", flight: "lax", amenities: "extras", amenity: "extras", gym: "extras", reputation: "rep", reviews: "rep", review: "rep" };
   function icon(set, alias, key, o, cls) {

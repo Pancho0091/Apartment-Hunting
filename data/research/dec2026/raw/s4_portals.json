@@ -1,0 +1,324 @@
+[
+ {
+  "name": "1221 Orange Grove Ave (1BR condo rental)",
+  "address": "1221 S Orange Grove Ave, Los Angeles, CA 90019",
+  "neighborhood": "Mid-City",
+  "city": "Los Angeles",
+  "year_built": "unverified",
+  "unit": "unverified",
+  "floorplan": "unverified",
+  "sqft": 800,
+  "base_rent": 2100,
+  "mandatory_fees_monthly": "unverified",
+  "fees_detail": "Water and trash included. Other fee amounts not listed.",
+  "concession": "none",
+  "concession_terms": "",
+  "net_effective_monthly": "unverified",
+  "price_includes_concession": false,
+  "available_date": "Now",
+  "parking_monthly": "assigned space; cost not listed",
+  "cats_allowed": true,
+  "pet_policy": "Dogs and cats allowed; no deposit, rent or limits listed",
+  "in_unit_wd": true,
+  "wd_type": "unverified",
+  "true_1br": "unverified",
+  "income_or_age_restricted": "no (none stated)",
+  "management_company": "not named; phone (747) 977-8660; rentspree.com application link",
+  "package_handling": "unverified",
+  "internet": "unverified",
+  "wfh_amenities": "unverified",
+  "listing_url": "https://www.apartments.com/1221-orange-grove-ave-los-angeles-ca/rgt25w3/",
+  "second_source_url": "",
+  "photo_url": "",
+  "listing_updated": "2026-12-15 (page metadata)",
+  "tier": "candidate",
+  "confidence": "medium",
+  "notes": "BEST NEW FIND this sweep. 800 sf, $2,100, cats OK, in-unit washer and dryer stated in both description and features, assigned parking, 12-month lease, available now. Caveats: the description writes the address as '1221 S Orange Ave' (vs Orange Grove Ave) and repeats 'Not located in West Hollywood', and no management company is named \u2014 confirm the exact address/unit and parking cost before any deposit. Not found in any prior sweep file.",
+  "source_site": "apartments.com"
+ },
+ {
+  "name": "Clover at Carlton #25",
+  "address": "5643 Carlton Way, Los Angeles, CA 90028",
+  "neighborhood": "Hollywood / East Hollywood",
+  "city": "Los Angeles",
+  "year_built": 1964,
+  "unit": "25",
+  "floorplan": "1 Bed 1 Bath (754-767 sf)",
+  "sqft": 767,
+  "base_rent": 2300,
+  "mandatory_fees_monthly": "unverified",
+  "fees_detail": "unverified",
+  "concession": "One month free with an approved application",
+  "concession_terms": "Term not stated; assume 12-13 mo",
+  "net_effective_monthly": "~2108 on 12 mo if the month free is real",
+  "price_includes_concession": false,
+  "available_date": "Now",
+  "parking_monthly": "covered, gated; cost not listed",
+  "cats_allowed": true,
+  "pet_policy": "Max 2; $50/mo per pet; $500 deposit",
+  "in_unit_wd": "unverified",
+  "wd_type": "unverified",
+  "true_1br": true,
+  "income_or_age_restricted": "no (none stated)",
+  "management_company": "not named (on-site manager)",
+  "package_handling": "unverified",
+  "internet": "unverified",
+  "wfh_amenities": "unverified",
+  "listing_url": "https://www.apartments.com/clover-at-carlton-los-angeles-ca/ybjzevt/",
+  "second_source_url": "",
+  "photo_url": "",
+  "listing_updated": "Dec 2026 (live page)",
+  "tier": "candidate",
+  "confidence": "low",
+  "notes": "Base exactly at the $2,300 cap; all-in ~$2,350 + parking before the special. BLOCKER: the page says in-unit laundry is only in 'select apartments' \u2014 must confirm unit 25 has a W/D. 24-unit 1964 building. Not in any prior sweep file.",
+  "source_site": "apartments.com"
+ },
+ {
+  "name": "Franklin Plaza (Plan A 1BR)",
+  "address": "7230 Franklin Ave, Los Angeles, CA 90046",
+  "neighborhood": "Hollywood (Franklin Village west)",
+  "city": "Los Angeles",
+  "year_built": 1975,
+  "unit": "unverified",
+  "floorplan": "Plan A 1BR/1BA",
+  "sqft": 750,
+  "base_rent": "2195 (starting)",
+  "mandatory_fees_monthly": "unverified",
+  "fees_detail": "unverified",
+  "concession": "RentCafe: one month free on a 13-month lease; $1,000 deposit OAC ('offers vary by floor plan')",
+  "concession_terms": "13-month lease",
+  "net_effective_monthly": "~2026 on 13 mo if the special applies to 1BRs",
+  "price_includes_concession": false,
+  "available_date": "unverified",
+  "parking_monthly": "garage/off-street; price not shown",
+  "cats_allowed": true,
+  "pet_policy": "Max 1 pet; 25 lb limit; $35/mo pet rent",
+  "in_unit_wd": "unverified",
+  "wd_type": "unverified",
+  "true_1br": "unverified",
+  "income_or_age_restricted": "no (none stated)",
+  "management_company": "Property Management Associates",
+  "package_handling": "unverified",
+  "internet": "unverified",
+  "wfh_amenities": "unverified",
+  "listing_url": "https://www.apartments.com/franklin-plaza-los-angeles-ca/8qf81m1/",
+  "second_source_url": "https://www.rentcafe.com/apartments/ca/los-angeles/franklin-plaza/default.aspx",
+  "photo_url": "",
+  "listing_updated": "Dec 2026 (apartments.com live); RentCafe 'updated today'",
+  "tier": "candidate",
+  "confidence": "low",
+  "notes": "W/D CONFLICT: Apartments.com FAQ + RentCafe amenities list Washer/Dryer, but PadMapper lists 'On-Site Laundry' (the FAQ text is often boilerplate). No specific available unit/date shown; photo captions mention 701/714/750 sf units. Worth one phone call: 750 sf at $2,195 with a 13-mo special would be ~$2,060 + $35 cat rent. Not in any prior sweep file.",
+  "source_site": "apartments.com"
+ },
+ {
+  "name": "3500 S Greenville St #47 (condo)",
+  "address": "3500 S Greenville St #47, Santa Ana, CA 92704",
+  "neighborhood": "South Coast / Greenville",
+  "city": "Santa Ana",
+  "year_built": "unverified",
+  "unit": "unverified",
+  "floorplan": "unverified",
+  "sqft": 878,
+  "base_rent": 1950,
+  "mandatory_fees_monthly": "unverified",
+  "fees_detail": "Gas, water, electricity, heat, trash included (per listing)",
+  "concession": "none",
+  "concession_terms": "",
+  "net_effective_monthly": "unverified",
+  "price_includes_concession": false,
+  "available_date": "Now",
+  "parking_monthly": "'designated parking'; cost not listed",
+  "cats_allowed": true,
+  "pet_policy": "Cats allowed; no fees listed",
+  "in_unit_wd": "unverified",
+  "wd_type": "unverified",
+  "true_1br": "unverified",
+  "income_or_age_restricted": "no (none stated)",
+  "management_company": "individual (Scott Schilling, 646 area code)",
+  "package_handling": "unverified",
+  "internet": "unverified",
+  "wfh_amenities": "unverified",
+  "listing_url": "https://www.apartments.com/3500-s-greenville-st-santa-ana-ca-unit-47/ql9mq2y/",
+  "second_source_url": "",
+  "photo_url": "",
+  "listing_updated": "2026-12-15 (page metadata)",
+  "tier": "candidate",
+  "confidence": "low",
+  "notes": "SCAM CAUTION: all utilities included at $1,950 for 878 sf is below market; individual lister with a New York (646) number; marketed for 'short-term stay or corporate housing' yet a 12-month lease. Laundry conflicts (features list W/D + hookup; description says on-site laundry facilities). Do not send money before an in-person showing and ID/ownership check.",
+  "source_site": "apartments.com"
+ },
+ {
+  "name": "4973 W 21st St",
+  "address": "4973 W 21st St, Los Angeles, CA 90016",
+  "neighborhood": "West Adams / Mid-City",
+  "city": "Los Angeles",
+  "year_built": "unverified",
+  "unit": "unverified",
+  "floorplan": "unverified",
+  "sqft": "unverified",
+  "base_rent": 2289,
+  "mandatory_fees_monthly": "unverified",
+  "fees_detail": "unverified",
+  "concession": "none",
+  "concession_terms": "",
+  "net_effective_monthly": "unverified",
+  "price_includes_concession": "unverified",
+  "available_date": "Now",
+  "parking_monthly": "not mentioned",
+  "cats_allowed": true,
+  "pet_policy": "Dogs and cats allowed; fees not listed",
+  "in_unit_wd": true,
+  "wd_type": "unverified",
+  "true_1br": "unverified",
+  "income_or_age_restricted": "unverified",
+  "management_company": "Orion Housing, LLC (310) 616-6684",
+  "package_handling": "unverified",
+  "internet": "unverified",
+  "wfh_amenities": "unverified",
+  "listing_url": "https://www.apartments.com/4973-w-21st-st-los-angeles-ca/34fpvhf/",
+  "second_source_url": "",
+  "photo_url": "",
+  "listing_updated": "2026-12-15 (page metadata)",
+  "tier": "candidate",
+  "confidence": "low",
+  "notes": "Weak lead: page title says 'Room for Rent' while details say 1bd/1ba; no sq ft and no parking info. Only worth a call to ask if it is a whole unit of 700+ sf with off-street parking.",
+  "source_site": "apartments.com"
+ },
+ {
+  "name": "Randolph Lofts",
+  "update_of": "s3_dtla.json lead 'Randolph Lofts' (not on KNOWN4)",
+  "address": "215 W 6th St, Los Angeles, CA 90014",
+  "source_site": "apartments.com",
+  "notes": "Apartments.com (stored copy Oct 12) shows 1BR/1.5BA units 735-945 sf from $1,776 (MH0607, 735 sf, $1,776, avail Dec 10) plus 'ASK US HOW TO GET 2 MONTHS FREE'; cats $50/mo + $500 dep; fees ~$12/mo (SCEP, billing, pest). Still blocked by: W/D only 'in select lofts', loft layouts (enclosed bedroom not stated), parking type/cost unknown. Price data is stale (Oct).",
+  "tier": "candidate",
+  "confidence": "low",
+  "listing_url": "https://www.apartments.com/randolph-lofts-los-angeles-ca/lfw3sqd/"
+ },
+ {
+  "name": "Inspire Colton (Angel City 711 sf / Lotus 716 sf)",
+  "address": "1363 Colton St, Los Angeles, CA 90026",
+  "source_site": "rentcafe.com",
+  "tier": "candidate",
+  "confidence": "low",
+  "sqft": "711-716",
+  "base_rent": "ask for pricing",
+  "cats_allowed": true,
+  "pet_policy": "Max 2; $100/mo pet rent per pet; no deposit",
+  "in_unit_wd": "unverified",
+  "year_built": 2021,
+  "listing_url": "https://www.rentcafe.com/apartments/ca/los-angeles/inspire-colton/default.aspx",
+  "second_source_url": "https://www.apartments.com/inspire-colton-apartments-los-angeles-ca/tsqlvcc/",
+  "notes": "Only 700+ sf 1BR plans are unpriced with no listed units (RentCafe copy Nov 5). Priced 1BR (Hermosa 625 sf, street parking only) is $2,099. $100/mo cat rent is high. W/D 'some units'. Call-only lead; not in prior files."
+ },
+ {
+  "rejected_this_sweep": [
+   {
+    "name": "Skyline Terrace (930 Figueroa Ter)",
+    "reason": "No pets (service animals only); 1BRs 520-655 sf"
+   },
+   {
+    "name": "6125 Horner St #3",
+    "reason": "Laundry ambiguous ('On-Site Laundry'); discount math inconsistent; parking conflict"
+   },
+   {
+    "name": "846 S Mariposa #401",
+    "reason": "660 sf; $2,299 is net of an $860/mo credit on $3,159 base"
+   },
+   {
+    "name": "511 S Alexandria #208",
+    "reason": "541 sf; 'individual locking bedrooms'"
+   },
+   {
+    "name": "537-545 S Catalina",
+    "reason": "680 sf; FAQ says no parking"
+   },
+   {
+    "name": "1244 E 4th St #12 (LB)",
+    "reason": "600 sf; street parking only; W/D select units"
+   },
+   {
+    "name": "518 E 4th St #406/#206 (LB)",
+    "reason": "Senior 62+; street parking; on-site laundry"
+   },
+   {
+    "name": "2330 Effie St",
+    "reason": "360 sf"
+   },
+   {
+    "name": "Parc Meridien",
+    "reason": "648 sf; W/D select units"
+   },
+   {
+    "name": "Kerrwood Manor (LB)",
+    "reason": "On-site laundry rooms"
+   },
+   {
+    "name": "Pacific View Apartment Homes (LB)",
+    "reason": "No in-unit W/D; 807 sf plan call for rent"
+   },
+   {
+    "name": "The Bluffs 3009 E 3rd (LB)",
+    "reason": "593 sf; on-site laundry; no parking"
+   },
+   {
+    "name": "Del Rio 338 Linden (LB)",
+    "reason": "650 sf; no in-unit laundry; no parking"
+   },
+   {
+    "name": "La Grande Maison 211 Grand (LB)",
+    "reason": "777 sf but laundry on each floor, not in unit"
+   },
+   {
+    "name": "Ardmore Homes 860 S Ardmore",
+    "reason": "Coin laundry on every floor"
+   },
+   {
+    "name": "Lyric 1738 Canyon Dr",
+    "reason": "No in-unit laundry"
+   },
+   {
+    "name": "Hollywood Place 7400 Hollywood",
+    "reason": "No in-unit laundry"
+   },
+   {
+    "name": "Willow Brook Apartments 4509-4513 Willow Brook",
+    "reason": "650 sf; street parking only"
+   },
+   {
+    "name": "MSO Rental Homes 457 N Serrano",
+    "reason": "$2,495"
+   },
+   {
+    "name": "Carlton Vista 5535 Carlton Way",
+    "reason": "675 sf"
+   },
+   {
+    "name": "333 N Alexandria",
+    "reason": "432 sf"
+   },
+   {
+    "name": "4284 Moonstone Dr",
+    "reason": "600 sf"
+   },
+   {
+    "name": "Haven Mar Vista",
+    "reason": "1BRs 361-583 sf"
+   },
+   {
+    "name": "Barranca LA",
+    "reason": "No 1BR detail; units 405-805 sf; stale Sept copy"
+   },
+   {
+    "name": "Ocean Elements, The Hive, Villa La Paz, Whiffle Tree, The Streams, Horizon, Echo 116, 1872 Castle, 347 Junipero, 1111 Orizaba, Belmont Station, City Lights on Fig, Premiere Towers, mResidences, Axis, Villa De Adel, M Lofts, 10201 Woodbine, Elevate LB, 1625 Redondo, NEXEN, Radius, WilWest, Thompson, Roya, 689 Catalina, 738 Normandie, Maya, Abbey, Fedora x Trilby, Hana, Mason, Grayson",
+    "reason": "Already screened/rejected in earlier sweeps; reappeared on portals with no change found"
+   },
+   {
+    "name": "235 W 5th St R2 LB ($1,195 for 1,400 sf), 1905 E Florida St LB ($795), 8871 Belmont Cypress ($1,100)",
+    "reason": "Not opened; prices far below market \u2014 treat as likely scams"
+   }
+  ]
+ },
+ {
+  "coverage_note": "Apartments.com cat+W/D+<=$2,300 1BR filter pages fetched for Long Beach, Koreatown, Santa Ana, Mid-City, Echo Park, Irvine (falls back to Riverside/Corona \u2014 no Irvine results), Costa Mesa, Highland Park (returns DTLA/NELA), Palms, San Pedro (0 results), Anaheim, Huntington Beach, Orange, Hollywood, West Adams, Mar Vista, Eagle Rock (returns Koreatown/Echo Park). OC filters all return the same ~25 regional listings, already screened. Redfin: filter URLs ignored; LB and LA city 1BR pages fetched (LA copy stale Oct); Koreatown neighborhood page errored. Apartment List building pages work (search/filter URL errored). RentCafe: LB pet-friendly list page worked; OC W/D page errored. Blocked/failed: Realtor.com (SITE_BLOCKED), ApartmentGuide (robots disallowed), ForRent (client error), Rent.com not tried per instructions. ~230 portal listings screened, ~40 detail pages opened. Several detail fetches returned stored copies from Sep-Nov (noted per item). New qualifying finds: 1 solid (1221 Orange Grove), 2 call-to-confirm W/D (Clover at Carlton #25, Franklin Plaza), 3 weak/low (Greenville #47 scam caution, 4973 W 21st, Inspire Colton). No price changes seen on shortlisted units from these portals (Rosemont Heights now shows $1,938 on apartments.com vs shortlist est $2,125 \u2014 possibly a different unit; worth a check)."
+ }
+]

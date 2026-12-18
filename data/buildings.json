@@ -8,10 +8,10 @@
   "lat": 34.0396,
   "lng": -118.2685,
   "location_note": "Approximate: shell/WebFetch geocoders (Census, Nominatim, ArcGIS) were unreachable from this session, so coordinates were estimated from the DTLA street grid and known landmarks; expect ~100-200 m error. 1420 S Figueroa, east side of Fig opposite LA Convention Center between Pico and Venice; Avant spans two buildings (1360-1500 S Fig).",
-  "sqft": 733,
-  "base_rent": 1921,
-  "effective_rent": 1921,
-  "special": "Up to $1,900 off, applied to month 3 (select units, approved credit)",
+  "sqft": 728,
+  "base_rent": 2007.0,
+  "effective_rent": 2007.0,
+  "special": "6 weeks free requires lease start by Dec 27 — not usable for January",
   "parking_fee": 150.0,
   "year_built": 2014,
   "req": {
@@ -19,15 +19,18 @@
    "ac": "yes",
    "dw": "yes",
    "parking": "yes",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "yes"
   },
   "packages_detail": "Redfin: 'additional fees may apply, such as package delivery, trash, water, amenities' - no amounts; locker type unknown.",
   "ac_evidence": "Not re-checked this pass (was not listed as a gap); keep prior-pass value.",
   "red_flags": "",
   "internet": "unverified",
   "notes": "Hotpads unit A502 (733 sq ft) at $2,117, available now; Redfin shows plan 1D at $2,079. Plans 1A (691 sq ft) and 1G (655 sq ft) are cheaper but under 700. Essex amenities page confirms in-home laundry, dishwasher and central A/C. The concession expires before a January move-in, so expect a different offer then.",
-  "listing_url": "https://www.redfin.com/CA/Los-Angeles/Avant/apartment/103689741",
+  "listing_url": "https://www.apartments.com/avant-los-angeles-ca/dzvg37h",
   "sources": [
+   "https://www.apartments.com/avant-los-angeles-ca/dzvg37h",
    "https://www.redfin.com/CA/Los-Angeles/Avant/apartment/103689741",
    "https://www.essexapartmenthomes.com/apartments/los-angeles/avant/amenities",
    "https://silverdoor.com/avant-apartments-los-angeles-15244",
@@ -106,7 +109,7 @@
    ],
    "note": ""
   },
-  "checked_on": "2026-10-27",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "landlord": "company",
   "my_status": "new",
@@ -195,7 +198,22 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "rent_control": "No (2014)",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2207.0,
+   "cost_includes_parking": true,
+   "why": "Floor plan confirms an enclosed bedroom with a door and a washer/dryer closet; central AC; about $2,207 all-in.",
+   "check_notes": "Poor reviews (1.4/5; package theft reported). No package lockers. LA Live event zone.",
+   "to_confirm": "will they hold C217 to mid-January; why C217 is $70–220 below similar units",
+   "cat_policy": "$500 deposit + $50/mo",
+   "reviews": "1.4/5 (7); reviews say packages sometimes get stolen.",
+   "legal": "Owner Essex settled RealPage class action (company-wide).",
+   "crime": "Mid-to-low for downtown.",
+   "available": "Now",
+   "pet_rent": 50.0
+  }
  },
  {
   "id": "glo",
@@ -206,9 +224,9 @@
   "lat": 34.0522,
   "lng": -118.2632,
   "location_note": "Approximate: shell/WebFetch geocoders (Census, Nominatim, ArcGIS) were unreachable from this session, so coordinates were estimated from the DTLA street grid and known landmarks; expect ~100-200 m error. 1050 Wilshire, between Figueroa and Bixel (City West, near I-110).",
-  "sqft": 810,
-  "base_rent": 2064,
-  "effective_rent": 2064,
+  "sqft": 777,
+  "base_rent": 2181.0,
+  "effective_rent": 2181.0,
   "special": "Up to 1 month free on select homes (new residents; through Oct 24, 2026)",
   "parking_fee": null,
   "year_built": 2008,
@@ -216,18 +234,20 @@
    "wd": "yes",
    "ac": "yes",
    "dw": "yes",
-   "parking": "yes",
-   "packages": "unclear"
+   "parking": "unclear",
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear"
   },
   "packages_detail": "Listings mention 'Package Service With Notifications' / 'Package Receiving'; lockers not stated.",
   "ac_evidence": "Not re-checked this pass (was not listed as a gap); keep prior-pass value.",
   "red_flags": "VeryApt reviews (older): no guest parking; in-unit appliances 'shoddy'; rating 6.9/10",
   "internet": "AT&T Fiber available (Westside Rentals listing)",
   "notes": "Unit 338 at $2,252 (ApartmentAdvisor says 810 sq ft; Hotpads groups it as 730 sq ft). Unit A-211 is $2,357 (763 sq ft) and A-510 is $2,419. Equity Residential. Hotpads search snippet showed an 'Income restricted' tag, but no listing says Glo is income-restricted, so confirm before touring. The photo is of unit 338.",
-  "listing_url": "https://www.apartmentadvisor.com/details/1050-wilshire-blvd-los-angeles-ca-90017",
+  "listing_url": "https://hotpads.com/glo-los-angeles-ca-90017-skfrds/pad",
   "sources": [
-   "https://www.apartmentadvisor.com/details/1050-wilshire-blvd-los-angeles-ca-90017",
    "https://hotpads.com/glo-los-angeles-ca-90017-skfrds/pad",
+   "https://www.apartmentadvisor.com/details/1050-wilshire-blvd-los-angeles-ca-90017",
    "https://www.veryapt.com/ApartmentReview-a2569-glo-los-angeles",
    "https://apartmentlist.com/ca/los-angeles/glo",
    "https://www.westsiderentals.com/los-angeles-ca/glo-g9l29py"
@@ -318,7 +338,7 @@
     }
    ]
   },
-  "checked_on": "2026-10-27",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "landlord": "company",
   "my_status": "new",
@@ -404,7 +424,22 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "rent_control": "No (2008)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2226.0,
+   "cost_includes_parking": false,
+   "why": "Available Jan 9 — the best timing fit; 777 sq ft.",
+   "check_notes": "Parking unpublished, so all-in ~$2,376–2,426. Equity merged with AvalonBay (Vivmark). Mixed reviews: lost packages and roaches on one site.",
+   "to_confirm": "that the den plan has an enclosed bedroom; parking price (unpublished)",
+   "cat_policy": "Up to 3, $45/mo",
+   "reviews": "LucidRents grade D, 191 code violations; roach, repair and hot-water complaints.",
+   "legal": "Equity: CA late-fee case settled ~$22.7M (Jul 2026).",
+   "crime": "Downtown — high.",
+   "available": "Jan 9",
+   "pet_rent": 45.0
+  }
  },
  {
   "id": "jia",
@@ -415,18 +450,20 @@
   "lat": 34.0617,
   "lng": -118.2393,
   "location_note": "Approximate: shell/WebFetch geocoders (Census, Nominatim, ArcGIS) were unreachable from this session, so coordinates were estimated from the DTLA street grid and known landmarks; expect ~100-200 m error. 639 N Broadway, Chinatown core near Alpine St.",
-  "sqft": 849,
-  "base_rent": 2234,
-  "effective_rent": 2234,
-  "special": "Equity 'Special Offer' on unit 255 and several other 1BRs (terms undisclosed)",
+  "sqft": 700,
+  "base_rent": 2222.0,
+  "effective_rent": 2222.0,
+  "special": "None on 1-bedrooms",
   "parking_fee": null,
   "year_built": 2014,
   "req": {
    "wd": "yes",
    "ac": "unclear",
    "dw": "yes",
-   "parking": "yes",
-   "packages": "unclear"
+   "parking": "unclear",
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear"
   },
   "packages_detail": "Not mentioned.",
   "ac_evidence": "No source found states AC type.",
@@ -517,7 +554,7 @@
    ],
    "note": ""
   },
-  "checked_on": "2026-10-27",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "landlord": "company",
   "my_status": "new",
@@ -605,7 +642,22 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 90
+  "area_walk_score": 90,
+  "rent_control": "No (2014)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2267.0,
+   "cost_includes_parking": false,
+   "why": "Clean due diligence and positive reviews; AT&T Fiber; next to the Chinatown A Line.",
+   "check_notes": "Exactly 700 sq ft. All-in ~$2,400–2,500 with parking.",
+   "to_confirm": "parking price (unpublished; garage spots sold separately); fee addenda",
+   "cat_policy": "Up to 3, $500 deposit + $45/mo",
+   "reviews": "Positive (4.2 owner page; 5★ Zumper): security, package lockers, fast repairs.",
+   "legal": "Equity late-fee settlement; 2025 pest/trash-fee suit pending.",
+   "crime": "Chinatown — moderate.",
+   "available": "Now",
+   "pet_rent": 45.0
+  }
  },
  {
   "id": "urban-village-apartments",
@@ -616,26 +668,29 @@
   "lat": 33.7808,
   "lng": -118.1891,
   "location_note": "Estimated: 1081 Long Beach Blvd lies between 10th & 11th St, east side; listings say ~100 ft from A Line station. North edge of downtown (St. Mary/Willmore area), not East Village proper. Geocoders (Census, Nominatim) and WebFetch were unreachable from this sandbox; coordinates estimated from street-grid knowledge plus listing text - verify on a map.",
-  "sqft": 712.0,
-  "base_rent": 2201.0,
-  "effective_rent": 2201.0,
+  "sqft": 712,
+  "base_rent": 2285.0,
+  "effective_rent": 2285.0,
   "special": "none listed",
-  "parking_fee": null,
+  "parking_fee": 50.0,
   "year_built": 2014,
   "req": {
    "wd": "yes",
    "ac": "unclear",
    "dw": "yes",
    "parking": "yes",
-   "packages": "yes"
+   "packages": "yes",
+   "cats": "yes",
+   "bedroom": "yes"
   },
   "packages_detail": "Zumper: '24/7 package lockers' (brand not stated)",
   "ac_evidence": "Zumper: 'Air conditioning' + Nest thermostats; type not stated",
   "red_flags": "",
   "internet": "unverified (listings mention Wi-Fi in common areas only; no fiber provider named)",
   "notes": "HotPads/Zillow show unit New0206 (A2, 712 sf) at $2,201 available now; New0228 at $2,301 and New0225 (A3, 712 sf) at $2,311. RentCafe shows dynamic pricing of $2,387-$3,339 for the 712 sf plans, so prices vary by lease term. Confirm the $2,201 price for the term you want. Pets: 2 dogs and 2 cats, $500 deposit and $50/mo each. Dishwasher and in-home washer/dryer come from ApartmentFinder. Central heat/AC comes from RentCafe. Year built 2014 (ApartmentFinder; LB Post reported a 2014 completion). The listing says parking is a required fee but gives no amount. There is a 5-story parking structure with parking on the same floor as units.",
-  "listing_url": "https://hotpads.com/urban-village-long-beach-ca-90813-ty3895/pad",
+  "listing_url": "https://www.urbanvillagelb.com/floorplans",
   "sources": [
+   "https://www.urbanvillagelb.com/floorplans",
    "https://hotpads.com/urban-village-long-beach-ca-90813-ty3895/pad",
    "https://www.zumper.com/apartment-buildings/1531637/park-avenue-traffic-circle-long-beach-ca",
    "https://lbpost.com/news/place/design/urban-village-development-begins-on-long-beach-blvd"
@@ -731,7 +786,7 @@
    ],
    "note": ""
   },
-  "checked_on": "2026-10-26",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "landlord": "company",
   "my_status": "new",
@@ -815,9 +870,24 @@
    "https://www.greystar.com/blog/photo-week-urban-village-long-beach-ca",
    "https://www.redfin.com/neighborhood/764734/CA/Long-Beach/Sunrise/1-bedroom-apartments-for-rent"
   ],
-  "required_fees_total": null,
+  "required_fees_total": 5.0,
   "freeway_band": "1–2 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "rent_control": "n/a",
+  "dec": {
+   "tier": "Near miss (special needed)",
+   "est_monthly_cost": 2390.0,
+   "cost_includes_parking": true,
+   "why": "Clean DD, 24/7 package lockers, next to the A Line.",
+   "check_notes": "Base now $2,285 but parking ($50–150) + cat rent ($50–75) puts all-in at ~$2,390+; no special.",
+   "to_confirm": "cheapest parking and cat rent; any January special",
+   "cat_policy": "Max 2, $500 deposit + $50–75/mo",
+   "reviews": "5.0 (2).",
+   "legal": "None found.",
+   "crime": "Downtown LB.",
+   "available": "Jan 16",
+   "pet_rent": 50.0
+  }
  },
  {
   "id": "bixel-at-fifth",
@@ -998,7 +1068,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "No true 1-bedrooms listed.",
+   "missing": "Not a true 1BR",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "arancia",
@@ -1020,7 +1096,8 @@
    "ac": "yes",
    "dw": "yes",
    "parking": "yes",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "no"
   },
   "packages_detail": "No package info found; parking described as garages/gated",
   "ac_evidence": "Westside Rentals features include 'central air conditioning' (one snippet just 'air conditioning')",
@@ -1187,7 +1264,13 @@
   ],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 88
+  "area_walk_score": 88,
+  "ruled_out": {
+   "reason": "No pets.",
+   "missing": "Cats",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "thurman-lofts",
@@ -1434,7 +1517,13 @@
   "required_fees_total": 11.82,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "1-bedrooms now start at $2,671; open-concept lofts.",
+   "missing": "Budget (≤ $2,300), Enclosed bedroom",
+   "price": "$2,671+",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "metro-417",
@@ -1648,7 +1737,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Confirmed age-restricted (housing for older persons).",
+   "missing": "No income/age limits",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "fedora-flats",
@@ -2025,7 +2120,13 @@
   ],
   "required_fees_total": 1.5,
   "freeway_band": "1–2 mi",
-  "area_walk_score": 93
+  "area_walk_score": 93,
+  "ruled_out": {
+   "reason": "Now $2,289 with fees and W/D in the 719 sq ft 1BR (Dec 13 ad), but parking and cat fees push it over $2,300; elevator and alarm complaints.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "$2,289 + parking + cat",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "616-kenmore",
@@ -2047,7 +2148,8 @@
    "ac": "unclear",
    "dw": "yes",
    "parking": "yes",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "no"
   },
   "packages_detail": "No package info found; secure garage parking",
   "ac_evidence": "Westside Rentals mentions only 'smart thermostats'; no AC type stated",
@@ -2224,7 +2326,13 @@
   ],
   "required_fees_total": null,
   "freeway_band": "1–2 mi",
-  "area_walk_score": 93
+  "area_walk_score": 93,
+  "ruled_out": {
+   "reason": "No pets.",
+   "missing": "Cats",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "104-brookstone-apartments",
@@ -2418,7 +2526,13 @@
   ],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Termite, water-bug and discolored-water complaints; parking fee unknown.",
+   "missing": "Pests / water quality, Parking",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "latitude-ii",
@@ -2440,7 +2554,8 @@
    "ac": "unclear",
    "dw": "yes",
    "parking": "unclear",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "no"
   },
   "packages_detail": "No package info; HotPads: 'contact Latitude Ii for tenant parking details'",
   "ac_evidence": "No AC info found; HotPads says 'in unit laundry' but Westside Rentals marks washer/dryer with asterisk (not all units); 1969 build",
@@ -2613,7 +2728,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 89
+  "area_walk_score": 89,
+  "ruled_out": {
+   "reason": "No pets.",
+   "missing": "Cats",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "vista-apartments",
@@ -3201,7 +3322,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Over budget all-in and/or serious safety or package issues.",
+   "missing": "Budget (≤ $2,300), Safety / package issues",
+   "price": "Over $2,300 all-in",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "pegasus",
@@ -3416,7 +3543,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Bedroom closed by bi-fold doors, not a real door.",
+   "missing": "Enclosed bedroom",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "mresidences-olympic-olive",
@@ -3832,7 +3965,13 @@
   "required_fees_total": 1,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Now $2,533+.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "$2,533+",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "1400-fig-apartments",
@@ -3843,10 +3982,10 @@
   "lat": 34.04,
   "lng": -118.2683,
   "location_note": "Approximate: shell/WebFetch geocoders (Census, Nominatim, ArcGIS) were unreachable from this session, so coordinates were estimated from the DTLA street grid and known landmarks; expect ~100-200 m error. 1400 S Figueroa; Urbanize LA says it sits between Avant's two buildings.",
-  "sqft": 758,
-  "base_rent": 2195,
-  "effective_rent": 2195,
-  "special": "none",
+  "sqft": 729,
+  "base_rent": 2325.0,
+  "effective_rent": 2325.0,
+  "special": "No special currently shown",
   "parking_fee": 175.0,
   "year_built": 2020,
   "req": {
@@ -3854,15 +3993,18 @@
    "ac": "unclear",
    "dw": "yes",
    "parking": "yes",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear"
   },
   "packages_detail": "Not found.",
   "ac_evidence": "Only evidence: appears in Redfin's 'apartments with air conditioning' list; type not stated.",
   "red_flags": "",
   "internet": "unverified (high-speed internet listed, no provider named)",
   "notes": "Unit 613 (B5, 758 sq ft) is $2,195, available now. Also B4 unit 604 (738 sq ft) at $2,350, avail Nov 4, which is over the base cap. Description says 'W/D in every home'; the FAQ wording is softer ('has units with'). AC type is not specified. Gated parking. This building sits at the DTLA/South Park edge and may overlap a downtown search.",
-  "listing_url": "https://www.apartments.com/1400-fig-apartments-los-angeles-ca/838zj23/",
+  "listing_url": "https://www.point2homes.com/US/Apartment-Buildings/CA/Los-Angeles/Downtown-Los-Angeles/1400-FIG-Apartments/151300831.html",
   "sources": [
+   "https://www.point2homes.com/US/Apartment-Buildings/CA/Los-Angeles/Downtown-Los-Angeles/1400-FIG-Apartments/151300831.html",
    "https://www.apartments.com/1400-fig-apartments-los-angeles-ca/838zj23/",
    "https://urbanize.la/post/more-apartments-underway-south-park",
    "https://www.redfin.com/city/11203/CA/Los-Angeles/apartments-with-air-conditioning-for-rent/page-3",
@@ -3930,7 +4072,7 @@
    ],
    "note": ""
   },
-  "checked_on": "2026-10-27",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "landlord": "company",
   "my_status": "new",
@@ -4014,7 +4156,22 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "rent_control": "No",
+  "dec": {
+   "tier": "Near miss (special needed)",
+   "est_monthly_cost": 2535.0,
+   "cost_includes_parking": true,
+   "why": "Clean due diligence.",
+   "check_notes": "Over $2,300 without a special.",
+   "to_confirm": "any January special",
+   "cat_policy": "$35/mo",
+   "reviews": "Thin.",
+   "legal": "None found.",
+   "crime": "Downtown.",
+   "available": "Now",
+   "pet_rent": 35.0
+  }
  },
  {
   "id": "olympic-by-windsor",
@@ -4632,7 +4789,13 @@
   "required_fees_total": 6.49,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "ruled_out": {
+   "reason": "Over budget all-in and/or serious safety or package issues.",
+   "missing": "Budget (≤ $2,300), Safety / package issues",
+   "price": "Over $2,300 all-in",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "lake-dianne",
@@ -4845,7 +5008,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": null
+  "area_walk_score": null,
+  "ruled_out": {
+   "reason": "Now $2,437+ with hookups only.",
+   "missing": "Budget (≤ $2,300), In-unit W/D",
+   "price": "$2,437+",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "the-orsini",
@@ -4867,7 +5036,8 @@
    "ac": "unclear",
    "dw": "yes",
    "parking": "yes",
-   "packages": "yes"
+   "packages": "yes",
+   "cats": "no"
   },
   "packages_detail": "Not found.",
   "ac_evidence": "ForRent and ApartmentList list 'Air Conditioning'; not stated as central.",
@@ -5061,7 +5231,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 90
+  "area_walk_score": 90,
+  "ruled_out": {
+   "reason": "No pets.",
+   "missing": "Cats",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "courtyard-apartments-at-la-pat-place",
@@ -5072,9 +5248,9 @@
   "lat": 33.76,
   "lng": -117.993,
   "location_note": "LOW CONFIDENCE. Address is in WESTMINSTER (92683), not Garden Grove; La Pat Pl runs 13400-14000 blocks, listing says walkable to Westminster Center and near 405/22/605. Sale listing gives 13812 La Pat Pl for the same complex. Geocoders (Census, Nominatim) and WebFetch were unreachable from this sandbox; coordinates estimated from street-grid knowledge plus listing text - verify on a map.",
-  "sqft": 700.0,
-  "base_rent": 2197.0,
-  "effective_rent": 2197.0,
+  "sqft": 700,
+  "base_rent": 2272.0,
+  "effective_rent": 2272.0,
   "special": "none",
   "parking_fee": 0,
   "year_built": 1963,
@@ -5083,15 +5259,18 @@
    "ac": "no",
    "dw": "yes",
    "parking": "yes",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear"
   },
   "packages_detail": "No package system mentioned. 30-unit 1961 courtyard building, 49 parking spaces, front/rear security gates. Address listed as 13812 La Pat Pl in most sources (13872 on some Redfin pages).",
   "ac_evidence": "CBRE sale report (rebusinessonline): renovated units have 'a wall-mounted A/C unit' along with washers/dryers. Wall unit, not central.",
   "red_flags": "",
   "internet": "unverified (listed only as 'Cable Ready')",
   "notes": "Available now. Listing says 'In Home Washer and Dryer', quartz counters, stainless appliances and a dishwasher. HotPads also confirms 700 sf at $2,197. Pets: dogs and cats, $400 deposit plus $50/mo, max 2. 700 sf is exactly at the minimum. Confirm the AC type: an older building could have wall units, which would be a fail.",
-  "listing_url": "https://www.forrent.com/ca/westminster/courtyard-apartments-at-la-pat-place/vsx5qyd",
+  "listing_url": "https://www.rentcafe.com/apartments/ca/westminster/courtyard-apartments-at-la-pat-place/default.aspx",
   "sources": [
+   "https://www.rentcafe.com/apartments/ca/westminster/courtyard-apartments-at-la-pat-place/default.aspx",
    "https://www.forrent.com/ca/westminster/courtyard-apartments-at-la-pat-place/vsx5qyd",
    "https://rebusinessonline.com/cbre-negotiates-10m-sale-of-la-pat-courtyard-apartments-in-westminster-california/",
    "https://www.apartmentfinder.com/California/Westminster-Apartments/Courtyard-Apartments-At-La-Pat-Place-Apartments-7rxcmyw",
@@ -5163,7 +5342,7 @@
    "notes": "Page fetches failed (DNS errors); everything here comes from search-result snippets.",
    "note": ""
   },
-  "checked_on": "2026-10-26",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "landlord": "company",
   "my_status": "new",
@@ -5249,7 +5428,22 @@
   ],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": null
+  "area_walk_score": null,
+  "rent_control": "n/a (OC)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2322.0,
+   "cost_includes_parking": false,
+   "why": "Best OC option: in-home washer/dryer, cats confirmed.",
+   "check_notes": "Price rose from $2,197 in October. Almost no reviews.",
+   "to_confirm": "carport fee; exact sq ft (700 from one old source); floor plan",
+   "cat_policy": "Max 2, $400 deposit + $50/mo each",
+   "reviews": "1 review (4.0, noise 2/5).",
+   "legal": "None found.",
+   "crime": "Not checked at address level.",
+   "available": "Now",
+   "pet_rent": 50.0
+  }
  },
  {
   "id": "palmera",
@@ -5427,7 +5621,13 @@
   ],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 46
+  "area_walk_score": 46,
+  "ruled_out": {
+   "reason": "Washer/dryer hookups in select units only; the cheap unit is no longer listed.",
+   "missing": "In-unit W/D",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "wilshire-valencia",
@@ -5438,26 +5638,29 @@
   "lat": 34.0563,
   "lng": -118.27,
   "location_note": "Approximate: shell/WebFetch geocoders (Census, Nominatim, ArcGIS) were unreachable from this session, so coordinates were estimated from the DTLA street grid and known landmarks; expect ~100-200 m error. Wilshire & Valencia, just west of I-110 (Westlake south / City West).",
-  "sqft": 715.0,
-  "base_rent": 2053.0,
-  "effective_rent": 1711.0,
-  "special": "Up to 2 months free (restrictions apply)",
-  "parking_fee": null,
+  "sqft": 715,
+  "base_rent": 2128.0,
+  "effective_rent": 1803.0,
+  "special": "Up to 2 months free",
+  "parking_fee": 100.0,
   "year_built": 2016,
   "req": {
-   "wd": "yes",
+   "wd": "unclear",
    "ac": "yes",
    "dw": "yes",
    "parking": "yes",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear"
   },
   "packages_detail": "Listing says 'Package Service'; lockers not confirmed by any source found (prior note of a resident review mentioning secure lockers not re-verified). Underground garage; fee not found.",
   "ac_evidence": "Rental listing states 'Central A/C' (another lists 'Air Conditioning').",
   "red_flags": "VeryApt: 8.0/10 overall from only 3 reviews; management sub-score 6.7.",
   "internet": "unverified",
   "notes": "Pricing comes from a Westside Rentals mirror that may be stale (one plan shows availability 'Jun. 29'). VeryApt lists 1BR from $2,125+. It sits at the far western edge of City West, near Union Ave and Westlake, so confirm it fits the area. No direct photo URL found.",
-  "listing_url": "https://prod-release.westsiderentals.com/los-angeles-ca/wilshire-valencia-h4511e3",
+  "listing_url": "https://www.rentcafe.com/apartments/ca/los-angeles/wilshire-valencia0/default.aspx",
   "sources": [
+   "https://www.rentcafe.com/apartments/ca/los-angeles/wilshire-valencia0/default.aspx",
    "https://prod-release.westsiderentals.com/los-angeles-ca/wilshire-valencia-h4511e3",
    "https://www.veryapt.com/ApartmentReview-a15941-wilshirevalencia-los-angeles",
    "https://www.multihousingnews.com/post/kfa-completes-wilshire-valencia-development-in-la/"
@@ -5555,7 +5758,7 @@
    "notes": "Page fetches failed (DNS errors); everything here comes from search-result snippets.",
    "note": ""
   },
-  "checked_on": "2026-10-26",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "landlord": "company",
   "my_status": "new",
@@ -5641,9 +5844,24 @@
    "https://veryapt.com/ApartmentReview-a15941-wilshire-valencia-los-angeles",
    "https://www.multihousingnews.com/kfa-completes-wilshire-valencia-development-in-la/"
   ],
-  "required_fees_total": null,
+  "required_fees_total": 25.0,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 88
+  "area_walk_score": 88,
+  "rent_control": "No (2016)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 1978.0,
+   "cost_includes_parking": true,
+   "why": "Deepest discount: about $1,803 net with 2 months free; package lockers and concierge.",
+   "check_notes": "Laundry contradiction unresolved. About 0.4 mi from MacArthur Park. Management now Greystar.",
+   "to_confirm": "photo of the washer and dryer in #207 (Apartments.com says no in-unit laundry); valet trash $25",
+   "cat_policy": "Max 2, 50 lb, $50/mo",
+   "reviews": "Positive on security, package lockers and maintenance speed.",
+   "legal": "Greystar: $24M FTC hidden-fee settlement (Dec 2025).",
+   "crime": "High: 59 robberies, 92 aggravated assaults within ¼ mi.",
+   "available": "Dec 22",
+   "pet_rent": 50.0
+  }
  },
  {
   "id": "avila-at-rancho-santa-margarita",
@@ -6051,7 +6269,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 81
+  "area_walk_score": 81,
+  "ruled_out": {
+   "reason": "$2,350+ with no special.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "$2,350+",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "the-magnolia",
@@ -6245,7 +6469,13 @@
   ],
   "required_fees_total": null,
   "freeway_band": "1–2 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "ruled_out": {
+   "reason": "Base rose to $2,604; best case ~$2,304 net with the shorter special.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "$2,604 base (~$2,304 net)",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "volta-on-pine",
@@ -6447,7 +6677,13 @@
   ],
   "required_fees_total": 5.78,
   "freeway_band": "1–2 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "ruled_out": {
+   "reason": "January units $2,541–2,690.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "$2,541–2,690",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "luna-on-wilshire",
@@ -6645,7 +6881,13 @@
   ],
   "required_fees_total": null,
   "freeway_band": "1–2 mi",
-  "area_walk_score": 93
+  "area_walk_score": 93,
+  "ruled_out": {
+   "reason": "Prices already include an 18-month credit; still over $2,300.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "Over $2,300 even with credit",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "the-rosenell",
@@ -7031,7 +7273,13 @@
   ],
   "required_fees_total": null,
   "freeway_band": "1–2 mi",
-  "area_walk_score": 93
+  "area_walk_score": 93,
+  "ruled_out": {
+   "reason": "Prices already include an 18-month credit; still over $2,300.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "Over $2,300 even with credit",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "hana",
@@ -7255,7 +7503,8 @@
    "ac": "yes",
    "dw": "yes",
    "parking": "yes",
-   "packages": "yes"
+   "packages": "yes",
+   "cats": "no"
   },
   "packages_detail": "Tenant review cites package lockers; listing cites mail room package acceptance.",
   "ac_evidence": "VeryApt: 'Living Room - Central A/C' (prior pass).",
@@ -7452,7 +7701,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "No pets.",
+   "missing": "Cats",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "the-piero",
@@ -7474,7 +7729,8 @@
    "ac": "yes",
    "dw": "yes",
    "parking": "yes",
-   "packages": "yes"
+   "packages": "yes",
+   "cats": "no"
   },
   "packages_detail": "Concierge / package receiving; 24-hour front desk (prior pass).",
   "ac_evidence": "VeryApt: 'Central A/C' (prior pass).",
@@ -7659,7 +7915,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "No pets.",
+   "missing": "Cats",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "onyx",
@@ -8068,7 +8330,13 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "$2,345 with no special on 1-bedrooms.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "$2,345",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "the-paramount-platinum-triangle",
@@ -8079,10 +8347,10 @@
   "lat": 33.805,
   "lng": -117.884,
   "location_note": "Estimated: 1781 S Campton Ave in the Platinum Triangle near Katella/State College (Hoodline places it in PT; 400-unit JPI building). Geocoders (Census, Nominatim) and WebFetch were unreachable from this sandbox; coordinates estimated from street-grid knowledge plus listing text - verify on a map.",
-  "sqft": 724.0,
+  "sqft": 750,
   "base_rent": 2499.0,
-  "effective_rent": 2187.0,
-  "special": "Up to 6 weeks free on base rent, select units",
+  "effective_rent": 2188.0,
+  "special": "Up to 6 weeks free",
   "parking_fee": 125.0,
   "year_built": 2017,
   "req": {
@@ -8090,15 +8358,18 @@
    "ac": "unclear",
    "dw": "yes",
    "parking": "yes",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear"
   },
   "packages_detail": "VeryApt lists 'Package Receiving' only. $125 parking from input listing, not re-verified.",
   "ac_evidence": "Greystar (official): 'Air Conditioner' in feature list, no type; Point2Homes: 'air conditioner, ceiling fan, and electronic thermostat'.",
   "red_flags": "",
   "internet": "unverified (Greystar: residents set up their own internet)",
   "notes": "BORDERLINE: $2,499 is the TOTAL monthly price including required fees. Base rent is not broken out, so it may or may not be at or below the $2,450 near-miss cap. Greystar confirms an in-unit washer/dryer in every unit. Units available: S137 (Nov 6), N105 (Nov 13), N447 (Dec 17). Pets $75/mo. Parking adds $125/mo.",
-  "listing_url": "https://www.forrent.com/ca/anaheim/the-paramount-platinum-triangle/fde2qys",
+  "listing_url": "https://www.westsiderentals.com/anaheim-ca/the-paramount-platinum-triangle-vde2hye",
   "sources": [
+   "https://www.westsiderentals.com/anaheim-ca/the-paramount-platinum-triangle-vde2hye",
    "https://www.forrent.com/ca/anaheim/the-paramount-platinum-triangle/fde2qys",
    "https://www.greystar.com/properties/anaheim-ca/the-paramount-platinum-triangle/floorplans",
    "https://www.veryapt.com/ApartmentReview-a25306-the-paramount-platinum-triangle-anaheim"
@@ -8197,7 +8468,7 @@
    ],
    "note": ""
   },
-  "checked_on": "2026-10-26",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "landlord": "company",
   "my_status": "new",
@@ -8294,7 +8565,22 @@
   ],
   "required_fees_total": 6.11,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 46
+  "area_walk_score": 46,
+  "rent_control": "n/a",
+  "dec": {
+   "tier": "Stretch (big special)",
+   "est_monthly_cost": 2388.0,
+   "cost_includes_parking": true,
+   "why": "Best-reviewed OC building (4.0 from 133).",
+   "check_notes": "$5 per package fee; Greystar settlements.",
+   "to_confirm": "that S123 gets 6 weeks",
+   "cat_policy": "$500 deposit + $75/mo",
+   "reviews": "4.0 (133).",
+   "legal": "Greystar FTC/AG settlements.",
+   "crime": "Not checked.",
+   "available": "Jan 15",
+   "pet_rent": 75.0
+  }
  },
  {
   "id": "the-edward-apartments",
@@ -9824,18 +10110,20 @@
   "lat": 34.0466,
   "lng": -118.2313,
   "location_note": "approximate coordinates estimated from street location (no geocoder available; page fetches blocked) - verify",
-  "sqft": null,
-  "base_rent": 2232.0,
-  "effective_rent": 2232.0,
-  "special": "'1 MONTH FREE' banner appeared near the One Santa Fe entry on Redfin's Arts District page, but may belong to a neighboring building",
+  "sqft": 713,
+  "base_rent": 2281.0,
+  "effective_rent": 2281.0,
+  "special": "Up to 1 month free + $1,000 (\"ask us\")",
   "parking_fee": null,
-  "year_built": null,
+  "year_built": 2015,
   "req": {
    "wd": "unclear",
    "ac": "unclear",
    "dw": "unclear",
    "parking": "unclear",
-   "packages": "unclear"
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear"
   },
   "packages_detail": null,
   "ac_evidence": "Not found in snippets",
@@ -9845,8 +10133,9 @@
   ],
   "internet": null,
   "notes": "Plan 1BR (sq ft not found). Redfin Arts District page: 1BR from $2,232, studio $1,990, 34 units available (undated). Seen on 2026-10-26.",
-  "listing_url": "https://www.redfin.com/neighborhood/91/CA/Los-Angeles/Arts-District/cheap-apartments-for-rent",
+  "listing_url": "https://www.rentcafe.com/apartments/ca/los-angeles/one-santa-fe-residential/default.aspx",
   "sources": [
+   "https://www.rentcafe.com/apartments/ca/los-angeles/one-santa-fe-residential/default.aspx",
    "https://www.redfin.com/neighborhood/91/CA/Los-Angeles/Arts-District/cheap-apartments-for-rent"
   ],
   "reviews": {
@@ -9934,7 +10223,7 @@
     "https://www.multifamilypress.com/categories/property-acquisitions/2355-jll-closes-sale-of-los-angeles-apartment-community"
    ]
   },
-  "checked_on": "2026-10-26",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "my_status": "new",
   "my_note": "",
@@ -9943,7 +10232,7 @@
   "owner_type": "institutional",
   "platform": "Redfin (search snippet)",
   "hoa_amenities": null,
-  "rent_control": null,
+  "rent_control": "No (2015)",
   "scam_flags": "",
   "detail": {
    "costs": {
@@ -10015,9 +10304,23 @@
    }
   },
   "detail_sources": [],
-  "required_fees_total": null,
+  "required_fees_total": 43.0,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 82
+  "area_walk_score": 82,
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2374.0,
+   "cost_includes_parking": false,
+   "why": "Lowest crime of the downtown buildings; Arts District cafés; January move-in dates.",
+   "check_notes": "All-in ~$2,330–2,580 depending on parking. Renter rating 2.7.",
+   "to_confirm": "W/D in this unit (\"some units\"); market-rate status in writing; parking price; bedroom layout",
+   "cat_policy": "Max 2, $50/mo",
+   "reviews": "2.7/5; tenant protest blog (~2020): unanswered emails, gates left open, deposit charges, 2-month early-termination fee.",
+   "legal": "RealPage settlement (company-wide).",
+   "crime": "Lowest of downtown set.",
+   "available": "Now / January",
+   "pet_rent": 50.0
+  }
  },
  {
   "id": "6633-yucca-st-unit-203",
@@ -22640,18 +22943,20 @@
   "lat": 33.617,
   "lng": -117.701,
   "location_note": "Laguna Hills is not a scored neighborhood yet; using the nearest one, Mission Viejo. Estimated from street address (approximate; not geocoded by a service).",
-  "sqft": 739.0,
-  "base_rent": 2309.0,
-  "effective_rent": 2309.0,
-  "special": null,
+  "sqft": 736,
+  "base_rent": 2338.0,
+  "effective_rent": 2255.0,
+  "special": "$1,000 one-time credit",
   "parking_fee": null,
-  "year_built": null,
+  "year_built": 1978,
   "req": {
-   "wd": "unclear",
+   "wd": "yes",
    "ac": "unclear",
    "dw": "unclear",
-   "parking": "unclear",
-   "packages": "unclear"
+   "parking": "yes",
+   "packages": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear"
   },
   "packages_detail": null,
   "ac_evidence": null,
@@ -22660,8 +22965,9 @@
   ],
   "internet": null,
   "notes": "Plan 1 bed / 1 bath. Redfin snapshots (seen 2026-10-26 via search): 1BR 739 sq ft at $2,309+ and $2,401/mo. Seen on 2026-10-26.",
-  "listing_url": "https://www.redfin.com/neighborhood/111929/CA/Laguna-Hills/Central-Laguna-Hills/1-bedroom-apartments-for-rent",
+  "listing_url": "https://www.zillow.com/apartments/laguna-hills-ca/sofi-laguna-hills/5XjxRd",
   "sources": [
+   "https://www.zillow.com/apartments/laguna-hills-ca/sofi-laguna-hills/5XjxRd",
    "https://www.redfin.com/neighborhood/111929/CA/Laguna-Hills/Central-Laguna-Hills/1-bedroom-apartments-for-rent",
    "https://www.redfin.com/zipcode/92653/1-bedroom-apartments-for-rent"
   ],
@@ -22678,7 +22984,7 @@
     "summary": ""
    }
   },
-  "checked_on": "2026-10-26",
+  "checked_on": "2026-12-15",
   "source": "claude",
   "my_status": "new",
   "my_note": "",
@@ -22687,7 +22993,7 @@
   "owner_type": "Institutional (Sofi brand)",
   "platform": "Redfin",
   "hoa_amenities": null,
-  "rent_control": null,
+  "rent_control": "n/a",
   "scam_flags": "",
   "detail": {
    "costs": {
@@ -22762,7 +23068,21 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 36
+  "area_walk_score": 36,
+  "dec": {
+   "tier": "Near miss (special needed)",
+   "est_monthly_cost": 2305.0,
+   "cost_includes_parking": false,
+   "why": "Quiet, well maintained.",
+   "check_notes": "Over the cap before fees.",
+   "to_confirm": "mandatory fees; parking",
+   "cat_policy": "Up to 2, $50/mo each",
+   "reviews": "3.5 (17).",
+   "legal": "None found.",
+   "crime": "Low.",
+   "available": "Now",
+   "pet_rent": 50.0
+  }
  },
  {
   "id": "arta-apartments",
@@ -23978,7 +24298,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "$2,370+ with no special.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "$2,370+",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "mozaic-at-union-station",
@@ -24115,7 +24441,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 90
+  "area_walk_score": 90,
+  "ruled_out": {
+   "reason": "Metro environmental review projects ~6 years of construction noise above city limits.",
+   "missing": "Construction noise (~6 yrs)",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "blossom-plaza",
@@ -26474,7 +26806,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 90
+  "area_walk_score": 90,
+  "ruled_out": {
+   "reason": "1BRs top out at 641 sq ft",
+   "missing": "700+ sq ft",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "gas-company-lofts",
@@ -26485,9 +26823,9 @@
   "lat": 34.0478,
   "lng": -118.26,
   "location_note": "approximate block-level coordinates from street address (not verified with a geocoder)",
-  "sqft": 837.0,
-  "base_rent": 2027.0,
-  "effective_rent": 1814.0,
+  "sqft": 1181,
+  "base_rent": 2437,
+  "effective_rent": 2437,
   "special": "Zillow: lease-signing savings up to $2,550; Redfin snapshot: 6 weeks free (unit type unclear)",
   "parking_fee": null,
   "year_built": null,
@@ -26502,7 +26840,7 @@
   "ac_evidence": "Listing features: 'Central A / C, Heat: Forced Air' (aggregator snippet)",
   "red_flags": "Year built/conversion year not confirmed (1920s-era building per listings); 53 of 251 units are affordable (not all market rate); some listings also mention shared building laundry so confirm W/D in the specific unit; parking fee unknown.",
   "internet": null,
-  "notes": "Plan Open One Bedroom Loft (1BR/1BA); sqft: 924-1,180 (one source) or 837-1,160 (another); building range 588-1,305. Open 1BR loft quoted $2,027-$2,077; other snippets: 1BR from $2,039, Zillow 1BR $2,017 and $2,499; unit 1208 (1,193 sq ft) $2,818. Dates unclear. Seen on 2026-11-05 (search snippets; listing dates often unclear).",
+  "notes": "Nov 5 (building's availability page): washer/dryer is listed only on some units, so pick one of those. 1BRs with W/D: #0502 1,181 sq ft $2,437 (available 12/07), #0601 1,160 sq ft $2,447 (11/10), #0501 1,160 sq ft $2,537 (11/04). #0221 1BR 924 sq ft $1,969 (12/05) does NOT list a W/D; floor 2 has a shared laundry room. Studios with a bedroom nook, no W/D listed: #0911 867 sq ft $1,547 (12/18), #0222 830 sq ft $1,917, #0219 717 sq ft $1,697 (01/01/2027). Prices are starting base rent and vary by lease term and move-in date. Mandatory fees: LA Systematic Code Enforcement Program $2.83/mo + ConService billing $3.32/mo; utilities, parking, storage and pets are extra. If Zillow's 'lease-signing savings up to $2,550' still applies, #0502 nets about $2,225/mo on 12 months. Not shown on the page: central AC, dishwasher, parking price; confirm.\n\nPlan Open One Bedroom Loft (1BR/1BA); sqft: 924-1,180 (one source) or 837-1,160 (another); building range 588-1,305. Open 1BR loft quoted $2,027-$2,077; other snippets: 1BR from $2,039, Zillow 1BR $2,017 and $2,499; unit 1208 (1,193 sq ft) $2,818. Dates unclear. Seen on 2026-11-05 (search snippets; listing dates often unclear).",
   "listing_url": "https://www.apartments.com/gas-company-lofts-los-angeles-ca/3ygw8sd/",
   "sources": [
    "https://www.apartments.com/gas-company-lofts-los-angeles-ca/3ygw8sd/",
@@ -26526,7 +26864,7 @@
     "summary": "Thin review data: VeryApt 6.5/10 (2 reviews, mgmt 6.0); 2019 ForRent review praised sense of community; Lucid Rents has 17 reviews (only one positive excerpt seen)."
    }
   },
-  "checked_on": "2026-10-26",
+  "checked_on": "Availability page screenshots shared by Daniel, 2026-11-05",
   "source": "claude",
   "my_status": "new",
   "my_note": "",
@@ -27028,7 +27366,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Building's own site shows no 700+ sq ft unit available.",
+   "missing": "Cats, 700+ sq ft",
+   "price": "—",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "beaudry",
@@ -29292,7 +29636,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "ruled_out": {
+   "reason": "About $2,550 all-in with $185 parking, fees and cat rent; no special.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "~$2,550 all-in",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "grether-grether-loft-building",
@@ -31979,7 +32329,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "ruled_out": {
+   "reason": "All $2,550+ for 700+ sq ft even with specials.",
+   "missing": "Budget (≤ $2,300)",
+   "price": "$2,550+",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "888-at-grand-hope-park",
@@ -32511,7 +32867,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "ruled_out": {
+   "reason": "Over budget all-in and/or serious safety or package issues.",
+   "missing": "Budget (≤ $2,300), Safety / package issues",
+   "price": "Over $2,300 all-in",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "condo-elleven-1111-s-grand-ave-819",
@@ -33571,7 +33933,13 @@
   ],
   "required_fees_total": 35,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 93
+  "area_walk_score": 93,
+  "ruled_out": {
+   "reason": "Carter Residential, poor reviews; prices already include concessions.",
+   "missing": "Budget (≤ $2,300), Bad reviews",
+   "price": "Over $2,300 at full rent",
+   "on": "2026-12-15"
+  }
  },
  {
   "id": "broadway-palace",
@@ -38363,5 +38731,2768 @@
   "required_fees_total": null,
   "freeway_band": "1–2 mi",
   "area_walk_score": null
+ },
+ {
+  "id": "rosemont-heights-204",
+  "name": "Rosemont Heights #204",
+  "address": "2155 Bellevue Ave #204, Los Angeles, CA 90026",
+  "area_id": "echo-park",
+  "region": "Los Angeles",
+  "lat": 34.08060381143431,
+  "lng": -118.25827331995987,
+  "location_note": "Map position is approximate: placed near the center of Echo Park.",
+  "sqft": 700,
+  "base_rent": 2100.0,
+  "effective_rent": 2100.0,
+  "special": "Move-in special (terms conflict; advertised $1,938 is after it)",
+  "parking_fee": null,
+  "year_built": 1965,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/2155-Bellevue-Ave-APT-204-Los-Angeles-CA-90026/2083339570_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/2155-Bellevue-Ave-APT-204-Los-Angeles-CA-90026/2083339570_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (built 1965)",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2125.0,
+   "cost_includes_parking": false,
+   "why": "Lowest nearby crime of every LA listing checked, rent-controlled (RSO), dedicated parking space, Echo Park café scene.",
+   "check_notes": "Exactly 700 sq ft. Advertised $1,938 is already net of a special — real rent $2,100.",
+   "to_confirm": "parking cost for the dedicated space; bedroom door; lease length for the free month (13 vs 14)",
+   "cat_policy": "$500 deposit + $25/mo",
+   "reviews": "Managed by North Oak — BBB F rating (5 complaints, none answered). No building-specific complaints found.",
+   "legal": "None found.",
+   "crime": "Lowest of the set: 216 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Now",
+   "pet_rent": 25.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 82
+ },
+ {
+  "id": "3430-11th-ave-front",
+  "name": "3430 11th Ave (front)",
+  "address": "3430 11th Ave, Los Angeles, CA 90018",
+  "area_id": "jefferson-park-west-adams",
+  "region": "Los Angeles",
+  "lat": 34.02730892678034,
+  "lng": -118.32683751253761,
+  "location_note": "Map position is approximate: placed near the center of Jefferson Park / West Adams. West Adams is not a scored neighborhood; using the nearest one.",
+  "sqft": 800,
+  "base_rent": 2200.0,
+  "effective_rent": 1915.0,
+  "special": "1 month free",
+  "parking_fee": 100.0,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "yes",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/3430-11th-Ave-FRONT-3430-Los-Angeles-CA-90018/467084353_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/3430-11th-Ave-FRONT-3430-Los-Angeles-CA-90018/467084353_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Likely (duplex, pre-1978 — unverified)",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2015.0,
+   "cost_includes_parking": true,
+   "why": "Roomiest pick at 800 sq ft with a confirmed separate bedroom and its own washer/dryer (2025 sale listing); about $2,015 with parking after the free month.",
+   "check_notes": "Owner/duplex rental (Hoffman Brothers Realty photos) — verify the landlord before paying anything.",
+   "to_confirm": "cat fees; year built (likely rent-controlled); lease term for the free month",
+   "cat_policy": "Allowed (fees not published)",
+   "reviews": "No reviews (small duplex).",
+   "legal": "None found.",
+   "crime": "~121 offenses within ¼ mi (city avg ~91).",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 76
+ },
+ {
+  "id": "lyman-place-1118-a",
+  "name": "Lyman Place 1118-A",
+  "address": "1118 Lyman Pl, Los Angeles, CA 90029",
+  "area_id": "los-feliz",
+  "region": "Los Angeles",
+  "lat": 34.106033099297896,
+  "lng": -118.28676830491474,
+  "location_note": "Map position is approximate: placed near the center of Los Feliz. East Hollywood is not a scored neighborhood; using the nearest one.",
+  "sqft": 740,
+  "base_rent": 2050.0,
+  "effective_rent": 2050.0,
+  "special": "5 weeks free (unclear if $2,050 is before or after it)",
+  "parking_fee": 0.0,
+  "year_built": 1957,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/1118-Lyman-Pl-A-Los-Angeles-CA-90029/349980765_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/1118-Lyman-Pl-A-Los-Angeles-CA-90029/349980765_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (built 1957)",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2075.0,
+   "cost_includes_parking": true,
+   "why": "Cheapest all-in near a top café area: $2,050 with free parking and $25 cat rent; rent-controlled; Los Feliz edge.",
+   "check_notes": "Property spans 1118 Lyman + 1121/1125 N Westmoreland (explains the address mismatch).",
+   "to_confirm": "whether $2,050 is before or after the special; bedroom door; washer/dryer in this unit",
+   "cat_policy": "Cats under 25 lb; $500 deposit + $25/mo",
+   "reviews": "Managed by North Oak — BBB F rating (5 complaints, none answered).",
+   "legal": "None found.",
+   "crime": "East Hollywood — moderate; see neighborhood report.",
+   "available": "Now",
+   "pet_rent": 25.0
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": null
+ },
+ {
+  "id": "the-hamilton-304",
+  "name": "The Hamilton #304",
+  "address": "1041 N Cummings St, Los Angeles, CA 90033",
+  "area_id": "downtown-la-arts-district",
+  "region": "Los Angeles",
+  "lat": 34.039968906720155,
+  "lng": -118.23271765295888,
+  "location_note": "Map position is approximate: placed near the center of Downtown LA – Arts District. Boyle Heights is not a scored neighborhood; using the nearest one.",
+  "sqft": 707,
+  "base_rent": 1995.0,
+  "effective_rent": 1995.0,
+  "special": null,
+  "parking_fee": 100.0,
+  "year_built": 2024,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.apartments.com/the-hamilton-los-angeles-ca/86mhln1",
+  "sources": [
+   "https://www.apartments.com/the-hamilton-los-angeles-ca/86mhln1"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (2024)",
+  "scam_flags": "SCAM HYGIENE: personal Gmail contact, three different phone numbers, a \"unit 402\" listed for a 3-story building, and the price fell from $2,350–2,500. Listing itself appears real (MLS rentals, Apartments.com).",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2145.0,
+   "cost_includes_parking": true,
+   "why": "Newest and cheapest: 2024 building, 707 sq ft, $1,995 + $100 garage. Not student housing.",
+   "check_notes": "SCAM HYGIENE: personal Gmail contact, three different phone numbers, a \"unit 402\" listed for a 3-story building, and the price fell from $2,350–2,500. Listing itself appears real (MLS rentals, Apartments.com).",
+   "to_confirm": "cat fees; washer and dryer installed (one MLS copy says hookups); bedroom door; tour in person and apply only via the official AppFolio portal",
+   "cat_policy": "Allowed (fees unpublished; ~$50 assumed)",
+   "reviews": "No reviews yet (new, 18 units).",
+   "legal": "None found.",
+   "crime": "See LAPD Hollenbeck data — not computed for this address.",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 82
+ },
+ {
+  "id": "1809-s-manhattan-pl-6",
+  "name": "1809 S Manhattan Pl #6",
+  "address": "1809 S Manhattan Pl, Los Angeles, CA 90019",
+  "area_id": "koreatown",
+  "region": "Los Angeles",
+  "lat": 34.0590150451354,
+  "lng": -118.30189468405216,
+  "location_note": "Map position is approximate: placed near the center of Koreatown. Harvard Heights is not a scored neighborhood; using the nearest one.",
+  "sqft": 700,
+  "base_rent": 1945.0,
+  "effective_rent": 1945.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": 1988,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/1809-S-Manhattan-Pl-APT-6-Los-Angeles-CA-90019/464031307_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/1809-S-Manhattan-Pl-APT-6-Los-Angeles-CA-90019/464031307_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (1988)",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 1945.0,
+   "cost_includes_parking": true,
+   "why": "Lowest rent of the confirmed picks: $1,945 with parking included; 11-unit building with no code violations on record.",
+   "check_notes": "Exactly 700 sq ft. On Zillow 146 days. Elevated violent crime nearby (34 robberies, 42 aggravated assaults within ¼ mi).",
+   "to_confirm": "cat fees; bedroom door; why it has sat 146 days",
+   "cat_policy": "Cats allowed (fees unpublished)",
+   "reviews": "None found.",
+   "legal": "No LAHD code violations on record.",
+   "crime": "Elevated: 34 robberies, 42 aggravated assaults within ¼ mi.",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 93
+ },
+ {
+  "id": "406-s-st-andrews-pl-2",
+  "name": "406 S St Andrews Pl #2",
+  "address": "406 S St Andrews Pl, Los Angeles, CA 90020",
+  "area_id": "koreatown",
+  "region": "Los Angeles",
+  "lat": 34.058782347041124,
+  "lng": -118.30352357071214,
+  "location_note": "Map position is approximate: placed near the center of Koreatown.",
+  "sqft": 1000,
+  "base_rent": 2295.0,
+  "effective_rent": 2217.0,
+  "special": "18-month special → ~$2,217 net",
+  "parking_fee": 0.0,
+  "year_built": 1960,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/406-S-Saint-Andrews-Pl-2-Los-Angeles-CA-90020/2056325706_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/406-S-Saint-Andrews-Pl-2-Los-Angeles-CA-90020/2056325706_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (built 1960)",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2267.0,
+   "cost_includes_parking": true,
+   "why": "Biggest unit on the list: 1,000 sq ft, stacked W/D, parking included, rent-controlled, lowest crime of the Koreatown listings.",
+   "check_notes": "Parking is tandem (shared lane). The best net price needs an 18-month lease.",
+   "to_confirm": "tandem parking arrangement; bedroom door; whether the building is being sold (it appears in for-sale listings)",
+   "cat_policy": "$50/mo",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "Lowest in Koreatown set: 352 offenses within ¼ mi.",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 93
+ },
+ {
+  "id": "kingsley-diplomat-1d",
+  "name": "Kingsley Diplomat #1D",
+  "address": "730 S Kingsley Dr, Los Angeles, CA 90005",
+  "area_id": "koreatown",
+  "region": "Los Angeles",
+  "lat": 34.0610852557673,
+  "lng": -118.30340320962888,
+  "location_note": "Map position is approximate: placed near the center of Koreatown.",
+  "sqft": 700,
+  "base_rent": 2271.0,
+  "effective_rent": 2271.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": 1962,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/730-S-Kingsley-Dr-1D-Los-Angeles-CA-90005/463282868_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/730-S-Kingsley-Dr-1D-Los-Angeles-CA-90005/463282868_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (built 1962)",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2271.0,
+   "cost_includes_parking": false,
+   "why": "Cat-specific building, rent-controlled, $2,271 including fees.",
+   "check_notes": "Exactly 700 sq ft. 181 days on market with 5 vacancies. High car break-ins nearby (99 thefts from vehicles).",
+   "to_confirm": "garage fee ($5–100, unlabeled); cat fees; bedroom door; why 5 units are vacant after 181 days",
+   "cat_policy": "Cats only (no dogs)",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "99 thefts from vehicles within ¼ mi.",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 93
+ },
+ {
+  "id": "201-s-alexandria-202",
+  "name": "201 S Alexandria #202",
+  "address": "201 S Alexandria Ave, Los Angeles, CA 90004",
+  "area_id": "koreatown",
+  "region": "Los Angeles",
+  "lat": 34.05824473420261,
+  "lng": -118.29928686058174,
+  "location_note": "Map position is approximate: placed near the center of Koreatown.",
+  "sqft": 800,
+  "base_rent": 2295.0,
+  "effective_rent": 2295.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/201-S-Alexandria-Ave-APT-202-Los-Angeles-CA-90004/2061050226_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/201-S-Alexandria-Ave-APT-202-Los-Angeles-CA-90004/2061050226_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": 60.0,
+  "batch": "dec-2026",
+  "rent_control": "Likely",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2355.0,
+   "cost_includes_parking": true,
+   "why": "Art Deco building, 800 sq ft, assigned garage space included.",
+   "check_notes": "$60 water/trash puts it at $2,355 before pet rent.",
+   "to_confirm": "pet fees; bedroom door",
+   "cat_policy": "Allowed (fees unpublished)",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "Koreatown north — see neighborhood report.",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 93
+ },
+ {
+  "id": "trademark-224",
+  "name": "Trademark #224",
+  "address": "437 S Hill St, Los Angeles, CA 90013",
+  "area_id": "downtown-la-historic-core-financial-district-bunker-hill",
+  "region": "Los Angeles",
+  "lat": 34.04716349047141,
+  "lng": -118.2563555667001,
+  "location_note": "Map position is approximate: placed near the center of Downtown LA – Historic Core / Financial District / Bunker Hill. Historic Core, DTLA is not a scored neighborhood; using the nearest one.",
+  "sqft": 718,
+  "base_rent": 2331.0,
+  "effective_rent": 2142.0,
+  "special": "6 weeks free + $1,500 (term unstated; not confirmed for #224)",
+  "parking_fee": null,
+  "year_built": 2019,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "yes",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://apartmentfinder.com/California/Los-Angeles-Apartments/Trademark-Apartments-e1j0sjm",
+  "sources": [
+   "https://apartmentfinder.com/California/Los-Angeles-Apartments/Trademark-Apartments-e1j0sjm"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (2019)",
+  "dec": {
+   "tier": "Near miss (special needed)",
+   "est_monthly_cost": 2142.0,
+   "cost_includes_parking": false,
+   "why": "Best-rated building checked (4.35/5 from 306 ratings), confirmed enclosed bedroom, concierge for packages.",
+   "check_notes": "Gross $2,556 per red team; under budget only if the special applies.",
+   "to_confirm": "that the special applies to #224 and a January start; parking cost",
+   "cat_policy": "Cats allowed",
+   "reviews": "4.35/5 (306 ratings).",
+   "legal": "None found.",
+   "crime": "Downtown — high, typical of the core.",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 95
+ },
+ {
+  "id": "lafayette-place-305",
+  "name": "Lafayette Place #305",
+  "address": "1625 Crenshaw Blvd, Los Angeles, CA 90019",
+  "area_id": "mid-city-miracle-mile",
+  "region": "Los Angeles",
+  "lat": 34.06034403209629,
+  "lng": -118.34859177532597,
+  "location_note": "Map position is approximate: placed near the center of Mid-City / Miracle Mile.",
+  "sqft": 750,
+  "base_rent": 2295.0,
+  "effective_rent": 2245.0,
+  "special": "2 weeks free",
+  "parking_fee": 100.0,
+  "year_built": 1984,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/1625-Crenshaw-Blvd-APT-305-Los-Angeles-CA-90019/2100357706_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/1625-Crenshaw-Blvd-APT-305-Los-Angeles-CA-90019/2100357706_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (1984)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2345.0,
+   "cost_includes_parking": true,
+   "why": "750 sq ft with garage; low one-time cat fee.",
+   "check_notes": "Feb 2025 review: package theft and car break-ins (new manager Concord since May 2025). Noise rated low.",
+   "to_confirm": "W/D in #305 (some units only)",
+   "cat_policy": "Max 2, 25 lb, $250 one-time fee",
+   "reviews": "1 review (ForRent).",
+   "legal": "None found.",
+   "crime": "Mid-City — see report.",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 78
+ },
+ {
+  "id": "1275-s-dunsmuir-3",
+  "name": "1275 S Dunsmuir #3",
+  "address": "1275 S Dunsmuir Ave, Los Angeles, CA 90019",
+  "area_id": "mid-city-miracle-mile",
+  "region": "Los Angeles",
+  "lat": 34.05764794383149,
+  "lng": -118.35146439317953,
+  "location_note": "Map position is approximate: placed near the center of Mid-City / Miracle Mile.",
+  "sqft": 750,
+  "base_rent": 2250.0,
+  "effective_rent": 2250.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/1275-S-Dunsmuir-Ave-3-Los-Angeles-CA-90019/467017468_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/1275-S-Dunsmuir-Ave-3-Los-Angeles-CA-90019/467017468_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Unverified",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2250.0,
+   "cost_includes_parking": false,
+   "why": "Available Jan 1; low violent crime nearby.",
+   "check_notes": "Manager unnamed.",
+   "to_confirm": "manager identity; parking cost; bedroom door",
+   "cat_policy": "Cats allowed (fees unpublished)",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "Low violent crime nearby.",
+   "available": "Jan 1",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 78
+ },
+ {
+  "id": "the-cooper-hollywood-318",
+  "name": "The Cooper Hollywood #318",
+  "address": "6615 Franklin Ave, Los Angeles, CA 90028",
+  "area_id": "hollywood",
+  "region": "Los Angeles",
+  "lat": 34.095275827482446,
+  "lng": -118.33206920762287,
+  "location_note": "Map position is approximate: placed near the center of Hollywood.",
+  "sqft": 750,
+  "base_rent": 2295.0,
+  "effective_rent": 2253.0,
+  "special": "2 weeks free if you apply by Dec 31",
+  "parking_fee": null,
+  "year_built": 1962,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/6615-Franklin-Ave-APT-318-Los-Angeles-CA-90028/457312653_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/6615-Franklin-Ave-APT-318-Los-Angeles-CA-90028/457312653_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (built 1962)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2303.0,
+   "cost_includes_parking": false,
+   "why": "Rent-controlled, no code violations on record.",
+   "check_notes": "Utilities billed back on top of rent.",
+   "to_confirm": "utility bill-back amount; parking; W/D in #318",
+   "cat_policy": "$50/mo",
+   "reviews": "None found.",
+   "legal": "No LAHD code violations.",
+   "crime": "Hollywood — high car crime.",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 95
+ },
+ {
+  "id": "formosa-deco-3",
+  "name": "Formosa Deco #3",
+  "address": "1623 N Formosa Ave, Los Angeles, CA 90046",
+  "area_id": "hollywood",
+  "region": "Los Angeles",
+  "lat": 34.09607823470411,
+  "lng": -118.3264523570712,
+  "location_note": "Map position is approximate: placed near the center of Hollywood.",
+  "sqft": 700,
+  "base_rent": 2295.0,
+  "effective_rent": 2295.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": 1958,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/1623-N-Formosa-Ave-APT-3-Los-Angeles-CA-90046/2104131908_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/1623-N-Formosa-Ave-APT-3-Los-Angeles-CA-90046/2104131908_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (built 1958)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2295.0,
+   "cost_includes_parking": true,
+   "why": "Rent-controlled 12-unit building, Stern Property Management.",
+   "check_notes": "Exactly 700 sq ft; open carport in a car-break-in area.",
+   "to_confirm": "utility bill-back amount; W/D (Apartments.com omits it)",
+   "cat_policy": "Allowed",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "High car break-ins.",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 95
+ },
+ {
+  "id": "2001-valley-st-2005a",
+  "name": "2001 Valley St #2005A",
+  "address": "2001 Valley St, Los Angeles, CA 90057",
+  "area_id": "historic-filipinotown-westlake",
+  "region": "Los Angeles",
+  "lat": 34.06231394182548,
+  "lng": -118.26880240722167,
+  "location_note": "Map position is approximate: placed near the center of Historic Filipinotown / Westlake. Echo Park / Westlake is not a scored neighborhood; using the nearest one.",
+  "sqft": 720,
+  "base_rent": 2195.0,
+  "effective_rent": 2095.0,
+  "special": "Discount to ~$2,095",
+  "parking_fee": 100.0,
+  "year_built": 1930,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/2001-Valley-St-2005A-Los-Angeles-CA-90057/466665571_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/2001-Valley-St-2005A-Los-Angeles-CA-90057/466665571_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (1930)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2225.0,
+   "cost_includes_parking": true,
+   "why": "Stand-alone 1930 bungalow.",
+   "check_notes": "LucidRents shows 29 violations on record.",
+   "to_confirm": "that a stale \"no pets / no laundry\" page is wrong; parking included or $100",
+   "cat_policy": "Allowed",
+   "reviews": "None found.",
+   "legal": "29 housing violations (LucidRents).",
+   "crime": "Westlake edge.",
+   "available": "Now",
+   "pet_rent": 30.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 88
+ },
+ {
+  "id": "509-s-grand-view-4",
+  "name": "509 S Grand View #4",
+  "address": "509 S Grand View St, Los Angeles, CA 90057",
+  "area_id": "historic-filipinotown-westlake",
+  "region": "Los Angeles",
+  "lat": 34.06190471414243,
+  "lng": -118.27166700100301,
+  "location_note": "Map position is approximate: placed near the center of Historic Filipinotown / Westlake. Westlake is not a scored neighborhood; using the nearest one.",
+  "sqft": 800,
+  "base_rent": 1695.0,
+  "effective_rent": 1695.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/509-S-Grand-View-St-4-Los-Angeles-CA-90057/2076805758_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/509-S-Grand-View-St-4-Los-Angeles-CA-90057/2076805758_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": 100.0,
+  "batch": "dec-2026",
+  "rent_control": "Likely",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 1830.0,
+   "cost_includes_parking": false,
+   "why": "Cheapest by far: ~$1,830 all-in before parking.",
+   "check_notes": "Within ¼ mi of the MacArthur Park/Alvarado drug-market area (federal takedown May 2026); highest crime count in the set (2,337).",
+   "to_confirm": "parking type and cost",
+   "cat_policy": "Published cat terms",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "Highest in the set: 2,337 offenses within ¼ mi.",
+   "available": "Now",
+   "pet_rent": 35.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 88
+ },
+ {
+  "id": "kingsley-park-203",
+  "name": "Kingsley Park #203",
+  "address": "750 S Kingsley Dr, Los Angeles, CA 90005",
+  "area_id": "koreatown",
+  "region": "Los Angeles",
+  "lat": 34.05790772316951,
+  "lng": -118.30164593781345,
+  "location_note": "Map position is approximate: placed near the center of Koreatown.",
+  "sqft": 740,
+  "base_rent": 2290.0,
+  "effective_rent": 2290.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": 2023,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/750-S-Kingsley-Dr-203-Los-Angeles-CA-90005/448999973_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/750-S-Kingsley-Dr-203-Los-Angeles-CA-90005/448999973_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (2023)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2290.0,
+   "cost_includes_parking": true,
+   "why": "2023 building, possibly free gated parking.",
+   "check_notes": "Listing may be stale.",
+   "to_confirm": "actual sq ft (Apartments.com caps units at 700); still available (last updated Nov 3)",
+   "cat_policy": "Allowed",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "Koreatown.",
+   "available": "Unclear",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 93
+ },
+ {
+  "id": "berendo-garden-405",
+  "name": "Berendo Garden #405",
+  "address": "928 S Berendo St, Los Angeles, CA 90006",
+  "area_id": "koreatown",
+  "region": "Los Angeles",
+  "lat": 34.058421263791374,
+  "lng": -118.29805115346038,
+  "location_note": "Map position is approximate: placed near the center of Koreatown.",
+  "sqft": 735,
+  "base_rent": 2149.0,
+  "effective_rent": 2149.0,
+  "special": null,
+  "parking_fee": 75.0,
+  "year_built": 2021,
+  "req": {
+   "wd": "yes",
+   "cats": "unclear",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/928-S-Berendo-St-APT-405-Los-Angeles-CA-90006/2054287795_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/928-S-Berendo-St-APT-405-Los-Angeles-CA-90006/2054287795_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (2021)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2254.0,
+   "cost_includes_parking": true,
+   "why": "2021 building, garage $75.",
+   "check_notes": "Cat policy may exclude your cat.",
+   "to_confirm": "written waiver of the declaw/weight rule; price ($2,149 Zillow vs $2,250 Apartments.com)",
+   "cat_policy": "Published policy: declawed cats under 10 lb only",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "Koreatown south.",
+   "available": "Now",
+   "pet_rent": 30.0
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 93
+ },
+ {
+  "id": "15642-pasadena-ave-6",
+  "name": "15642 Pasadena Ave #6",
+  "address": "15642 Pasadena Ave, Tustin, CA 92780",
+  "area_id": "tustin-tustin-legacy-old-town",
+  "region": "Orange County",
+  "lat": 33.740228686058174,
+  "lng": -117.81839919759277,
+  "location_note": "Map position is approximate: placed near the center of Tustin – Tustin Legacy / Old Town.",
+  "sqft": 700,
+  "base_rent": 2300.0,
+  "effective_rent": 2300.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "unclear",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/15642-Pasadena-Ave-6-Tustin-CA-92780/2056423156_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/15642-Pasadena-Ave-6-Tustin-CA-92780/2056423156_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "n/a",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2300.0,
+   "cost_includes_parking": true,
+   "why": "Garage included; water/trash/heat included.",
+   "check_notes": "2023 fatal drive-by a few blocks away.",
+   "to_confirm": "cat policy in writing",
+   "cat_policy": "Zillow: cats OK; Apartments.com: no pets",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "Not checked at address level.",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": null
+ },
+ {
+  "id": "casa-monterrey-107",
+  "name": "Casa Monterrey #107",
+  "address": "6551 Warner Ave, Huntington Beach, CA 92647",
+  "area_id": "huntington-beach",
+  "region": "Orange County",
+  "lat": 33.66027432296891,
+  "lng": -118.00137973921765,
+  "location_note": "Map position is approximate: placed near the center of Huntington Beach.",
+  "sqft": 780,
+  "base_rent": 2295.0,
+  "effective_rent": 2295.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/6551-Warner-Ave-107-Huntington-Beach-CA-92647/464804003_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/6551-Warner-Ave-107-Huntington-Beach-CA-92647/464804003_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "n/a",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2345.0,
+   "cost_includes_parking": true,
+   "why": "780 sq ft, first covered space reportedly free.",
+   "check_notes": "Four on-site laundry rooms suggest most units lack machines.",
+   "to_confirm": "W/D in #107 (building says \"select units\"); why #107 is $200 below the same plan",
+   "cat_policy": "$300 deposit + $50/mo",
+   "reviews": "3.7/5 (6).",
+   "legal": "None found.",
+   "crime": "Not checked at address level.",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "over 2 mi",
+  "area_walk_score": null
+ },
+ {
+  "id": "317-linden-ave-3",
+  "name": "317 Linden Ave #3",
+  "address": "317 Linden Ave, Long Beach, CA 90802",
+  "area_id": "long-beach-downtown-east-village",
+  "region": "Long Beach",
+  "lat": 33.76831344032096,
+  "lng": -118.18880591775326,
+  "location_note": "Map position is approximate: placed near the center of Long Beach – Downtown / East Village. Downtown Long Beach is not a scored neighborhood; using the nearest one.",
+  "sqft": 950,
+  "base_rent": 2295.0,
+  "effective_rent": 2295.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": 1921,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/317-Linden-Ave-APT-3-Long-Beach-CA-90802/2094540631_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/317-Linden-Ave-APT-3-Long-Beach-CA-90802/2094540631_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "n/a",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2295.0,
+   "cost_includes_parking": false,
+   "why": "950 sq ft upstairs, owner pays water/trash.",
+   "check_notes": "No source mentions parking.",
+   "to_confirm": "off-street parking (if street-only it fails)",
+   "cat_policy": "Allowed",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "344 incidents in ~6 months within ¼ mi (LBPD).",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 92
+ },
+ {
+  "id": "422-s-lake-307",
+  "name": "422 S Lake #307",
+  "address": "422 S Lake St, Los Angeles, CA 90057",
+  "area_id": "historic-filipinotown-westlake",
+  "region": "Los Angeles",
+  "lat": 34.06622968906721,
+  "lng": -118.2733921765296,
+  "location_note": "Map position is approximate: placed near the center of Historic Filipinotown / Westlake. Westlake is not a scored neighborhood; using the nearest one.",
+  "sqft": 750,
+  "base_rent": 2075.0,
+  "effective_rent": 2041.0,
+  "special": "6 weeks free",
+  "parking_fee": 100.0,
+  "year_built": 2017,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/422-S-Lake-St-307-Los-Angeles-CA-90057/2067947328_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/422-S-Lake-St-307-Los-Angeles-CA-90057/2067947328_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (2017)",
+  "dec": {
+   "tier": "Near miss (special needed)",
+   "est_monthly_cost": 2191.0,
+   "cost_includes_parking": true,
+   "why": "2017 building, ~$2,041 net.",
+   "check_notes": "All four Apartments.com reviews are 1-star; borders MacArthur Park.",
+   "to_confirm": "bedroom door",
+   "cat_policy": "$500 deposit + $50/mo",
+   "reviews": "1-star ×4.",
+   "legal": "None found.",
+   "crime": "High (MacArthur Park edge).",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 88
+ },
+ {
+  "id": "oasis-anaheim",
+  "name": "Oasis Anaheim",
+  "address": "3530 E La Palma Ave, Anaheim, CA 92806",
+  "area_id": "anaheim-platinum-triangle-packing-district-area",
+  "region": "Orange County",
+  "lat": 33.80190170511535,
+  "lng": -117.88268806419258,
+  "location_note": "Map position is approximate: placed near the center of Anaheim – Platinum Triangle / Packing District area.",
+  "sqft": 714,
+  "base_rent": 2499.0,
+  "effective_rent": 2291.0,
+  "special": "1 month free (select units)",
+  "parking_fee": 0.0,
+  "year_built": 2009,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://apartments.com/oasis-anaheim-anaheim-ca/2qs6588",
+  "sources": [
+   "https://apartments.com/oasis-anaheim-anaheim-ca/2qs6588"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "n/a",
+  "dec": {
+   "tier": "Stretch (big special)",
+   "est_monthly_cost": 2341.0,
+   "cost_includes_parking": true,
+   "why": "Free parking space, parcel lockers.",
+   "check_notes": "Reports of car break-ins and broken secure doors.",
+   "to_confirm": "that A321 qualifies",
+   "cat_policy": "$500 deposit + $50/mo",
+   "reviews": "3.0 Yelp (89).",
+   "legal": "None found.",
+   "crime": "Car break-ins reported.",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 46
+ },
+ {
+  "id": "wilco",
+  "name": "Wilco",
+  "address": "2525 Wilshire Blvd, Los Angeles, CA 90057",
+  "area_id": "historic-filipinotown-westlake",
+  "region": "Los Angeles",
+  "lat": 34.063092276830496,
+  "lng": -118.27135406218656,
+  "location_note": "Map position is approximate: placed near the center of Historic Filipinotown / Westlake. Westlake is not a scored neighborhood; using the nearest one.",
+  "sqft": 732,
+  "base_rent": 2599.0,
+  "effective_rent": 2274.0,
+  "special": "1.5 months free + $1,000",
+  "parking_fee": null,
+  "year_built": 2019,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/apartments/los-angeles-ca/wilco/9MMpFy",
+  "sources": [
+   "https://www.zillow.com/apartments/los-angeles-ca/wilco/9MMpFy"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No",
+  "dec": {
+   "tier": "Stretch (big special)",
+   "est_monthly_cost": 2324.0,
+   "cost_includes_parking": false,
+   "why": "Strong reviews (4.8 from 19).",
+   "check_notes": "Near MacArthur Park.",
+   "to_confirm": "lease term; parking",
+   "cat_policy": "$500 deposit + $50/mo",
+   "reviews": "4.8 (19).",
+   "legal": "Manager unclear (Greystar or Sares-Regis).",
+   "crime": "MacArthur Park area.",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 88
+ },
+ {
+  "id": "la-pat-apartments-17",
+  "name": "La Pat Apartments #17",
+  "address": "13812 La Pat Pl #17, Westminster, CA 92683",
+  "area_id": "garden-grove",
+  "region": "Orange County",
+  "lat": 33.77609027081244,
+  "lng": -117.94236810431295,
+  "location_note": "Map position is approximate: placed near the center of Garden Grove. Westminster is not a scored neighborhood; using the nearest one.",
+  "sqft": 700,
+  "base_rent": 2142.0,
+  "effective_rent": 2142.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": 1961,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/13812-La-Pat-Pl-17-Westminster-CA-92683/2053883329_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/13812-La-Pat-Pl-17-Westminster-CA-92683/2053883329_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (AB 1482 cap applies)",
+  "dec": {
+   "tier": "Top match",
+   "est_monthly_cost": 2192.0,
+   "cost_includes_parking": true,
+   "why": "Cheapest fully qualifying OC unit: renovated two-story 700 sq ft 1BR with in-unit washer/dryer, covered parking, cats OK — about $2,192.",
+   "check_notes": "Exactly 700 sq ft; available now so it may rent first; no reviews. Different building from Courtyard at La Pat Place next door.",
+   "to_confirm": "carport/garage cost; bedroom upstairs with a door; will they hold to late January",
+   "cat_policy": "Cats OK, max 2; $400 deposit + $50/mo",
+   "reviews": "No reviews found for this building or Mashcole PM",
+   "legal": "None found",
+   "crime": "Not checked at address level (LAPD data covers LA city only).",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": null
+ },
+ {
+  "id": "745-barris-dr-1-2",
+  "name": "745 Barris Dr #1/2",
+  "address": "745 Barris Dr Unit 1/2, Fullerton, CA 92832",
+  "area_id": "fullerton-downtown",
+  "region": "Orange County",
+  "lat": 33.86836960882648,
+  "lng": -117.92341273821464,
+  "location_note": "Map position is approximate: placed near the center of Fullerton – Downtown.",
+  "sqft": 742,
+  "base_rent": 2000.0,
+  "effective_rent": 2000.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": 1951,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.apartments.com/745-barris-dr-fullerton-ca-unit-1-2/4dzbbvh/",
+  "sources": [
+   "https://www.apartments.com/745-barris-dr-fullerton-ca-unit-1-2/4dzbbvh/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (AB 1482 cap likely applies)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2000.0,
+   "cost_includes_parking": false,
+   "why": "Lowest price in the sweep: 742 sq ft for $2,000 with water and trash included; agent (MLS) listing.",
+   "check_notes": "1951 fourplex in original condition; parking unstated though the building has a 4-car garage.",
+   "to_confirm": "garage space included; washer and dryer are inside the unit; cat fees",
+   "cat_policy": "Cats allowed (fees not stated)",
+   "reviews": "n/a (small owner/agent rental)",
+   "legal": "None found",
+   "crime": "Not checked at address level (LAPD data covers LA city only).",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 95
+ },
+ {
+  "id": "1221-s-orange-grove-ave",
+  "name": "1221 S Orange Grove Ave",
+  "address": "1221 S Orange Grove Ave, Los Angeles, CA 90019",
+  "area_id": "mid-city-miracle-mile",
+  "region": "Los Angeles",
+  "lat": 34.061539618856564,
+  "lng": -118.34822266800401,
+  "location_note": "Map position is approximate: placed near the center of Mid-City / Miracle Mile.",
+  "sqft": 800,
+  "base_rent": 2100.0,
+  "effective_rent": 2100.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.apartments.com/1221-orange-grove-ave-los-angeles-ca/rgt25w3/",
+  "sources": [
+   "https://www.apartments.com/1221-orange-grove-ave-los-angeles-ca/rgt25w3/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Likely (age unverified)",
+  "scam_flags": "SCAM HYGIENE: no named owner, wrong street name in the text, no Zillow record. See in person with the owner before any money.",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2100.0,
+   "cost_includes_parking": false,
+   "why": "On paper the best LA value: 800 sq ft, in-unit washer/dryer, assigned parking, cats OK, $2,100 in a low-crime Mid-City block.",
+   "check_notes": "SCAM HYGIENE: no named owner, wrong street name in the text, no Zillow record. See in person with the owner before any money.",
+   "to_confirm": "owner identity (LA County assessor) before paying anything; parking cost; bedroom door",
+   "cat_policy": "Allowed (fees not stated)",
+   "reviews": "none found",
+   "legal": "nothing found; owner unknown",
+   "crime": "148 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 78
+ },
+ {
+  "id": "1645-n-vista-st",
+  "name": "1645 N Vista St",
+  "address": "1645 N Vista St, Los Angeles, CA 90046",
+  "area_id": "hollywood",
+  "region": "Los Angeles",
+  "lat": 34.09482647943831,
+  "lng": -118.32721464393178,
+  "location_note": "Map position is approximate: placed near the center of Hollywood.",
+  "sqft": 700,
+  "base_rent": 2095.0,
+  "effective_rent": 2095.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.craigslist.org/view/d/los-angeles-bedroom-apartment-centrally/vKzXHRkGMwHbnYbansFwde",
+  "sources": [
+   "https://www.craigslist.org/view/d/los-angeles-bedroom-apartment-centrally/vKzXHRkGMwHbnYbansFwde"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Likely",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2095.0,
+   "cost_includes_parking": true,
+   "why": "$2,095 with assigned parking included near La Brea; likely rent-controlled.",
+   "check_notes": "Washer/dryer rests on one Craigslist checkbox in an older courtyard building; ad names two addresses.",
+   "to_confirm": "which unit; washer AND dryer physically in it; sq ft; available date",
+   "cat_policy": "Allowed (fees not stated)",
+   "reviews": "none found",
+   "legal": "A LucidRents 'Pierce' landlord page (12 bldgs, 154 code violations, compliance score 4.9/5) may or may not be this company; this address not listed there.",
+   "crime": "232 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Unverified",
+   "pet_rent": null
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 95
+ },
+ {
+  "id": "4302-garthwaite-4306",
+  "name": "4302 Garthwaite #4306",
+  "address": "4302 Garthwaite Ave #4306, Los Angeles, CA 90008",
+  "area_id": "jefferson-park-west-adams",
+  "region": "Los Angeles",
+  "lat": 34.02739719157473,
+  "lng": -118.32621965897692,
+  "location_note": "Map position is approximate: placed near the center of Jefferson Park / West Adams. Leimert Park is not a scored neighborhood; using the nearest one.",
+  "sqft": 725,
+  "base_rent": 2295.0,
+  "effective_rent": 2104.0,
+  "special": "5 weeks free on a 14-month lease (price shown is after it)",
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/4302-Garthwaite-Ave-4306-Los-Angeles-CA-90008/466187256_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/4302-Garthwaite-Ave-4306-Los-Angeles-CA-90008/466187256_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Likely",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2129.0,
+   "cost_includes_parking": true,
+   "why": "725 sq ft with parking included and cheap cat rent; about $2,129 after the special.",
+   "check_notes": "Gross is $2,320 — under budget only with the special. Most aggravated assaults and shootings nearby of the new LA finds.",
+   "to_confirm": "washer and dryer installed (listing once said hookups); bedroom door",
+   "cat_policy": "Cats under 25 lb; $500 deposit + $25/mo",
+   "reviews": "none found",
+   "legal": "nothing found",
+   "crime": "181 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Now",
+   "pet_rent": 25.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 76
+ },
+ {
+  "id": "222-n-manhattan-pl-203",
+  "name": "222 N Manhattan Pl #203",
+  "address": "222 N Manhattan Pl #203, Los Angeles, CA 90004",
+  "area_id": "koreatown",
+  "region": "Los Angeles",
+  "lat": 34.059255767301906,
+  "lng": -118.30020962888666,
+  "location_note": "Map position is approximate: placed near the center of Koreatown.",
+  "sqft": 770,
+  "base_rent": 2250.0,
+  "effective_rent": 2250.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": 2023,
+  "req": {
+   "wd": "yes",
+   "cats": "unclear",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/222-N-Manhattan-Pl-203-Los-Angeles-CA-90004/2054504221_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/222-N-Manhattan-Pl-203-Los-Angeles-CA-90004/2054504221_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (2023)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2250.0,
+   "cost_includes_parking": false,
+   "why": "New 2023 building, 770 sq ft with in-unit washer/dryer for $2,250.",
+   "check_notes": "Cat policy and parking cost both unconfirmed; any parking fee likely pushes it over $2,300.",
+   "to_confirm": "cats in writing; parking space and cost",
+   "cat_policy": "Conflicting: Zillow cats OK, Apartments.com no pets",
+   "reviews": "none found",
+   "legal": "nothing found",
+   "crime": "511 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 93
+ },
+ {
+  "id": "jasmine-collection-17",
+  "name": "Jasmine Collection #17",
+  "address": "3761 Jasmine Ave #17, Los Angeles, CA 90034",
+  "area_id": "culver-city-palms",
+  "region": "Los Angeles",
+  "lat": 34.02064694082247,
+  "lng": -118.39847141424274,
+  "location_note": "Map position is approximate: placed near the center of Culver City / Palms. Palms is not a scored neighborhood; using the nearest one.",
+  "sqft": 780,
+  "base_rent": 2241.0,
+  "effective_rent": 2241.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": 1969,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zumper.com/address/3761-jasmine-ave-los-angeles-ca-90034-usa",
+  "sources": [
+   "https://www.zumper.com/address/3761-jasmine-ave-los-angeles-ca-90034-usa"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (built 1969)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2241.0,
+   "cost_includes_parking": true,
+   "why": "Renovated rent-controlled building in very walkable Palms, 780+ sq ft, covered parking included — lowest crime of the new LA finds.",
+   "check_notes": "Washer/dryer is one all-in-one combo machine; #17 may already be gone; two different manager names.",
+   "to_confirm": "is #17 still available and at what price; cat fees; current manager",
+   "cat_policy": "Allowed (fees not stated)",
+   "reviews": "none found",
+   "legal": "nothing found",
+   "crime": "142 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Unverified",
+   "pet_rent": null
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 90
+ },
+ {
+  "id": "franklin-plaza",
+  "name": "Franklin Plaza",
+  "address": "7230 Franklin Ave, Los Angeles, CA 90046",
+  "area_id": "hollywood",
+  "region": "Los Angeles",
+  "lat": 34.096888665997994,
+  "lng": -118.32877933801403,
+  "location_note": "Map position is approximate: placed near the center of Hollywood.",
+  "sqft": 750,
+  "base_rent": 2195.0,
+  "effective_rent": 2195.0,
+  "special": "RentCafe shows 1 month free on 13 months (not confirmed)",
+  "parking_fee": 0.0,
+  "year_built": 1975,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.apartments.com/franklin-plaza-los-angeles-ca/8qf81m1/",
+  "sources": [
+   "https://www.apartments.com/franklin-plaza-los-angeles-ca/8qf81m1/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (1974–75)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2230.0,
+   "cost_includes_parking": true,
+   "why": "750 sq ft rent-controlled unit at $2,195 + $35 cat rent, near Runyon Canyon; professional management, 4.7★.",
+   "check_notes": "Only some units have a washer/dryer and none is listed right now.",
+   "to_confirm": "a 750 sq ft unit WITH washer/dryer for Jan–Feb; parking cost; special",
+   "cat_policy": "One cat, $35/mo",
+   "reviews": "4.7/5 (3)",
+   "legal": "nothing found",
+   "crime": "230 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Unverified",
+   "pet_rent": 35.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 95
+ },
+ {
+  "id": "clover-at-carlton-25",
+  "name": "Clover at Carlton #25",
+  "address": "5643 Carlton Way, Los Angeles, CA 90028",
+  "area_id": "hollywood",
+  "region": "Los Angeles",
+  "lat": 34.100355065195586,
+  "lng": -118.32851454363089,
+  "location_note": "Map position is approximate: placed near the center of Hollywood.",
+  "sqft": 767,
+  "base_rent": 2300.0,
+  "effective_rent": 2108.0,
+  "special": "1 month free with approved application",
+  "parking_fee": null,
+  "year_built": 1964,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "yes",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.apartments.com/clover-at-carlton-los-angeles-ca/ybjzevt/",
+  "sources": [
+   "https://www.apartments.com/clover-at-carlton-los-angeles-ca/ybjzevt/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Yes (1964)",
+  "dec": {
+   "tier": "Near miss (special needed)",
+   "est_monthly_cost": 2158.0,
+   "cost_includes_parking": false,
+   "why": "767 sq ft rent-controlled unit with two balconies and Hollywood sign views.",
+   "check_notes": "Gross $2,350 + parking — only fits with the special; washer/dryer in select units; busy block (774 offenses).",
+   "to_confirm": "washer/dryer in #25; parking cost; lease length for the free month",
+   "cat_policy": "$500 deposit + $50/mo",
+   "reviews": "2.5/5 (2)",
+   "legal": "nothing found",
+   "crime": "774 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Now",
+   "pet_rent": 50.0
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 95
+ },
+ {
+  "id": "2927-8th-ave-rear",
+  "name": "2927½ 8th Ave (rear)",
+  "address": "2927 1/2 8th Ave, Los Angeles, CA 90018",
+  "area_id": "jefferson-park-west-adams",
+  "region": "Los Angeles",
+  "lat": 34.02754964894684,
+  "lng": -118.32515245737211,
+  "location_note": "Map position is approximate: placed near the center of Jefferson Park / West Adams. West Adams is not a scored neighborhood; using the nearest one.",
+  "sqft": null,
+  "base_rent": 2195.0,
+  "effective_rent": 2095.0,
+  "special": "Net rent $2,095 per listing",
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "unclear",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://wspropmgmt.appfolio.com/listings/detail/677cb4cf-cee0-4874-87e1-db6d365ee728",
+  "sources": [
+   "https://wspropmgmt.appfolio.com/listings/detail/677cb4cf-cee0-4874-87e1-db6d365ee728"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (new construction)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2095.0,
+   "cost_includes_parking": true,
+   "why": "Newly built rear unit with in-unit washer/dryer and parking included, near the 3430 11th Ave pick.",
+   "check_notes": "City shows the certificate of occupancy as pending; size and cats unknown.",
+   "to_confirm": "sq ft (new rear units are often under 700); cats; certificate of occupancy issued",
+   "cat_policy": "Not stated",
+   "reviews": "none",
+   "legal": "LADBS certificate of occupancy for 2927 1/2 S 8th Ave is listed as Pending — confirm the unit is legally permitted for occupancy.",
+   "crime": "154 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 76
+ },
+ {
+  "id": "314-w-5th-st-325",
+  "name": "314 W 5th St #325",
+  "address": "314 W 5th St #325, Los Angeles, CA 90013",
+  "area_id": "downtown-la-historic-core-financial-district-bunker-hill",
+  "region": "Los Angeles",
+  "lat": 34.04624874623871,
+  "lng": -118.25475877632898,
+  "location_note": "Map position is approximate: placed near the center of Downtown LA – Historic Core / Financial District / Bunker Hill. Historic Core, DTLA is not a scored neighborhood; using the nearest one.",
+  "sqft": 750,
+  "base_rent": 1950.0,
+  "effective_rent": 1950.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homedetails/314-W-5th-St-325-Los-Angeles-CA-90013/464477149_zpid/",
+  "sources": [
+   "https://www.zillow.com/homedetails/314-W-5th-St-325-Los-Angeles-CA-90013/464477149_zpid/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Unverified (condo)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 1950.0,
+   "cost_includes_parking": false,
+   "why": "Cheapest 700+ sq ft option: stacked washer/dryer, garage, 24/7 lobby security, rooftop pool.",
+   "check_notes": "Probably an open loft (fails the bedroom requirement unless walled); one of downtown's highest-crime blocks (2,206 offenses).",
+   "to_confirm": "bedroom has full walls and a door (likely a loft); garage cost; why listed ~4 months",
+   "cat_policy": "Allowed (fees not stated)",
+   "reviews": "none found",
+   "legal": "not researched further (owner unknown)",
+   "crime": "2206 offenses within ¼ mi (12 mo, LAPD).",
+   "available": "Unverified",
+   "pet_rent": null
+  },
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 95
+ },
+ {
+  "id": "1111-orizaba-ave-a",
+  "name": "1111 Orizaba Ave #A",
+  "address": "1111 Orizaba Ave Unit A, Long Beach, CA 90804",
+  "area_id": "long-beach-alamitos-beach",
+  "region": "Long Beach",
+  "lat": 33.767637412236716,
+  "lng": -118.17253811434303,
+  "location_note": "Map position is approximate: placed near the center of Long Beach – Alamitos Beach.",
+  "sqft": null,
+  "base_rent": 2095.0,
+  "effective_rent": 2095.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "unclear",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.westsiderentals.com/long-beach-ca/1111-orizaba-ave-unit-a-tn9vfd8",
+  "sources": [
+   "https://www.westsiderentals.com/long-beach-ca/1111-orizaba-ave-unit-a-tn9vfd8"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (Long Beach)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2095.0,
+   "cost_includes_parking": true,
+   "why": "Remodeled 1BR near Retro Row with washer/dryer installed and parking included, $2,095.",
+   "check_notes": "Size unknown and pet policy contradicts across sites.",
+   "to_confirm": "sq ft (700+?); cats in writing; parking type; bedroom door",
+   "cat_policy": "Conflicting: Westside Rentals says cats welcome; old Zillow card says no pets",
+   "reviews": "n/a",
+   "legal": "None found",
+   "crime": "Not checked at address level (LAPD data covers LA city only).",
+   "available": "Now",
+   "pet_rent": null
+  },
+  "freeway_band": "over 2 mi",
+  "area_walk_score": 90
+ },
+ {
+  "id": "1005-e-2nd-st-upper",
+  "name": "1005 E 2nd St (upper)",
+  "address": "1005 E 2nd St, Long Beach, CA 90802",
+  "area_id": "long-beach-alamitos-beach",
+  "region": "Long Beach",
+  "lat": 33.768463891675026,
+  "lng": -118.17475275827482,
+  "location_note": "Map position is approximate: placed near the center of Long Beach – Alamitos Beach. Alamitos Beach is not a scored neighborhood; using the nearest one.",
+  "sqft": 1000,
+  "base_rent": 2195.0,
+  "effective_rent": 2195.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.westsiderentals.com/long-beach-ca/1005-2nd-st-unit-1005-dzb1btj",
+  "sources": [
+   "https://www.westsiderentals.com/long-beach-ca/1005-2nd-st-unit-1005-dzb1btj"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (Long Beach)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2295.0,
+   "cost_includes_parking": true,
+   "why": "Large (~1,000 sq ft) upper unit in walkable Alamitos Beach with off-street tandem parking.",
+   "check_notes": "No listing mentions a washer/dryer; $100 cat rent puts it right at $2,295.",
+   "to_confirm": "washer/dryer in unit (likely a fail); parking cost",
+   "cat_policy": "Cats OK; $100/mo per pet",
+   "reviews": "n/a",
+   "legal": "None found",
+   "crime": "Alamitos Beach — dense, busy area",
+   "available": "Unverified",
+   "pet_rent": 100.0
+  },
+  "freeway_band": "over 2 mi",
+  "area_walk_score": 90
+ },
+ {
+  "id": "620-linden-ave",
+  "name": "620 Linden Ave",
+  "address": "620 Linden Ave, Long Beach, CA 90802",
+  "area_id": "long-beach-downtown-east-village",
+  "region": "Long Beach",
+  "lat": 33.76734252758275,
+  "lng": -118.18760230692075,
+  "location_note": "Map position is approximate: placed near the center of Long Beach – Downtown / East Village. Downtown Long Beach is not a scored neighborhood; using the nearest one.",
+  "sqft": 700,
+  "base_rent": 1995.0,
+  "effective_rent": 1995.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "unclear",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.zillow.com/homes/620-Linden-Ave-Long-Beach,-CA-90802_rb/",
+  "sources": [
+   "https://www.zillow.com/homes/620-Linden-Ave-Long-Beach,-CA-90802_rb/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "No (Long Beach)",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 1995.0,
+   "cost_includes_parking": true,
+   "why": "700 sq ft for $1,995 with in-unit washer/dryer and one assigned space, available Jan 1.",
+   "check_notes": "Not red-teamed in depth; pet policy contradicts itself. Low confidence.",
+   "to_confirm": "cats in writing (the deciding question); bedroom door",
+   "cat_policy": "Conflicting: listing facts say pets OK, description says no pets",
+   "reviews": "None found.",
+   "legal": "None found.",
+   "crime": "Not checked at address level.",
+   "available": "Jan 1",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 92
+ },
+ {
+  "id": "1028-e-3rd-st-5",
+  "name": "1028 E 3rd St #5",
+  "address": "1028 E 3rd St #5, Long Beach, CA 90802",
+  "area_id": "long-beach-alamitos-beach",
+  "region": "Long Beach",
+  "lat": 33.77213891675025,
+  "lng": -118.17302758274823,
+  "location_note": "Map position is approximate: placed near the center of Long Beach – Alamitos Beach. Alamitos Beach is not a scored neighborhood; using the nearest one.",
+  "sqft": 760,
+  "base_rent": 2200.0,
+  "effective_rent": 2200.0,
+  "special": null,
+  "parking_fee": null,
+  "year_built": null,
+  "req": {
+   "wd": "unclear",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "unclear"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.padmapper.com/rentals/28129211p/1-bedroom-1-bath-apartment-at-1028-east-3rd-street-long-beach-ca-90802",
+  "sources": [
+   "https://www.padmapper.com/rentals/28129211p/1-bedroom-1-bath-apartment-at-1028-east-3rd-street-long-beach-ca-90802"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Unverified",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2200.0,
+   "cost_includes_parking": false,
+   "why": "760 sq ft for $2,200 in walkable Alamitos Beach, cats allowed.",
+   "check_notes": "Washer/dryer may be a rented machine and the garage costs extra (amount unknown).",
+   "to_confirm": "whether the washer/dryer is owned or rented (extra fee); garage cost; bedroom door",
+   "cat_policy": "Cats allowed (fees not stated)",
+   "reviews": "None found.",
+   "legal": "Not checked.",
+   "crime": "Not checked at address level.",
+   "available": "Unverified",
+   "pet_rent": null
+  },
+  "freeway_band": "over 2 mi",
+  "area_walk_score": 90
+ },
+ {
+  "id": "818-w-20th-st",
+  "name": "818 W 20th St",
+  "address": "818 W 20th St, San Pedro, CA 90731",
+  "area_id": "long-beach-downtown-east-village",
+  "region": "Long Beach",
+  "lat": 33.77340872617853,
+  "lng": -118.19313891675024,
+  "location_note": "Map position is approximate: placed near the center of Long Beach – Downtown / East Village. San Pedro is not a scored neighborhood; using the nearest one.",
+  "sqft": 840,
+  "base_rent": 1930.0,
+  "effective_rent": 1930.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.craigslist.org/view/d/san-pedro-nice-location-close-to/5iSHDzrjJD7rq7tX4jFdcX",
+  "sources": [
+   "https://www.craigslist.org/view/d/san-pedro-nice-location-close-to/5iSHDzrjJD7rq7tX4jFdcX"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Unverified",
+  "scam_flags": "SCAM HYGIENE: no unit number or contact and no other site lists it. Verify the owner before paying anything. San Pedro is a long drive from central LA.",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 1930.0,
+   "cost_includes_parking": true,
+   "why": "840 sq ft for $1,930 with in-unit washer/dryer, cats OK and an attached garage.",
+   "check_notes": "SCAM HYGIENE: no unit number or contact and no other site lists it. Verify the owner before paying anything. San Pedro is a long drive from central LA.",
+   "to_confirm": "unit number and owner identity; that the listing is real; bedroom door",
+   "cat_policy": "Cats OK (Craigslist tag)",
+   "reviews": "None found.",
+   "legal": "Not checked.",
+   "crime": "Not checked.",
+   "available": "Unverified (Nov 22 post)",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 92
+ },
+ {
+  "id": "7221-earldom-ave-lower-unit",
+  "name": "7221 Earldom Ave (lower unit)",
+  "address": "7221 Earldom Ave, Los Angeles, CA 90293",
+  "area_id": "westchester",
+  "region": "Los Angeles",
+  "lat": 33.95930591775326,
+  "lng": -118.3968585757272,
+  "location_note": "Map position is approximate: placed near the center of Westchester. Playa del Rey is not a scored neighborhood; using the nearest one.",
+  "sqft": 850,
+  "base_rent": 2300.0,
+  "effective_rent": 2300.0,
+  "special": null,
+  "parking_fee": 0.0,
+  "year_built": null,
+  "req": {
+   "wd": "yes",
+   "cats": "unclear",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.craigslist.org/view/d/playa-del-rey-bedroom-bath-unit-for/iQ2RjJaafYrVzX5VWY6c2c",
+  "sources": [
+   "https://www.craigslist.org/view/d/playa-del-rey-bedroom-bath-unit-for/iQ2RjJaafYrVzX5VWY6c2c"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "checked_on": "2026-12-15",
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "dec-2026",
+  "rent_control": "Unverified",
+  "dec": {
+   "tier": "Confirm before touring",
+   "est_monthly_cost": 2300.0,
+   "cost_includes_parking": true,
+   "why": "850 sq ft near the beach for $2,300 with ALL utilities and internet included, stacked washer/dryer, driveway parking.",
+   "check_notes": "Cat policy unknown; may be a converted lower unit of a house.",
+   "to_confirm": "cats allowed; whether it is a permitted unit (ad says \"kitchenette\"); enclosed bedroom",
+   "cat_policy": "Not stated",
+   "reviews": "None found.",
+   "legal": "Not checked.",
+   "crime": "Not checked.",
+   "available": "Unverified (Dec 7 post)",
+   "pet_rent": null
+  },
+  "freeway_band": "1–2 mi",
+  "area_walk_score": 61
  }
 ]

@@ -1,0 +1,707 @@
+{
+ "checked_date": "2026-12-15",
+ "listings": [
+  {
+   "name": "The Kingsley Diplomat",
+   "address": "730 S Kingsley Dr, Los Angeles, CA 90005",
+   "unit": "1D",
+   "still_active": true,
+   "listing_updated": "2026-12-01. Zillow listed it 6/16/2026 (181 days). Price cut on 10/13 from $2,379; 5 units available.",
+   "sqft": 700,
+   "base_rent": 2271,
+   "mandatory_fees": "Included in the $2,271 'total monthly price' but not itemized. Electric and gas are metered to the unit and paid to a third party (ApartmentFinder).",
+   "concession": "none",
+   "net_effective": 2271,
+   "price_is_net": false,
+   "parking": "Gated garage with EV chargers ('no parking for studio units'). ApartmentFinder shows '$5-$100/mo, max 1, charged per vehicle', but the fee is unlabeled. Assume up to $100.",
+   "cats": "Cats allowed, no dogs ('Cat Friendly, No dogs'). No deposit or pet rent amounts are published.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "yes (built 1962 per ApartmentFinder; 57 units)",
+   "scam_flags": [],
+   "reviews_summary": "No renter ratings or reviews found on Apartments.com, ApartmentFinder or the other listing sites checked. The Apartments.com logo file suggests a BW Brody affiliation (unconfirmed).",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news incidents or LAHD cases were found by web search. LAHD property activity was not checked (it needs an APN). It is RSO-covered, which caps increases.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 674 offenses, of which 188 were crimes against persons. Theft from vehicle 99, vehicle theft 44, vehicle crimes coded at parking lots or garages 43, robbery 20, aggravated assault 50, burglary 32, other larceny 84, shooting victims 2. This is one of the higher counts for car crime in the set. The hot spots are the 3500-3600 blocks of Wilshire and 700 S Normandie, which are commercial and transit corridors. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "On the market 6 months with 5 units vacant. Ask why, and use it as leverage.",
+    "700 sq ft is exactly the minimum. Confirm with a floor plan.",
+    "Parking fee not confirmed ($5-$100). Theft from vehicles nearby is high (99/yr in 0.25 mi).",
+    "Pet deposit and rent not published.",
+    "No package lockers documented. Apartments.com lists 'Package Service' only for other buildings."
+   ],
+   "all_in_monthly": "~$2,371 ($2,271 incl. fees + up to $100 parking + cat rent unknown, plus electric/gas)",
+   "verdict": "keep with flags",
+   "reason": "RSO building at $2,271 including fees, cat-only policy and gated garage, but it has sat vacant 6 months, sits at exactly 700 sf, and parking and pet costs need confirming.",
+   "listing_url": "https://www.zillow.com/homedetails/730-S-Kingsley-Dr-1D-Los-Angeles-CA-90005/463282868_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/2402cde8e584c4ef568210ff3acee161-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/730-S-Kingsley-Dr-1D-Los-Angeles-CA-90005/463282868_zpid/"
+    },
+    {
+     "title": "ApartmentFinder - Kingsley Diplomat",
+     "url": "https://apartmentfinder.com/California/Los-Angeles-Apartments/Kingsley-Diplomat-Apartments"
+    },
+    {
+     "title": "Apartments.com - Kingsley Diplomat",
+     "url": "https://www.apartments.com/kingsley-diplomat-apartments-los-angeles-ca/tbcv6bb/"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "406 St. Andrews Pl",
+   "address": "406 S St Andrews Pl, Los Angeles, CA 90020",
+   "unit": "2",
+   "still_active": true,
+   "listing_updated": "2026-12-11. Listed 8/19 at $2,495, then cut to $2,395 and to $2,295 on 10/22 (117 days).",
+   "sqft": 1000,
+   "base_rent": 2295,
+   "mandatory_fees": "None listed. Tenant pays all utilities. Pet rent $50/mo.",
+   "concession": "3rd month free on an 18-month lease (the facts section says the lease is 12 months; conflicting)",
+   "net_effective": 2167,
+   "price_is_net": false,
+   "parking": "'Parking included' at no stated cost, but the facts say 'Tandem Parking'. Confirm whether the space is shared or blocked by another unit's car.",
+   "cats": "Cats and dogs OK. $50/mo pet rent. The 25 lb max applies to dogs. Deposit not stated.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified (the building page mentions a 'ceiling fan in the bedroom', which suggests a separate room. The description says 'open-concept living area flows into kitchen'.)",
+   "rso": "yes (built 1960)",
+   "scam_flags": [],
+   "reviews_summary": "No reviews found on Zillow, Apartments.com or elsewhere. The listing contact is 'Elena'. No management company is named.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news or LAHD cases were found by web search. LAHD property activity was not checked. The building has been marketed for sale by Marcus & Millichap/LoopNet, so ownership could change.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 352 offenses, of which 109 were crimes against persons. Theft from vehicle 44, vehicle theft 25, vehicle crimes coded at parking lots or garages 13, robbery 8, aggravated assault 14, burglary 18, other larceny 30, shooting victims 2. This is the lowest total of the Koreatown addresses in this set. It sits at the Wilton/Windsor Square edge north of 4th St. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "Tandem parking: you may share a lane with a neighbor's car.",
+    "Building was listed for sale (LoopNet/Marcus & Millichap). Ownership could change, though the lease and RSO protections carry over.",
+    "All-in of $2,345 with pet rent is above $2,300 gross. Base still qualifies.",
+    "No package lockers documented."
+   ],
+   "all_in_monthly": "$2,345 gross ($2,295 + $50 pet rent; parking included), ~$2,217 net if the 18-month special is real. Utilities extra.",
+   "verdict": "keep with flags",
+   "reason": "Large 1,000 sf RSO unit on the quietest Koreatown block in the set with parking included, but the tandem spot and the 18-month special need confirming.",
+   "listing_url": "https://www.zillow.com/homedetails/406-S-Saint-Andrews-Pl-2-Los-Angeles-CA-90020/2056325706_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/cec4d6360b2bf9365b470f2a7e21cf76-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/406-S-Saint-Andrews-Pl-2-Los-Angeles-CA-90020/2056325706_zpid/"
+    },
+    {
+     "title": "Zillow building page",
+     "url": "https://www.zillow.com/b/406-south-saint-andrews-place-los-angeles-ca-65cKCq"
+    },
+    {
+     "title": "Marcus & Millichap listing",
+     "url": "https://www.marcusmillichap.com/properties/195923/406-s-st-andrews-pl"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Kingsley Park Apartments",
+   "address": "750 S Kingsley Dr, Los Angeles, CA 90005",
+   "unit": "203",
+   "still_active": "unverified",
+   "listing_updated": "2026-11-03. Listed 10/3/2026 (72 days). It still appears in Zillow, but the unit listing has not been updated in 6 weeks.",
+   "sqft": 740,
+   "base_rent": 2290,
+   "mandatory_fees": "Not itemized ('fees may apply')",
+   "concession": "Apartments.com shows 'one month free on 13-month leases (select units)'. It is not on the Zillow unit listing.",
+   "net_effective": "2290 gross. ~$2,114 if the 1-month-free special applies to this unit.",
+   "price_is_net": false,
+   "parking": "Gated attached garage. A RentHop listing for a studio in the building says 'Free Parking inside the Gate', assigned. Cost for #203 not confirmed.",
+   "cats": "'Cats, small dogs OK'. Fees not published.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no (built 2023 per LucidRents and RentHop; 68 units)",
+   "scam_flags": [
+    "Size conflict: Apartments.com gives 520-700 sf for the building, while Zillow says #203 is 740 sf. Confirm the floor plan."
+   ],
+   "reviews_summary": "No reviews found. LucidRents shows no LAHD violations.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits or LAHD violations found (LucidRents: none on record). New 2023 building.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 603 offenses, of which 171 were crimes against persons. Theft from vehicle 83, vehicle theft 42, vehicle crimes coded at parking lots or garages 32, robbery 14, aggravated assault 41, burglary 37, other larceny 71, shooting victims 2. It is next door to the Kingsley Diplomat, with the same Wilshire/Normandie car-crime pattern. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "Unit size may be under 700 sf. Apartments.com caps the building at 700 sf.",
+    "Listing stale since Nov 3. Confirm #203 is still available.",
+    "Pet fees not published.",
+    "High theft from vehicles nearby (83/yr). The garage is gated."
+   ],
+   "all_in_monthly": "~$2,290 + cat fees (parking possibly free), plus utilities",
+   "verdict": "confirm first",
+   "reason": "New 2023 gated building with in-unit W/D and possibly free garage parking, but the listing is stale and the 740 sf claim conflicts with the building's 520-700 sf range.",
+   "listing_url": "https://www.zillow.com/homedetails/750-S-Kingsley-Dr-203-Los-Angeles-CA-90005/448999973_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/061ea33ebc61ec360164777373742a3c-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/750-S-Kingsley-Dr-203-Los-Angeles-CA-90005/448999973_zpid/"
+    },
+    {
+     "title": "Apartments.com - Kingsley Park",
+     "url": "https://www.apartments.com/kingsley-park-apartments-los-angeles-ca/cmykndg/"
+    },
+    {
+     "title": "LucidRents - 750 S Kingsley",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/los-angeles/750-s-kingsley-dr-90005"
+    },
+    {
+     "title": "RentHop - 750 S Kingsley #205 (expired)",
+     "url": "https://www.renthop.com/listings/750-s-kingsley-drive/205/76885206"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "The Mint",
+   "address": "1136 W 6th St, Los Angeles, CA 90017",
+   "unit": "61",
+   "still_active": true,
+   "listing_updated": "2026-12-04. Listed 11/2/2026 (42 days).",
+   "sqft": 770,
+   "base_rent": 2010,
+   "mandatory_fees": "None itemized. Renter pays all utilities. Renter's insurance required. Optional storage $50/mo.",
+   "concession": "8 weeks free on a 14-month lease (selected units, new tenants). Unit 61 eligibility not confirmed.",
+   "net_effective": "2010 gross. ~$1,756 if the 8-week special applies.",
+   "price_is_net": "unverified",
+   "parking": "Garage, $150/mo per vehicle, max 1 (ApartmentFinder)",
+   "cats": "Cats OK: $500 deposit + $35/mo per cat, max 2 pets (ApartmentFinder)",
+   "in_unit_wd": "unverified (Zillow says 'in unit' but also lists 'washer/dryer hookups'. Apartments.com lists W/D as a unit feature.)",
+   "enclosed_bedroom": "unverified. FLAG: Apartments.com lists 'Loft Layout' among the building's apartment features.",
+   "rso": "unverified (1920s building, renovated 2016. Pre-1978 points to RSO unless a substantial-rehab exemption was granted.)",
+   "scam_flags": [],
+   "reviews_summary": "No renter reviews found (Apartments.com and ApartmentFinder: none). 42 units over 8 stories. Package Service is listed.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news or LAHD cases found by web search. A ConnectCRE story reports the building sold to a local investor; the page could not be fetched, so details are unverified.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 706 offenses, of which 266 were crimes against persons. Theft from vehicle 80, vehicle theft 55, vehicle crimes coded at parking lots or garages 63, robbery 28, aggravated assault 86, burglary 24, other larceny 63, shooting victims 3. This is a high-activity block: 86 aggravated assaults and 28 robberies. It lies on the 6th St corridor between DTLA and Westlake. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "Possible loft layout. Confirm #61 has a walled bedroom with a door.",
+    "W/D vs 'hookups' ambiguity. Confirm the machines are installed.",
+    "High person-crime count nearby.",
+    "Parking $150/mo."
+   ],
+   "all_in_monthly": "$2,195 gross ($2,010 + $150 parking + $35 cat), ~$1,940 net if the 8-week special applies. Utilities extra.",
+   "verdict": "confirm first",
+   "reason": "Cheap with a $150 garage and published cat fees, but the building advertises loft layouts and the W/D is listed as 'hookups' too, so the bedroom and laundry must be confirmed in person; the area has high person crime.",
+   "listing_url": "https://www.zillow.com/homedetails/1136-W-6th-St-APT-61-Los-Angeles-CA-90017/2067594453_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/2801fb4f8ee79e21593e82f355512fac-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/1136-W-6th-St-APT-61-Los-Angeles-CA-90017/2067594453_zpid/"
+    },
+    {
+     "title": "ApartmentFinder - The Mint",
+     "url": "https://apartmentfinder.com/California/Los-Angeles-Apartments/The-Mint-Apartments-mb8ebkl"
+    },
+    {
+     "title": "Apartments.com - The Mint",
+     "url": "https://www.apartments.com/the-mint-los-angeles-ca/xc83fkq"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Berendo Garden Apartments",
+   "address": "928 S Berendo St, Los Angeles, CA 90006",
+   "unit": "405",
+   "still_active": true,
+   "listing_updated": "2026-11-25 on Zillow (listed 11/9, 36 days). Apartments.com was updated ~2 weeks ago.",
+   "sqft": "735 (Zillow) / 725 (Apartments.com)",
+   "base_rent": "2149 (Zillow) / 2250 (Apartments.com)",
+   "mandatory_fees": "None itemized. Utilities not included.",
+   "concession": "none",
+   "net_effective": 2149,
+   "price_is_net": false,
+   "parking": "Assigned garage, $75/car/mo, max 1 (Apartments.com)",
+   "cats": "Cats allowed BUT 10 lb limit, spayed/neutered and DECLAWED required. $200 one-time fee + $30/mo (Apartments.com). Max 2.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no (built 2021; 18 units, 2 stories)",
+   "scam_flags": [
+    "Price differs: $2,149 on Zillow vs $2,250 on Apartments.com for the same unit #405. Confirm."
+   ],
+   "reviews_summary": "VeryApt 7.0/10 (2 reviews, Oct 2022): 'small apartment complex, minimal amenities, new build, affordable'. Safety sub-score 5.0. Apartments.com: no ratings. Privately owned.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news or LAHD cases found. New 2021 building, not RSO.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 464 offenses, of which 159 were crimes against persons. Theft from vehicle 28, vehicle theft 26, vehicle crimes coded at parking lots or garages 6, robbery 22, aggravated assault 28, burglary 23, other larceny 53, shooting victims 1. Moderate for Koreatown/Pico-Union. Car crime in garages is low (6). For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "Cat policy requires a declawed cat under 10 lb. If his cat is not declawed (declawing is banned in LA), this may be a dealbreaker or need a written waiver.",
+    "Zillow/Apartments.com price mismatch ($2,149 vs $2,250).",
+    "VeryApt safety sub-score 5/10. Small building, no package room documented."
+   ],
+   "all_in_monthly": "$2,254 ($2,149 + $75 parking + $30 cat), or $2,355 if the $2,250 price applies. Utilities extra.",
+   "verdict": "confirm first",
+   "reason": "Newer 2021 building with $75 garage parking, in-budget all-in, but the published pet policy requires a declawed cat under 10 lb, which must be waived in writing.",
+   "listing_url": "https://www.zillow.com/homedetails/928-S-Berendo-St-APT-405-Los-Angeles-CA-90006/2054287795_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/e148799c2778b1917aa9e5a9f11f4b5d-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/928-S-Berendo-St-APT-405-Los-Angeles-CA-90006/2054287795_zpid/"
+    },
+    {
+     "title": "Apartments.com - 928 S Berendo #405",
+     "url": "https://www.apartments.com/928-s-berendo-st-los-angeles-ca/y5qd1wt"
+    },
+    {
+     "title": "VeryApt - 928 S Berendo",
+     "url": "https://www.veryapt.com/ApartmentReview-a30222-928-s-berendo-st-los-angeles"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Rosemont Heights Apartments",
+   "address": "2155 Bellevue Ave, Los Angeles, CA 90026",
+   "unit": "204",
+   "still_active": true,
+   "listing_updated": "2026-12-08. Listed 9/30 (76 days), with repeated cuts from $2,195 to a $1,938 net advertised price.",
+   "sqft": 700,
+   "base_rent": 2100,
+   "mandatory_fees": "None itemized. Utilities not included.",
+   "concession": "Move-in special already applied to the advertised $1,938. Zillow says '2nd month free on 14-month lease' (also mentions 13 months); Apartments.com says 'half off 2nd month on 14-month lease'. Conflicting.",
+   "net_effective": 1938,
+   "price_is_net": true,
+   "parking": "Reserved/dedicated space per unit (listing). Cost not stated. Confirm whether it is included.",
+   "cats": "Cats allowed: $500 deposit, $25/mo cat rent, no weight limit, spay/neuter + pet interview (Apartments.com)",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "yes (built 1965; 19 units, 2 stories)",
+   "scam_flags": [],
+   "reviews_summary": "No renter ratings found (Apartments.com: 0). Managed by North Oak Real Estate Investments Inc. No meaningful public reputation found either way.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news or LAHD cases found for the building or North Oak by web search. RSO-covered.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 216 offenses, of which 57 were crimes against persons. Theft from vehicle 7, vehicle theft 19, vehicle crimes coded at parking lots or garages 2, robbery 6, aggravated assault 17, burglary 12, other larceny 14, shooting victims 1. This is the lowest total in the whole set: a residential Echo Park/Historic Filipinotown hillside block. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "700 sf is exactly the minimum.",
+    "Gross rent is $2,100. The advertised $1,938 is net of a special whose terms conflict, so get the lease math in writing.",
+    "Parking cost not stated.",
+    "Small 2-story building with no package room documented."
+   ],
+   "all_in_monthly": "$2,125 gross ($2,100 + $25 cat) + parking if charged. ~$1,963 net. Utilities extra.",
+   "verdict": "top",
+   "reason": "RSO 1965 boutique renovation with in-unit W/D, published cat terms ($25/mo), a dedicated parking space and the lowest crime count in the set, well under budget even at the $2,100 gross.",
+   "listing_url": "https://www.zillow.com/homedetails/2155-Bellevue-Ave-APT-204-Los-Angeles-CA-90026/2083339570_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/67f23326a2d749a347c7b4a16373690f-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/2155-Bellevue-Ave-APT-204-Los-Angeles-CA-90026/2083339570_zpid/"
+    },
+    {
+     "title": "Apartments.com - Rosemont Heights",
+     "url": "https://www.apartments.com/rosemont-heights-apartments-los-angeles-ca/kr0q3n9"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "201 S Alexandria Ave #202",
+   "address": "201 S Alexandria Ave, Los Angeles, CA 90004",
+   "unit": "202",
+   "still_active": true,
+   "listing_updated": "2026-12-14. Listed 11/6 at $2,495, cut to $2,295 on 12/1 (38 days).",
+   "sqft": 800,
+   "base_rent": 2295,
+   "mandatory_fees": "$60/mo water/sewer/trash. Tenant pays gas and electric.",
+   "concession": "none",
+   "net_effective": 2355,
+   "price_is_net": false,
+   "parking": "1 assigned space in the attached garage, included",
+   "cats": "'Cats, small dogs OK'. Fees not published.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified (likely: the listing mentions window AC 'in the bedroom' and two walk-in closets)",
+   "rso": "unverified, likely yes (Art Deco building with original hardwood; pre-1978 style; 9-12 units)",
+   "scam_flags": [],
+   "reviews_summary": "No reviews found. Small building with no manager named.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news or LAHD cases found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 490 offenses, of which 193 were crimes against persons. Theft from vehicle 27, vehicle theft 43, vehicle crimes coded at parking lots or garages 15, robbery 12, aggravated assault 36, burglary 31, other larceny 51, shooting victims 0. Note: 31 burglaries and 43 vehicle thefts in the radius. The building is near Beverly Blvd and the 101. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "All-in $2,355 exceeds $2,300 gross. Base still qualifies.",
+    "Pet fees unknown.",
+    "Wall furnace and window AC only. Near the 101 Freeway, so possible noise.",
+    "No package room documented."
+   ],
+   "all_in_monthly": "$2,355 + cat fees (parking included). Gas/electric extra.",
+   "verdict": "keep with flags",
+   "reason": "Spacious 800 sf Art Deco 1BR with an included assigned garage space, but the $60 utility fee pushes it to $2,355 and the pet fees are unknown.",
+   "listing_url": "https://www.zillow.com/homedetails/201-S-Alexandria-Ave-APT-202-Los-Angeles-CA-90004/2061050226_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/a90d6a888a865034cc470376cf7500eb-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/201-S-Alexandria-Ave-APT-202-Los-Angeles-CA-90004/2061050226_zpid/"
+    },
+    {
+     "title": "Zillow building page",
+     "url": "https://www.zillow.com/b/201-s-alexandria-ave-los-angeles-ca-5bSFzh"
+    },
+    {
+     "title": "Apartments.com - 201 S Alexandria",
+     "url": "https://www.apartments.com/201-s-alexandria-ave-los-angeles-ca/4bey3ml/"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "205 Columbia Pl #207",
+   "address": "205 Columbia Pl, Los Angeles, CA 90026",
+   "unit": "207",
+   "still_active": true,
+   "listing_updated": "2026-12-10. Listed 10/21 at $2,000, cut to $1,900 (54 days). The same address was listed in 2023-24 at $2,500 to $2,000.",
+   "sqft": 800,
+   "base_rent": 1900,
+   "mandatory_fees": "None itemized. Renter pays utilities.",
+   "concession": "$500 off the first month if signed by Dec 30",
+   "net_effective": 1858,
+   "price_is_net": false,
+   "parking": "unverified. Facts say 'off-street, contact manager', but the description mentions street parking.",
+   "cats": "'Cats, small dogs OK'. Fees not published.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified (the description stresses a 'large open living room' that can serve as an office)",
+   "rso": "likely yes (PropertyShark: built 1923)",
+   "scam_flags": [
+    "Public record (PropertyShark) shows 205 Columbia Pl as a 1923 DUPLEX (2 units), yet the listing is 'Unit #207' at 800 sf. Confirm the unit actually exists and who the owner is before paying anything.",
+    "Facts say 'Furnished: Yes', but the description doesn't mention furniture.",
+    "No manager or company is named."
+   ],
+   "reviews_summary": "No reviews. LucidRents: no LAHD violations on record.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news or LAHD violations found (LucidRents shows none).",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 498 offenses, of which 199 were crimes against persons. Theft from vehicle 15, vehicle theft 50, vehicle crimes coded at parking lots or garages 10, robbery 22, aggravated assault 61, burglary 12, other larceny 55, shooting victims 2. 61 aggravated assaults and 22 robberies, mainly along the 3rd St/Alvarado corridor. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "Unit number inconsistent with a 2-unit public record (possible scam or mislabeled listing).",
+    "Parking may be street only, which fails the requirement.",
+    "Bedroom enclosure unverified."
+   ],
+   "all_in_monthly": "$1,900 + cat fees + parking (unknown). Utilities extra.",
+   "verdict": "confirm first",
+   "reason": "Cheap and renovated, but the unit number doesn't match the 2-unit public record, parking may be street-only and nobody is named, so verify the owner and the off-street spot before any viewing.",
+   "listing_url": "https://www.zillow.com/homedetails/205-Columbia-Pl-207-Los-Angeles-CA-90026/2055090513_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/654cdafd5c238fca1218154a700d4011-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/205-Columbia-Pl-207-Los-Angeles-CA-90026/2055090513_zpid/"
+    },
+    {
+     "title": "PropertyShark - 205 Columbia Pl",
+     "url": "https://www.propertyshark.com/mason/Property/16331539/205-Columbia-Pl-Los-Angeles-CA-90026/"
+    },
+    {
+     "title": "LucidRents - 205 Columbia Pl",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/los-angeles/205-columbia-pl"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "731 Irolo St #5",
+   "address": "731 Irolo St, Los Angeles, CA 90005",
+   "unit": "5",
+   "still_active": true,
+   "listing_updated": "2026-11-13. Listed 9/17 at $2,000 (88 days), then cut to $1,900 and $1,800.",
+   "sqft": 700,
+   "base_rent": 1800,
+   "mandatory_fees": "None itemized. Owner pays water/trash.",
+   "concession": "none",
+   "net_effective": 1800,
+   "price_is_net": false,
+   "parking": "Off-street, cost not stated",
+   "cats": "'Cats, small dogs OK'. Fees not published.",
+   "in_unit_wd": "unverified (the Zillow listing says in-unit W/D, but the Zillow building page meta says 'shared laundry')",
+   "enclosed_bedroom": "unverified",
+   "rso": "yes (built 1959; 8 units, all rent-stabilized per LucidRents)",
+   "scam_flags": [],
+   "reviews_summary": "LucidRents grade C (4.6/10) with 188 recorded housing violations and 11 complaints. Owner listed as YOON. Earlier it was managed by MARS Property Management (2015-17 listings).",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "LucidRents reports 188 LAHD housing violations and 11 complaints. Dates and types were not visible; check the LAHD property activity report. Soft-story retrofit is in progress. No lawsuits found.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 642 offenses, of which 209 were crimes against persons. Theft from vehicle 79, vehicle theft 41, vehicle crimes coded at parking lots or garages 36, robbery 19, aggravated assault 53, burglary 40, other larceny 77, shooting victims 2. Same Wilshire/Normandie car-crime pattern as Kingsley: 79 thefts from vehicles. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "188 housing violations on record (LucidRents).",
+    "Laundry contradiction (in-unit vs shared).",
+    "Soft-story retrofit in progress, so possible construction and parking disruption.",
+    "Stale listing, 88 days with repeated cuts."
+   ],
+   "all_in_monthly": "$1,800 + parking (unknown) + cat fees. Gas/electric extra.",
+   "verdict": "cut",
+   "reason": "An 8-unit 1959 building with 188 recorded housing violations, a laundry contradiction (in-unit vs shared) and a soft-story retrofit underway outweigh the low price.",
+   "listing_url": "https://www.zillow.com/homedetails/731-Irolo-St-APT-5-Los-Angeles-CA-90005/2101096359_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/25d59c92b519c92a63ac60a495e6d9bf-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/731-Irolo-St-APT-5-Los-Angeles-CA-90005/2101096359_zpid/"
+    },
+    {
+     "title": "LucidRents - 731 S Irolo St",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/koreatown/731-s-irolo-st"
+    },
+    {
+     "title": "Zillow building page",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/731-irolo-st/5XysKn"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Valley Street (2001 Valley St)",
+   "address": "2001 Valley St, Los Angeles, CA 90057",
+   "unit": "2005A",
+   "still_active": true,
+   "listing_updated": "2026-12-01. Listed 11/18 at $2,295 (27 days). Two identical units (2005 and 2005A) are available.",
+   "sqft": 720,
+   "base_rent": 2195,
+   "mandatory_fees": "None itemized. Utilities not included.",
+   "concession": "$1,200 move-in concession on a 12-month lease, already applied to the advertised $2,095",
+   "net_effective": 2095,
+   "price_is_net": true,
+   "parking": "Conflicting. The listing description says parking is $100. The Zillow building page says 'two tandem remote-gated covered spaces included'. Detached garage.",
+   "cats": "Cats allowed. Pet fee $30/mo (Zillow building page).",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified (stand-alone 1930s Spanish bungalow, 1 bed)",
+   "rso": "likely yes (built 1930; 4 units on one lot)",
+   "scam_flags": [
+    "The Apartments.com profile (stale, not advertising) says 'no pets' and 'no laundry'. It contradicts the current Zillow listing, so get the cat and W/D terms in the lease.",
+    "Zillow building page shows '$3,980/mo with all utilities' under lease terms, unexplained."
+   ],
+   "reviews_summary": "No reviews found. LucidRents grade C (5.0/10) with 29 housing violations and 1 complaint (dates not shown). Owner listed as GUZMAN.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "LucidRents: 29 LAHD violations and 1 complaint (details not visible). No lawsuits or news found.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 670 offenses, of which 269 were crimes against persons. Theft from vehicle 34, vehicle theft 46, vehicle crimes coded at parking lots or garages 8, robbery 27, aggravated assault 88, burglary 22, other larceny 51, shooting victims 1. Person crime is elevated (88 aggravated assaults), concentrated on W 3rd St and Alvarado. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "Conflicting pet/laundry info across sites.",
+    "29 housing violations on record.",
+    "Parking cost $0 or $100 (conflict).",
+    "Stand-alone bungalow with a gated patio: packages are delivered to the patio, with no package room."
+   ],
+   "all_in_monthly": "$2,225 net ($2,095 + $100 parking + $30 cat). Gross $2,325. Utilities extra.",
+   "verdict": "keep with flags",
+   "reason": "A rare stand-alone bungalow with no shared walls, in-unit W/D and a garage within budget, but past violations and conflicting pet and laundry info across sites need written confirmation.",
+   "listing_url": "https://www.zillow.com/homedetails/2001-Valley-St-2005A-Los-Angeles-CA-90057/466665571_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/fa0b364a0150f534b78c74305e85994d-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/2001-Valley-St-2005A-Los-Angeles-CA-90057/466665571_zpid/"
+    },
+    {
+     "title": "Zillow building page - Valley Street",
+     "url": "https://www.zillow.com/b/valley-street-5-los-angeles-ca-5YTZnV"
+    },
+    {
+     "title": "Apartments.com - 2001 Valley St (stale)",
+     "url": "https://www.apartments.com/2001-valley-st-los-angeles-ca/dt2m53l"
+    },
+    {
+     "title": "LucidRents - 2001 Valley St",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/westlake/2001-valley-st"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "509 S Grand View St #4",
+   "address": "509 S Grand View St, Los Angeles, CA 90057",
+   "unit": "4",
+   "still_active": true,
+   "listing_updated": "2026-12-14. Listed 12/1 (14 days). The description says showings started 'Nov 23' and the unit should be taken 'by Dec 15'.",
+   "sqft": 800,
+   "base_rent": 1695,
+   "mandatory_fees": "Flat $100/mo utilities. Optional $45/mo resident benefits package.",
+   "concession": "none",
+   "net_effective": 1795,
+   "price_is_net": false,
+   "parking": "'Available', with cost depending on vehicle. Type and cost not stated.",
+   "cats": "Cats OK: $200 refundable deposit + $35/mo per pet",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified (rear unit of a 4-5 unit Craftsman/Victorian house conversion)",
+   "rso": "likely yes (Craftsman/Victorian, pre-1978)",
+   "scam_flags": [
+    "Owner listing syndicated via Nomad. The owner handles showings, and the listing itself warns that the manager never asks for payment before applying. Low price ($1,695) is consistent with nearby Grand View 1BRs ($1,395-1,495), so it is not a price anomaly. Never pay before viewing."
+   ],
+   "reviews_summary": "No reviews found.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news or LAHD cases found by web search.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 2337 offenses, of which 358 were crimes against persons. Theft from vehicle 36, vehicle theft 40, vehicle crimes coded at parking lots or garages 10, robbery 97, aggravated assault 138, burglary 18, other larceny 77, shooting victims 1. FLAG: this is the highest count in the set. The circle reaches the Westlake/MacArthur Park Metro station (600 S Alvarado: 678 records, mostly warrant, narcotics and rail-trespass arrests). The open-air drug market there was the subject of a May 2026 federal/LAPD takedown. 97 robberies and 138 aggravated assaults. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "About 0.25 mi from the MacArthur Park/Alvarado open-air drug market (DEA press release, May 2026).",
+    "Parking type and cost unknown.",
+    "Conflicting availability dates.",
+    "House conversion: probably no package room."
+   ],
+   "all_in_monthly": "$1,830 ($1,695 + $100 utilities + $35 cat) + parking (unknown)",
+   "verdict": "confirm first",
+   "reason": "Very cheap with published cat terms, but parking is unconfirmed and the block is within a quarter mile of the MacArthur Park drug-market hot spot (the highest crime count in this set).",
+   "listing_url": "https://www.zillow.com/homedetails/509-S-Grand-View-St-4-Los-Angeles-CA-90057/2076805758_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/7da133bcb393fec7daf083b3937c66dd-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/509-S-Grand-View-St-4-Los-Angeles-CA-90057/2076805758_zpid/"
+    },
+    {
+     "title": "Zillow building page",
+     "url": "https://www.zillow.com/b/509-s-grand-view-st-los-angeles-ca-9TznNk"
+    },
+    {
+     "title": "DEA: MacArthur Park open-air drug market takedown (May 2026)",
+     "url": "https://www.dea.gov/press-releases/2026/05/06/takedown-targets-open-air-drug-market-las-macarthur-park-long-area-run"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "222 N Manhattan Pl",
+   "address": "222 N Manhattan Pl, Los Angeles, CA 90004",
+   "unit": "203",
+   "still_active": true,
+   "listing_updated": "2026-12-09. Listed 11/30 (14 days).",
+   "sqft": 770,
+   "base_rent": 2250,
+   "mandatory_fees": "None itemized. Owner covers water. Gas and electric are separate (wording unclear).",
+   "concession": "none",
+   "net_effective": 2250,
+   "price_is_net": false,
+   "parking": "NOT SETTLED. No parking appears on the Zillow unit or building page ('contact manager'), on Apartments.com ('contact property'), or on the LoopNet sale listing (16-unit 2023 building on a 0.16-acre lot, no garage listed). A small 2023 infill building on this lot may have little or no parking. Treat it as unverified, and as a likely fail until the manager confirms a space.",
+   "cats": "CONFLICT: Zillow says 'Cats, small dogs OK', but the Apartments.com building profile says 'does not allow pets, service animals welcome'.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no (built 2023)",
+   "scam_flags": [
+    "Pet policy contradicts across sites.",
+    "Building was on LoopNet for sale (listed 9/2024, $6.87M), so ownership may have changed."
+   ],
+   "reviews_summary": "No reviews (Apartments.com: 'No Renter Ratings Yet'). LoopNet lists package service, an elevator and bike storage.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No lawsuits, news or LAHD cases found. New 2023 building.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 511 offenses, of which 81 were crimes against persons. Theft from vehicle 18, vehicle theft 20, vehicle crimes coded at parking lots or garages 6, robbery 9, aggravated assault 13, burglary 38, other larceny 16, shooting victims 1. Persons count is relatively low (81). The total is driven by prostitution enforcement on the Western Ave corridor (Oakwood/Elmwood & Western), plus 38 residential burglaries. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "Parking existence unconfirmed. Required.",
+    "Pet policy conflict.",
+    "Western Ave corridor activity a block away."
+   ],
+   "all_in_monthly": "$2,250 + parking (unknown, may not exist) + cat fees. Gas/electric extra.",
+   "verdict": "confirm first",
+   "reason": "New 2023 building at $2,250 with in-unit W/D, but no source confirms any parking and Apartments.com says no pets, so both hard requirements are unproven.",
+   "listing_url": "https://www.zillow.com/homedetails/222-N-Manhattan-Pl-203-Los-Angeles-CA-90004/2054504221_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/68a44bc3f57577e370a424f10f5fd53a-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/222-N-Manhattan-Pl-203-Los-Angeles-CA-90004/2054504221_zpid/"
+    },
+    {
+     "title": "Apartments.com - 222 N Manhattan Pl",
+     "url": "https://apartments.com/222-n-manhattan-pl-los-angeles-ca/4hy6j7h"
+    },
+    {
+     "title": "LoopNet - 222 N Manhattan Pl",
+     "url": "https://loopnet.com/Listing/222-N-Manhattan-Pl-Los-Angeles-CA/33072391"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "422 South Lake",
+   "address": "422 S Lake St, Los Angeles, CA 90057",
+   "unit": "307",
+   "still_active": true,
+   "listing_updated": "2026-12-15 (relisted today. It has been on and off Zillow since 2025.)",
+   "sqft": 750,
+   "base_rent": 2075,
+   "mandatory_fees": "Utility billing charge ~$4.15-$4.95/mo plus metered electric/gas/water/sewer/trash. $20 one-time parcel locker fee.",
+   "concession": "24-hour Look & Lease: 6 weeks free on a 12-month lease (restrictions; the Apartments.com FAQ says '1 month free')",
+   "net_effective": 1836,
+   "price_is_net": false,
+   "parking": "SETTLED: on-site parking, $75-$150/mo per vehicle. EV spaces $100-$115 (Apartments.com and ApartmentFinder).",
+   "cats": "Cats allowed: $500 deposit + $50/mo pet rent, max 2 pets (RentCafe). Apartments.com shows $50-75 plus an extra $50 'cat rent', which is ambiguous.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no (built 2017-2018; 80 units, 7 stories)",
+   "scam_flags": [],
+   "reviews_summary": "Apartments.com 1.0/5 from 4 reviews (all 1-star; text hidden). SRG company-wide ratings on RentCafe are 4.0 from 862 reviews, but those cover other properties. Managed by SRG Residential (Sares Regis Group). Parcel lockers on site.",
+   "reddit": "WebSearch (including site:reddit.com) found no Reddit threads about this building. Not found.",
+   "legal": "No building-specific lawsuits, news or LAHD cases found. I did not check SRG's status in the RealPage antitrust litigation.",
+   "crime_area": "LAPD NIBRS, 12 months to Nov 30 2026, within 0.25 mi: 2308 offenses, of which 368 were crimes against persons. Theft from vehicle 34, vehicle theft 38, vehicle crimes coded at parking lots or garages 9, robbery 96, aggravated assault 137, burglary 11, other larceny 55, shooting victims 1. FLAG: the 0.25-mi circle includes the Westlake/MacArthur Park Metro station (600 S Alvarado) and the drug-market zone targeted by the May 2026 federal/LAPD takedown. 96 robberies and 137 aggravated assaults. For scale, the city average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults, 7.5 thefts from vehicles and 6.6 vehicle thefts. Dense Koreatown and Westlake blocks run several times that. Data limits: LAPD geocodes to the hundred-block, so counts are approximate. Totals include arrest-driven Group B offenses (warrants, narcotics). Package theft has no code of its own and falls under 'other larceny' (23H).",
+   "red_flags": [
+    "All four Apartments.com reviews are 1-star (reasons unreadable).",
+    "Next to the MacArthur Park/Alvarado hot spot.",
+    "The 24-hour look-and-lease special requires an on-the-spot decision.",
+    "Pet rent may be $50 or $100+."
+   ],
+   "all_in_monthly": "$2,280 gross ($2,075 + up to $150 parking + $50 cat + ~$5 billing fee), ~$2,041 net with 6 weeks free. Utilities extra.",
+   "verdict": "keep with flags",
+   "reason": "Parking is now confirmed ($75-150) and it qualifies on base and gross, with parcel lockers and a 2017 elevator building, but every review is 1-star and it borders the MacArthur Park drug-market hot spot.",
+   "listing_url": "https://www.zillow.com/homedetails/422-S-Lake-St-307-Los-Angeles-CA-90057/2067947328_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/c32cc4b50a2193886d9f5e0d9f0b93cb-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow listing",
+     "url": "https://www.zillow.com/homedetails/422-S-Lake-St-307-Los-Angeles-CA-90057/2067947328_zpid/"
+    },
+    {
+     "title": "Apartments.com - 422 South Lake",
+     "url": "https://www.apartments.com/422-south-lake-los-angeles-ca/ds3x4vh/"
+    },
+    {
+     "title": "ApartmentFinder - 422 South Lake",
+     "url": "https://www.apartmentfinder.com/California/Los-Angeles-Apartments/422-South-Lake-Apartments-5r3l0vm"
+    },
+    {
+     "title": "RentCafe - 422 South Lake",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/422-south-lake1/default.aspx"
+    },
+    {
+     "title": "DEA: MacArthur Park takedown (May 2026)",
+     "url": "https://www.dea.gov/press-releases/2026/05/06/takedown-targets-open-air-drug-market-las-macarthur-park-long-area-run"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep), Dec 1 2025 - Nov 30 2026",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  }
+ ]
+}

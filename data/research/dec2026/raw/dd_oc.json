@@ -1,0 +1,472 @@
+{
+ "checked_date": "2026-12-15",
+ "buildings": [
+  {
+   "name": "Courtyard Apartments at La Pat Place",
+   "address": "13872 La Pat Pl, Westminster, CA 92683",
+   "management_company": "The REMM Group (per apartments.com and RentCafe)",
+   "reviews": {
+    "summary": "Almost no review footprint. RentCafe has a single 2023 review (4.0) praising value, but it scored Noise 2.0/5. Apartments.com and ApartmentFinder have no ratings. Yelp blocks automated fetches, and no Google rating was retrievable. No management replies seen.",
+    "ratings": [
+     {
+      "source": "RentCafe",
+      "rating": 4.0,
+      "count": 1,
+      "date_range": "Sep 2023"
+     },
+     {
+      "source": "Apartments.com",
+      "rating": null,
+      "count": 0,
+      "date_range": "n/a"
+     },
+     {
+      "source": "ApartmentFinder",
+      "rating": null,
+      "count": 0,
+      "date_range": "n/a"
+     },
+     {
+      "source": "Yelp/Google",
+      "rating": "not retrieved",
+      "count": null,
+      "date_range": "Yelp blocked (robots); Google not reachable"
+     }
+    ],
+    "top_complaints": [
+     "Noise: the only review rated Noise 2.0/5 (no text detail)"
+    ],
+    "top_praise": [
+     "'Really great value for what you are getting.' (RentCafe, Sep 2023)",
+     "Parking and value rated 5/5 in that review"
+    ]
+   },
+   "reddit": "Nothing found. WebSearch (incl. site:reddit.com queries) returned no Reddit threads naming this building; the search index surfaces Reddit poorly, so this is a weak negative.",
+   "legal": "No lawsuits, code-enforcement cases or news found for 13872 La Pat Pl or 'Courtyard at La Pat'. No BBB profile or news coverage found for The REMM Group either way. Small, older (1963) building; reputation of the manager is undocumented, which is unknown rather than good.",
+   "crime_area": "No incident news found tied to La Pat Place (searches of Westminster PD press releases and local news surfaced only unrelated incidents elsewhere in Westminster). Westminster PD publishes press releases but no block-level dataset was reachable. Data limits: neighborhood-level crime could not be checked from an official map; check the OC crime map or Westminster PD for the ~1/4 mile radius before signing.",
+   "practical_red_flags": [
+    "W/D: RentCafe lists 'In Home Washer and Dryer' as available in 'select units'. The Plan 1 listing includes it, but confirm unit 01 itself has the machines and that they are not hookups",
+    "Sqft is exactly 700 (from older apartments.com/ApartmentFinder data; RentCafe no longer lists sqft), so any re-measure below 700 would fail the requirement",
+    "Noise flagged in the only review; 1963 construction (likely thin walls)",
+    "Carport parking fee not published",
+    "No package room/lockers mentioned; small complex without staff on site all day, so Amazon packages may sit at the door",
+    "RentCafe says 'unit-specific fees may apply'"
+   ],
+   "requirement_recheck": "Cats: yes ($400 deposit + $50/mo per pet, max 2), consistent across sources. In-unit W/D: listed for Plan 1, but RentCafe marks the amenity 'select units', so it is not confirmed for unit 01. 700 sqft per ApartmentFinder. Unit 01 is still $2,272 and available now (RentCafe, 'updated today'). The RentCafe search snippet 'Base rent $2,745\u2013$2,820' looks like the 2BR range, not this unit.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No red flags found, but there is almost no review or management record, the one review flags noise, and in-unit W/D is marked 'select units', so unit 01 must be confirmed.",
+   "sources": [
+    {
+     "title": "RentCafe \u2013 Courtyard Apartments at La Pat Place",
+     "url": "https://www.rentcafe.com/apartments/ca/westminster/courtyard-apartments-at-la-pat-place/default.aspx"
+    },
+    {
+     "title": "Apartments.com \u2013 Courtyard Apartments at La Pat Place",
+     "url": "https://www.apartments.com/courtyard-apartments-at-la-pat-place-westminster-ca/fsx5hyr/"
+    },
+    {
+     "title": "ApartmentFinder \u2013 Courtyard Apartments at La Pat Place",
+     "url": "https://www.apartmentfinder.com/California/Westminster-Apartments/Courtyard-Apartments-At-La-Pat-Place-Apartments-7rxcmyw"
+    },
+    {
+     "title": "Westminster PD press releases",
+     "url": "https://westminster-ca.gov/departments/police/our-department/press-releases"
+    }
+   ]
+  },
+  {
+   "name": "104 Brookstone Apartments",
+   "address": "7400 Artesia Blvd, Buena Park, CA 90621",
+   "management_company": "Greenwood & McKenzie Real Estate Investments (per apartments.com / ApartmentFinder)",
+   "reviews": {
+    "summary": "Small, split sample: 3.2 average from 9 reviews (5 five-star, 4 one-star). Per ForRent's summary, the 2023 and 2025 negative reviews cite termites, water bugs, discolored water, water shutoffs, thin walls, early-morning mowing and poor management. Positive reviews praise staff, responsive maintenance, landscaping, gated access and resident events. Zumper shows 8 five-star reviews, all from 2020\u20132022. Apartments.com shows a 'Property Manager Responded' label, but the reply text wasn't visible. Yelp/Google not retrieved.",
+    "ratings": [
+     {
+      "source": "Apartments.com / ForRent / ApartmentFinder (shared)",
+      "rating": 3.2,
+      "count": 9,
+      "date_range": "2023\u20132025 visible"
+     },
+     {
+      "source": "Zumper",
+      "rating": 5.0,
+      "count": 8,
+      "date_range": "2020\u20132022"
+     },
+     {
+      "source": "Yelp/Google",
+      "rating": "not retrieved",
+      "count": null,
+      "date_range": "Yelp blocked"
+     }
+    ],
+    "top_complaints": [
+     "Termites and water bugs (2023 and 2025 reviews)",
+     "Discolored water and water shutoffs",
+     "Thin walls; early-morning grass cutting (matters for a work-from-home renter)",
+     "Poor management (1-star reviews)"
+    ],
+    "top_praise": [
+     "Friendly leasing staff and responsive maintenance",
+     "Gated community, landscaping, pool/spa",
+     "One 2025 review calls the complex quiet"
+    ]
+   },
+   "reddit": "Nothing found. WebSearch (incl. site:reddit.com queries) returned no Reddit threads naming this building; the search index surfaces Reddit poorly, so this is a weak negative.",
+   "legal": "No lawsuits, code-enforcement cases or news found for 7400 Artesia Blvd or Greenwood & McKenzie. An affordablehousingonline.com result for '104 Brookstone' turned out to be a generic Buena Park search page with no income-restriction data for this property; apartments.com shows it as market-rate. Nothing found is not the same as clean; the manager's reputation is undocumented.",
+   "crime_area": "No news of incidents at 7400 Artesia found. Buena Park news in 2025 included a multi-victim shooting elsewhere in the city (Oct 2025, FOX LA) and a police shooting on the I-5. Neither is tied to this block. No block-level official data was reachable. The building is on the Artesia Blvd corridor, which in Buena Park runs alongside SR-91 (freeway noise worth checking on a visit).",
+   "practical_red_flags": [
+    "Pest complaints (termites, water bugs) recur in 2023\u20132025 reviews",
+    "Water quality and water-shutoff complaints",
+    "Thin walls (1970 build)",
+    "Parking appears under 'Required Fees' on Westside Rentals with no amount, so it may be a mandatory charge",
+    "Pet fees vary by source (Zumper: $30/mo + $500 deposit per pet; apartments.com: not stated, 'restrictions apply')",
+    "No package lockers mentioned"
+   ],
+   "requirement_recheck": "Cats: allowed (all sources; Zumper says max 2, $30/mo, $500 deposit). In-unit W/D for #1504: settled as yes, with medium confidence. Unit 1504 is the '1x1 \u2013 Semi \u2013 W/D' plan, which costs $85 more than the plain 'Semi' plan (unit 1802, $2,205), and Zumper's listing for #1504 describes an in-unit washer and dryer with photos of that unit. The community laundry room serves the non-W/D plans. Get it in writing before applying. 750 sqft, $2,290, available now.",
+   "dd_verdict": "yellow",
+   "dd_reason": "#1504 does appear to have its own W/D, but the small review base (3.2/9) repeatedly cites termites, water bugs and water problems, and parking may be a required extra fee.",
+   "sources": [
+    {
+     "title": "Apartments.com \u2013 Brookstone",
+     "url": "https://www.apartments.com/brookstone-buena-park-ca/tbxdjxb/"
+    },
+    {
+     "title": "ForRent \u2013 Brookstone (review themes, floor plans)",
+     "url": "https://www.forrent.com/ca/buena-park/brookstone/gbxdpxy"
+    },
+    {
+     "title": "Westside Rentals \u2013 Brookstone",
+     "url": "https://www.westsiderentals.com/buena-park-ca/brookstone-tbxdjxb"
+    },
+    {
+     "title": "Zumper \u2013 Brookstone (unit 1504 W/D)",
+     "url": "https://www.zumper.com/apartment-buildings/p39138/brookstone-buena-park-ca"
+    },
+    {
+     "title": "ApartmentFinder \u2013 Brookstone",
+     "url": "https://www.apartmentfinder.com/California/Buena-Park-Apartments/Brookstone-Apartments"
+    },
+    {
+     "title": "FOX LA \u2013 Buena Park shooting Oct 2025",
+     "url": "https://www.foxla.com/news/buena-park-shooting-oct-20-2025"
+    }
+   ]
+  },
+  {
+   "name": "Uptown Fullerton",
+   "address": "2656 Associated Rd, Fullerton, CA 92835",
+   "management_company": "Advanced Management Company (AMC), CA DRE #00881503 (per uptownfullerton.com footer; apartments.com says 'Advanced Real Estate')",
+   "reviews": {
+    "summary": "Polarized: 3.5 from 65 reviews (36 five-star, 21 one-star). The visible reviews on ForRent run Aug\u2013Nov 2026. Praise covers a pleasant environment, dog-friendliness, quick repairs and professional tour staff. A Nov 10, 2026 review complains of nonstop 'community enhancements' construction and being 'forced on a month to month plan' with rent-increase worries. Apartments.com shows a 'Property Manager Responded' label, but the replies weren't visible. Veryapt and Zillow have no reviews. Yelp blocked.",
+    "ratings": [
+     {
+      "source": "Apartments.com / ForRent",
+      "rating": 3.5,
+      "count": 65,
+      "date_range": "visible Aug\u2013Nov 2026"
+     },
+     {
+      "source": "Yelp/Google",
+      "rating": "not retrieved",
+      "count": null,
+      "date_range": "Yelp blocked"
+     }
+    ],
+    "top_complaints": [
+     "'non stop \"community enhancements\"' construction (Nov 2026), which means noise during work hours",
+     "'forced on a month to month plan' and worry about rent increases (Nov 2026)",
+     "21 of 65 ratings are 1-star (text not visible)"
+    ],
+    "top_praise": [
+     "'Great environment'; dog-friendly",
+     "Maintenance 'fixed the issue and then left soon after' (Oct 2026)",
+     "Tour staff 'Very professional and kind'"
+    ]
+   },
+   "reddit": "Nothing found. WebSearch (incl. site:reddit.com queries) returned no Reddit threads naming this building; the search index surfaces Reddit poorly, so this is a weak negative.",
+   "legal": "No lawsuits, code cases or AG actions found naming Uptown Fullerton or Advanced Management Company. A CA DRE disciplinary file that surfaced in search (H42223LA, 2023) involves a different firm, 'Advantage Real Estate & Management Services', so it is not relevant. Old news: a 4-alarm fire in Jan 2013 in a complex on the 2700 block of Associated Rd (next block; the complex isn't named) displaced 50+ people. It is not confirmed to be this property and is 13 years old.",
+   "crime_area": "No recent incident news tied to 2656 Associated Rd. SpotCrime lists an incident on the 2600 block of Associated Rd on 03/01/2026, but the page could not be fetched for details. West Fullerton near the Brea border is a mostly residential area of large apartment complexes. No official block-level data was reachable (Fullerton PD posts crime trends on its site). Data limits apply.",
+   "practical_red_flags": [
+    "W/D is NOT in every unit: the official amenities page says 'Washer and Dryer (stackable and hybrid)* *In Select Units'. Confirm D061 has one",
+    "Ongoing renovation/'community enhancements' construction (Nov 2026 review), which matters for working from home",
+    "$60/mo mandatory technology fee",
+    "PadMapper says 'one dog or one cat allowed' (a one-pet limit); fine for one cat",
+    "Garage/parking fee unpublished",
+    "No package lockers mentioned",
+    "Large 1971-era complex"
+   ],
+   "requirement_recheck": "Cats: allowed ($250 deposit + $75/mo; PadMapper says one pet max). W/D: only 'in select units' per uptownfullerton.com, and they come in two types, 'stackable and hybrid'. 'Hybrid' plus apartments.com's 'Washer Dryer Combo Unit' means some units have a single all-in-one combo machine, while others have a stacked pair. Which one D061 (plan 11AL) has is unverified; ask the leasing office. D061 is still $2,310, 750 sqft, available now.",
+   "dd_verdict": "yellow",
+   "dd_reason": "Polarized reviews and ongoing construction noise, and W/D is 'select units' (stacked or all-in-one hybrid), so D061's machine must be confirmed.",
+   "sources": [
+    {
+     "title": "Uptown Fullerton \u2013 Amenities (W/D 'stackable and hybrid', select units)",
+     "url": "https://www.uptownfullerton.com/amenities"
+    },
+    {
+     "title": "Uptown Fullerton \u2013 home",
+     "url": "https://www.uptownfullerton.com/"
+    },
+    {
+     "title": "Apartments.com \u2013 Uptown Fullerton",
+     "url": "https://www.apartments.com/uptown-fullerton-fullerton-ca/gbpxb9y/"
+    },
+    {
+     "title": "Apartments.com profile \u2013 features list",
+     "url": "https://www.apartments.com/profile/gbpxb9y/"
+    },
+    {
+     "title": "ForRent \u2013 Uptown Fullerton (reviews)",
+     "url": "https://forrent.com/ca/fullerton/uptown-fullerton/tbpxe9b"
+    },
+    {
+     "title": "PadMapper \u2013 Uptown Fullerton",
+     "url": "https://www.padmapper.com/buildings/p14424/uptown-fullerton-apartments-at-2656-associated-rd-fullerton-ca-92835"
+    },
+    {
+     "title": "CBS LA \u2013 2013 Associated Rd apartment fire",
+     "url": "https://cbsnews.com/losangeles/news/more-than-50-displaced-after-fire-raged-through-fullerton-apartment-complex"
+    }
+   ]
+  },
+  {
+   "name": "The Paramount Platinum Triangle",
+   "address": "1781 S Campton Ave, Anaheim, CA 92805",
+   "management_company": "Greystar (formerly marketed as Jefferson Platinum Triangle)",
+   "reviews": {
+    "summary": "The best-reviewed of this group. RentCafe: 4.0 from 133 reviews, still active through Jun 2026. Apartments.com: 3.8 from 62. Recurring complaints are parking (no guest parking, paid guest-spot reservations, street parking), high trash bills and some noise. Praise covers modern units, amenities, the gym, an efficient maintenance team, friendly leasing staff and cleanliness. Apartments.com shows a 'Property Manager Responded' label. Yelp blocked; Veryapt has no reviews.",
+    "ratings": [
+     {
+      "source": "RentCafe",
+      "rating": 4.0,
+      "count": 133,
+      "date_range": "through Jun 2026"
+     },
+     {
+      "source": "Apartments.com / ForRent",
+      "rating": 3.8,
+      "count": 62,
+      "date_range": "visible Feb\u2013Aug 2026"
+     },
+     {
+      "source": "Yelp/Google",
+      "rating": "not retrieved",
+      "count": null,
+      "date_range": "Yelp blocked"
+     }
+    ],
+    "top_complaints": [
+     "'no guest parking whatsoever' (May 2026)",
+     "'Parking Is a big issue Trash Bills are so high' (Oct 2025)",
+     "'Noise levels were high' (Oct 2025)"
+    ],
+    "top_praise": [
+     "'Renewing for the 4th year\u2026' (Jun 2026)",
+     "'Modern apartments with great amenities and excellent location.' (Feb 2026)",
+     "Leasing staff and clean-up crew praised (2026)"
+    ]
+   },
+   "reddit": "Nothing found. WebSearch (incl. site:reddit.com queries) returned no Reddit threads naming this building; the search index surfaces Reddit poorly, so this is a weak negative.",
+   "legal": "Manager is Greystar (largest US apartment manager). Settlements, not judgments: (1) Dec 2, 2025, FTC + Colorado: Greystar agreed to pay $24M over alleged advertising of low rents with mandatory monthly fees added late in the leasing process; order requires disclosing the total monthly price up front. (2) Nov 18, 2025, CA AG + other states: $7M settlement over alleged use of RealPage rent-pricing software to align rents with competitors; Greystar agreed to stop using such tools. Neither press release says Greystar admitted wrongdoing. No lawsuit, code case or news story specific to 1781 S Campton Ave found. Building has some affordable units (Greystar fee note: 'does not apply to affordable units'); S123 appears market-rate.",
+   "crime_area": "No incidents found at 1781 S Campton Ave. Nearby Platinum Triangle news includes a double homicide inside an apartment on the 2100 block of E Katella Ave (undated newsantaana.com report; a different building). The area is next to Angel Stadium and Honda Center, so expect event-day traffic and crowds. No official block-level data was reachable (Anaheim PD crime map not fetchable). Data limits apply.",
+   "practical_red_flags": [
+    "Package fees: apartments.com lists 'Package Services $5 per occurrence' plus a $20 package registration fee. This could add up for frequent Amazon deliveries; ask whether it applies to every package or only staff-handled ones",
+    "Parking $125\u2013$185/mo, and guest parking is scarce",
+    "Utilities submetered plus a $6.11 billing-admin fee and $2 pest fee; a resident says trash bills are high",
+    "Pet rent conflict: $75/mo in the fee table vs '$50 cat rent' under expenses; also $24\u201328/yr pet-management fee",
+    "Early termination fee is 200% of base rent",
+    "The 6-weeks-free special is 'select units' with a minimum term, and RentCafe's FAQ says no current specials, so it may not apply to S123",
+    "Stadium/arena event noise and traffic"
+   ],
+   "requirement_recheck": "Cats: allowed, no restrictions ($500 deposit; pet rent $75 vs $50 conflicting). In-unit W/D: Greystar says 'Every unit includes a washer and dryer'; type unverified. S123 (A4, 750 sqft) is $2,498\u20132,499 total, available Jan 15, 2027 (RentCafe Dec 4 / ApartmentList Dec 14 copies).",
+   "dd_verdict": "yellow",
+   "dd_reason": "Strong recent reviews (4.0/133), but Greystar's 2025 junk-fee and rent-algorithm settlements and the fees here ($5 per package, $125+ parking, utility admin) make the true monthly cost the key risk.",
+   "sources": [
+    {
+     "title": "RentCafe \u2013 The Paramount Platinum Triangle (reviews)",
+     "url": "https://www.rentcafe.com/apartments/ca/anaheim/jefferson-platinum-triangle0/default.aspx"
+    },
+    {
+     "title": "Apartments.com \u2013 The Paramount Platinum Triangle (fees)",
+     "url": "https://apartments.com/the-paramount-platinum-triangle-anaheim-ca/vde2hye"
+    },
+    {
+     "title": "ForRent \u2013 The Paramount (reviews)",
+     "url": "https://forrent.com/ca/anaheim/the-paramount-platinum-triangle/fde2qys"
+    },
+    {
+     "title": "Greystar property page",
+     "url": "https://greystar.com/properties/anaheim-ca/the-paramount-platinum-triangle"
+    },
+    {
+     "title": "FTC \u2013 Greystar $24M settlement (Dec 2025)",
+     "url": "https://ftc.gov/news-events/news/press-releases/2025/12/greystar-agrees-pay-24-million-stop-deceptive-advertising-practices-result-ftc-colorado-lawsuit"
+    },
+    {
+     "title": "CA AG \u2013 Greystar $7M RealPage settlement (Nov 2025)",
+     "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-announces-7-million-settlement-greystar-participating"
+    },
+    {
+     "title": "newsantaana \u2013 double homicide near Angel Stadium",
+     "url": "https://newsantaana.com/the-anaheim-police-are-investigating-a-double-homicide-at-an-apartment-near-the-angel-stadium/amp"
+    }
+   ]
+  },
+  {
+   "name": "Oasis Anaheim",
+   "address": "3530 E La Palma Ave, Anaheim, CA 92806",
+   "management_company": "Apartment Management Consultants (AMC), CA broker #01525033; owner Gelt (bought it for $146.5M in 2021; developed by Sares Regis)",
+   "reviews": {
+    "summary": "Mixed to weak. Yelp: 3.0 from 89 (via a MapQuest stored copy). Apartments.com: 3.5 from 35. The 2025 Yelp snippets are split: leasing staff praised, but some call management rude, and one describes 'broken promises, unsafe conditions'. A May 2024 review reports frequent car break-ins, broken secure doors, short-staffed maintenance and filthy common areas. 2021 reviews praise kind staff and full-size W/D. Marketapts shows curated positives (2023\u20132025) noting maintenance improved under new staff. Whether management replies on Yelp was not visible.",
+    "ratings": [
+     {
+      "source": "Yelp (via MapQuest)",
+      "rating": 3.0,
+      "count": 89,
+      "date_range": "snippets Apr\u2013Oct 2025"
+     },
+     {
+      "source": "Apartments.com / ForRent / ApartmentFinder",
+      "rating": 3.5,
+      "count": 35,
+      "date_range": "visible 2021\u2013May 2024"
+     },
+     {
+      "source": "Marketapts (curated positive only)",
+      "rating": null,
+      "count": 19,
+      "date_range": "2023\u20132025"
+     }
+    ],
+    "top_complaints": [
+     "'Cars are constantly being broken into' (May 2024)",
+     "Secure doors often broken; maintenance 'a consistent battle', 'short staffed' (May 2024)",
+     "Yelp 2025: management responds rudely; 'broken promises, unsafe conditions'",
+     "Washer repair took weeks (Nov 2023)"
+    ],
+    "top_praise": [
+     "Leasing staff (Cristina, Allison) praised in 2025 Yelp reviews",
+     "'clean and well maintained' (Oct 2025)",
+     "Full-size W/D, updated units, amenities (2021); work orders done fast (Nov 2024)"
+    ]
+   },
+   "reddit": "Nothing found. WebSearch (incl. site:reddit.com queries) returned no Reddit threads naming this building; the search index surfaces Reddit poorly, so this is a weak negative.",
+   "legal": "No lawsuits, code cases or news specific to 3530 E La Palma found. Owner Gelt bought the 312-unit, 2009-built property for $146.5M in Sep 2021 (OCBJ/Real Deal). Searches surfaced CA AG tenant-protection settlements with various California managers, but none named Apartment Management Consultants for this property. The manager's reputation here comes from reviews only.",
+   "crime_area": "No news of incidents at the address. The main safety signal is residents' reports of garage/parking car break-ins (2024) and broken secured doors. The setting is the Anaheim Canyon business/industrial area along La Palma Ave, with fewer foot-traffic issues but quiet streets at night. No official block-level data was reachable. Data limits apply.",
+   "practical_red_flags": [
+    "Car break-in reports (2024 review) and a Yelp 'unsafe conditions' claim (2025)",
+    "Maintenance staffing complaints, though later reviews say it improved",
+    "Parcel lockers exist ($20 one-time 'Parcel Locker Set Up' fee), which helps with packages",
+    "One assigned space included at $0; storage $85/mo optional",
+    "Special is 'up to' one month free on 'select units'; A321 must qualify for net \u2264 $2,300"
+   ],
+   "requirement_recheck": "Cats: allowed, max 2, no weight/breed limits ($500 deposit + $5 one-time + $50/mo). In-unit W/D: yes (apartments.com FAQ; reviews mention full-size W/D). A321: 714 sqft, $2,499, available now. Needs the full month free to land at ~$2,291 net.",
+   "dd_verdict": "yellow",
+   "dd_reason": "Yelp 3.0/89 and resident reports of car break-ins, broken secure doors and rude management are worth a site visit, though parcel lockers and free parking are pluses.",
+   "sources": [
+    {
+     "title": "MapQuest \u2013 The Oasis Anaheim (Yelp rating/snippets)",
+     "url": "https://startpage.mapquest.com/us/california/the-oasis-anaheim-431388097"
+    },
+    {
+     "title": "Apartments.com \u2013 Oasis Anaheim",
+     "url": "https://apartments.com/oasis-anaheim-anaheim-ca/2qs6588"
+    },
+    {
+     "title": "ForRent \u2013 Oasis Anaheim (reviews)",
+     "url": "https://www.forrent.com/ca/anaheim/oasis-anaheim/qqs628w"
+    },
+    {
+     "title": "Marketapts \u2013 Oasis Anaheim",
+     "url": "https://www.marketapts.com/apartment-oasis-anaheim-anaheim-ca/MTczMQ"
+    },
+    {
+     "title": "ApartmentFinder \u2013 Oasis Anaheim",
+     "url": "https://apartmentfinder.com/California/Anaheim-Apartments/Oasis-Anaheim-Apartments-cps818d"
+    },
+    {
+     "title": "Real Deal \u2013 Gelt pays $147M for Anaheim complex",
+     "url": "https://therealdeal.com/la/2021/09/09/gelt-pays-147m-for-anaheim-apartment-complex/"
+    }
+   ]
+  },
+  {
+   "name": "Sofi Laguna Hills",
+   "address": "24555 Los Alisos Blvd, Laguna Hills, CA 92653",
+   "management_company": "Pacific Urban Investors (PUI; owner/operator of the Sofi brand, per RentCafe). Apartments.com links Willow Bridge, which has its own property page, so management may have changed; confirm.",
+   "reviews": {
+    "summary": "Modest but positive. RentCafe: 3.5 from 17. Quotes like 'Quiet place to come home to' (Apr 2024) and 'Location wise, it is a nice place to live!' (Jul 2025). Recurring themes are quiet living, reliable maintenance and friendly staff; the pool/hot tub gets busy. ApartmentList's AI summary says the same (peaceful, reliable maintenance). Apartments.com and Zillow show no ratings. No strong complaints found. Yelp blocked.",
+    "ratings": [
+     {
+      "source": "RentCafe",
+      "rating": 3.5,
+      "count": 17,
+      "date_range": "2024\u20132025 visible"
+     },
+     {
+      "source": "Apartments.com / Zillow",
+      "rating": null,
+      "count": 0,
+      "date_range": "n/a"
+     },
+     {
+      "source": "Yelp/Google",
+      "rating": "not retrieved",
+      "count": null,
+      "date_range": "Yelp blocked"
+     }
+    ],
+    "top_complaints": [
+     "Pool/hot tub can get busy",
+     "No other recurring complaint surfaced (small sample)"
+    ],
+    "top_praise": [
+     "'Quiet place to come home to and live your life' (Apr 2024)",
+     "Reliable maintenance, friendly staff",
+     "Good location near I-5 and shopping"
+    ]
+   },
+   "reddit": "Nothing found. WebSearch (incl. site:reddit.com queries) returned no Reddit threads naming this building; the search index surfaces Reddit poorly, so this is a weak negative.",
+   "legal": "No lawsuits, code cases or news found for the property. History: formerly 'Prado at Laguna Hills', 360 units, bought for $89M in 2014 by a Pacific Urban Residential affiliate (PMI Prado LLC, CalPERS-backed program) and rebranded Sofi (OCBJ). No AG/DFEH actions found against Pacific Urban.",
+   "crime_area": "Laguna Hills is policed by the OC Sheriff (contract city) and is generally a low-crime South OC suburb. No incidents found at 24555 Los Alisos Blvd. Laguna Hills 2025 news included deputy-involved shootings at other locations, not this complex, and a 2013 homicide at a different complex (Alicia Village). No official block-level data was reachable (OCSD crime-mapping link only). Data limits apply.",
+   "practical_red_flags": [
+    "Required monthly fees are unpublished ('Price may not include required fees'), and parking (carport/garage) prices are unknown. These could push all-in cost over $2,300",
+    "Pet rent conflict: $40/mo (RentCafe) vs $50/mo (Zillow); cats must be indoor and litter-trained, max 2",
+    "Look & Lease $1,000 off: 'restrictions apply', new move-ins only, terms unstated",
+    "1978 construction; community laundry also exists, so confirm machines are in the specific unit",
+    "Management brand ambiguity (PUI vs Willow Bridge)",
+    "No package lockers/acceptance mentioned on current listings"
+   ],
+   "requirement_recheck": "Cats: allowed (max 2, $40\u201350/mo, indoor and litter-trained). In-unit W/D: listed as an in-unit feature with no select-unit qualifier on Zillow/RentCafe, though a community laundry is also listed. Unit 09-251: 736 sqft, $2,338, available now (RentCafe and Zillow Dec 13 copies). Also 11-266 at $2,345.",
+   "dd_verdict": "green",
+   "dd_reason": "No legal, safety or recurring-complaint red flags, with quiet, well-maintained reviews in a low-crime area; the open issue is unpublished required fees and parking cost.",
+   "sources": [
+    {
+     "title": "RentCafe \u2013 Sofi Laguna Hills (reviews, PUI)",
+     "url": "https://www.rentcafe.com/apartments/ca/laguna-hills/sofi-laguna-hills-2/default.aspx"
+    },
+    {
+     "title": "Zillow \u2013 Sofi Laguna Hills",
+     "url": "https://www.zillow.com/apartments/laguna-hills-ca/sofi-laguna-hills/5XjxRd"
+    },
+    {
+     "title": "Apartments.com \u2013 Sofi Laguna Hills",
+     "url": "https://www.apartments.com/sofi-laguna-hills-laguna-hills-ca/p95epps/"
+    },
+    {
+     "title": "Willow Bridge \u2013 Sofi Laguna Hills",
+     "url": "https://www.willowbridgepc.com/properties/sofi-laguna-hills-laguna-hills-california"
+    },
+    {
+     "title": "OCBJ \u2013 $89M Laguna Hills apartments (Prado \u2192 Sofi)",
+     "url": "https://www.ocbj.com/real-estate/89-million-lh-apartments/"
+    },
+    {
+     "title": "ApartmentList \u2013 Sofi Laguna Hills",
+     "url": "https://apartmentlist.com/ca/laguna-hills/sofi-laguna-hills"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "building_chatter": [
+  {
+   "name": "Rosemont Heights #204 (2155 Bellevue Ave)",
+   "findings": "No tenant reviews of the building anywhere (apartments.com: 'No renter ratings yet'). site:reddit.com searches returned no Reddit threads for this building. LucidRents: no LAHD code violations, not rent-stabilized (owner CE Bellevue Apartments I LLC). Manager North Oak Real Estate Investments: BBB rating F (5 complaints in 3 yrs, none answered; one review says they ran her credit and contacted her employer and past landlords). Yelp has ~84 reviews of North Oak but Yelp blocks fetching, so I couldn't read them. Listing: cats $25/mo, $500 deposit, pet interview, gated entry. Nothing on packages, pests, noise or deposits.",
+   "sources": [
+    "https://www.apartments.com/rosemont-heights-apartments-los-angeles-ca/kr0q3n9",
+    "https://lucidrents.com/CA/Los-Angeles/building/los-angeles/2155-bellevue-ave-90026",
+    "https://www.bbb.org/us/ca/woodland-hills/profile/office-buildings/north-oak-real-estate-investments-inc-1216-100081301",
+    "https://www.yelp.com/biz/north-oak-real-estate-investments-los-angeles"
+   ],
+   "sentiment": "mixed"
+  },
+  {
+   "name": "3430 11th Ave (front)",
+   "findings": "Nothing found. site:reddit.com searches returned no Reddit threads for this building. The only hits were sale/MLS pages (theboutiquere.com, kw.com). Their dates weren't checked, so ask whether the property was recently sold or is listed for sale (a sale can mean an ownership or lease change).",
+   "sources": [
+    "https://theboutiquere.com/los-angeles-real-estate-search/3430-11th-avenue-los-angeles-90018-ca/25562351",
+    "https://consumer-prod.kw.com/en-us/property/3430-11th-Ave-Los-Angeles-CA-90018/2006150717728796"
+   ],
+   "sentiment": "none"
+  },
+  {
+   "name": "Lyman Place 1118-A (1118 Lyman Pl)",
+   "findings": "No building reviews (apartments.com: none). site:reddit.com searches returned no Reddit threads for this building. Same manager as Rosemont Heights, North Oak Real Estate Investments (BBB F, 5 unanswered complaints). Listing: small pets under 25 lb, cat rent $25/mo, $500 deposit, pet interview, spay/neuter required, gated and controlled access. Nothing on packages, pests or noise.",
+   "sources": [
+    "https://www.apartments.com/lyman-place-apartments-los-angeles-ca/gfc0wfx",
+    "https://www.bbb.org/us/ca/woodland-hills/profile/office-buildings/north-oak-real-estate-investments-inc-1216-100081301"
+   ],
+   "sentiment": "mixed"
+  },
+  {
+   "name": "Avant C217 (1420 S Figueroa, Essex)",
+   "findings": "VeryApt 8.6/10 (5 reviews, 2020\u20132023, USC students): one says 'packages sometimes get stolen'; soundproofing 'good but not perfect'; another praises unit and building security; a pet owner left no complaints. Apartments.com is 1.4/5 from 7 reviews (six 1-star), but the review text isn't visible. LucidRents grade A (4.3/5): 236 code violations, all cleared, 0 outstanding; 22 complaints. site:reddit.com searches returned no Reddit threads for this building. Ask about the package room or lockers, given the theft mention.",
+   "sources": [
+    "https://www.veryapt.com/ApartmentReview-a15998-avant-los-angeles",
+    "https://www.apartments.com/avant-los-angeles-ca/dzvg37h",
+    "https://lucidrents.com/CA/Los-Angeles/building/downtown/1420-s-figueroa-st"
+   ],
+   "sentiment": "mixed"
+  },
+  {
+   "name": "The Hamilton #304 (1041 N Cummings St)",
+   "findings": "Nothing found: no reviews (new, 18 units). site:reddit.com searches returned no Reddit threads for this building. Managed by USC Village Properties LLC; no reviews of that manager turned up. Listing says cats allowed, 'breed/weight limits and fees may apply', controlled access, manager on site.",
+   "sources": [
+    "https://www.apartments.com/the-hamilton-los-angeles-ca/86mhln1"
+   ],
+   "sentiment": "none"
+  },
+  {
+   "name": "1809 S Manhattan Pl #6",
+   "findings": "No tenant chatter. site:reddit.com searches returned no Reddit threads for this building. LucidRents: grade A, built 1988, 11 units, 0 LAHD violations, 2 complaints (type not shown), covered by AB 1482 rent cap (not registered as LA RSO). Owner name: Chapin.",
+   "sources": [
+    "https://lucidrents.com/CA/Los-Angeles/building/los-angeles/1809-s-manhattan-pl-90019"
+   ],
+   "sentiment": "none"
+  },
+  {
+   "name": "406 S St Andrews Pl #2",
+   "findings": "No tenant chatter. site:reddit.com searches returned no Reddit threads for this building. The building (described as 27 units) appears in commercial sale listings on LoopNet and Marcus & Millichap and in MLS pages. Their dates weren't checked; ask whether it recently sold or is for sale (risk of new owner or renovation). LucidRents page failed to load.",
+   "sources": [
+    "https://www.loopnet.com/Listing/406-S-St-Andrews-Pl-Los-Angeles-CA/38645616",
+    "https://www.marcusmillichap.com/properties/195923/406-s-st-andrews-pl",
+    "https://www.nestseekers.com/5164312/406-s-st-andrews-pl-los-angeles-ca-27br"
+   ],
+   "sentiment": "none"
+  },
+  {
+   "name": "Kingsley Diplomat #1D (730 S Kingsley Dr)",
+   "findings": "No reviews (apartments.com, apartmentfinder). site:reddit.com searches returned no Reddit threads for this building. Listing confirms 'Cat Friendly, No dogs', nightly guard, secure gated parking, video patrol, package service. The logo file suggests a BW Brody affiliation (unconfirmed). Nothing on pests, noise or deposits.",
+   "sources": [
+    "https://www.apartments.com/kingsley-diplomat-apartments-los-angeles-ca/tbcv6bb/",
+    "https://apartmentfinder.com/California/Los-Angeles-Apartments/Kingsley-Diplomat-Apartments"
+   ],
+   "sentiment": "none"
+  },
+  {
+   "name": "201 S Alexandria #202",
+   "findings": "Nothing found. site:reddit.com searches returned no Reddit threads for this building. Only listing pages turned up; apartments.com shows other units in the building at a $2,550 total monthly price and $2,650/mo. LucidRents page failed to load.",
+   "sources": [
+    "https://www.apartments.com/201-s-alexandria-ave-los-angeles-ca/4bey3ml/"
+   ],
+   "sentiment": "none"
+  },
+  {
+   "name": "La Pat Apartments #17 (13812 La Pat Pl, Westminster)",
+   "findings": "Nothing found for the building or manager Mashcole. site:reddit.com searches returned no Reddit threads for this building. A sister building on the same street (Courtyard at La Pat, 13872) has one review: 4.0 overall, noise 2/5.",
+   "sources": [
+    "https://www.zumper.com/apartment-buildings/p563390/13812-la-pat-place-westminster-ca"
+   ],
+   "sentiment": "none"
+  },
+  {
+   "name": "Jia 1-502 (639 N Broadway, Equity)",
+   "findings": "Positive. Equity's own reviews page (curated, 4.2/5) has 2026 testimonials (Jan\u2013Aug) praising friendly, responsive front desk and maintenance (within 24 h), cleanliness, a quiet area and a 5-year resident. VeryApt: one 2020 review, 8/10, 'safe, quiet, amenities, spacious'. No mentions of packages, pests, rent hikes or deposits. site:reddit.com searches returned no Reddit threads for this building. Note: the curated owner page may be skewed positive.",
+   "sources": [
+    "https://equityapartments.com/los-angeles/chinatown/jia-apartments-reviews",
+    "https://www.veryapt.com/ApartmentReview-a2585-jia-los-angeles?reviews_page=1"
+   ],
+   "sentiment": "positive"
+  },
+  {
+   "name": "Wilshire Valencia #207 (1515 Wilshire, Greystar)",
+   "findings": "VeryApt 8.0/10 (3 reviews). Oct 2024 (9/10): 24/7 security, secure garage, secure package lockers, maintenance fixed the next day. 2020 (8/10, pet owners): good value, safe. 2019 (7/10, pet owners): parking problems at move-in, management 'wasn't extremely helpful', quiet unit. Lists cats as allowed. site:reddit.com searches returned no Reddit threads for this building.",
+   "sources": [
+    "https://www.veryapt.com/ApartmentReview-a15941-wilshirevalencia-los-angeles"
+   ],
+   "sentiment": "positive"
+  },
+  {
+   "name": "Glo (1050 Wilshire, Equity)",
+   "findings": "Negative. LucidRents grade D (2.3/10), 191 recorded housing violations, owner EQR. Tenant reviews there cite unresponsive or rude management, an ignored emergency request, roaches, dirty stairwells and common areas, dog waste, poor hot water; none of 10 verified reviewers recommend it. VeryApt 6.9/10 (7 reviews, 2016\u20132021): mixed; 'shoddy' appliances, slow maintenance, annoying elevators and parking, management 'isn't the strongest'; one pet-owner couple said it feels safe. Earlier sweeps also found lost-package complaints. site:reddit.com searches returned no Reddit threads for this building.",
+   "sources": [
+    "https://lucidrents.com/CA/Los-Angeles/building/downtown/1050-wilshire-blvd",
+    "https://www.veryapt.com/ApartmentReview-a2569-glo-los-angeles?reviews_page=1"
+   ],
+   "sentiment": "negative"
+  },
+  {
+   "name": "One Santa Fe 1-3-687 (300 S Santa Fe Ave)",
+   "findings": "Negative. 'NOPE Santa Fe', a tenant protest blog from about 2020 (then managed by Berkshire), reports: emails unanswered for days to weeks; fire alarms going off repeatedly (5x in one day); gates left open for over a week; pool closed about 9 months while still charged; Metro construction noise; a 2-month early-termination fee; fines for trash; unclear move-out charges and expected deposit loss. Earlier sweeps rated it 2.7/5. Yelp has 226 reviews but blocks fetching. VeryApt: no reviews. site:reddit.com searches returned no Reddit threads for this building. Check who manages it now, since the blog may be outdated.",
+   "sources": [
+    "https://nopesantafe.wordpress.com/",
+    "https://www.yelp.com/biz/one-santa-fe-los-angeles",
+    "https://www.veryapt.com/ApartmentReview-a15966-one-santa-fe-los-angeles"
+   ],
+   "sentiment": "negative"
+  }
+ ],
+ "new_leads": [
+  {
+   "name": "1028 E 3rd St #5",
+   "address": "1028 E 3rd St #5, Long Beach, CA 90802",
+   "neighborhood": "Alamitos Beach / Bixby Park edge",
+   "city": "Long Beach",
+   "year_built": "unverified",
+   "unit": "5",
+   "floorplan": "1BR/1BA",
+   "sqft": 760,
+   "base_rent": 2200,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "'Fees may apply'; application fee and deposit amounts not listed; pet deposit/rent TBD",
+   "concession": null,
+   "concession_terms": null,
+   "net_effective_monthly": 2200,
+   "price_includes_concession": false,
+   "available_date": "Dec 1, 2026 per Zillow (available now); 1-year lease",
+   "parking_monthly": "unverified (garages 'available for rent', price not stated)",
+   "cats_allowed": true,
+   "pet_policy": "Dogs and cats under 30 lb welcome; pet deposit/rent TBD",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": "unverified",
+   "income_or_age_restricted": "no",
+   "management_company": "LMDG Properties (LMDG LeaseTeam)",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.padmapper.com/rentals/28129211p/1-bedroom-1-bath-apartment-at-1028-east-3rd-street-long-beach-ca-90802",
+   "second_source_url": "https://www.zillow.com/b/1028-e-3rd-st-long-beach-ca-9V3fs9/",
+   "photo_url": null,
+   "listing_updated": "2026-12-14 (PadMapper)",
+   "tier": "candidate",
+   "confidence": "medium",
+   "source_site": "PadMapper / Zillow (not Reddit/FB; this was an unchecked lead from sweep 3)",
+   "notes": "Not from Reddit or Facebook. Ask about two things. Washer/dryer: the listing says 'In-Unit Laundry', but the description also says units 'can add washers and dryers' and W/D is 'available for rent', so it may be hookups plus a rented machine, possibly extra monthly cost. Parking: the area is mostly street parking, and garages are 'for rent' with no price. Professional manager, no scam flags. Unit 6 (950 sf) is $2,495, over budget."
+  }
+ ],
+ "coverage_note": "Reddit/Facebook: WebSearch with site:reddit.com and site:facebook.com/marketplace returned no reddit.com or facebook.com results (about 12 queries across r/LArentals, r/AskLosAngeles, r/longbeach, r/irvine, FB Marketplace/Groups). The search index surfaces only listing aggregators. Some results pointed to third-party Reddit mirrors; per instructions these were NOT opened. So there is effectively no Reddit/FB coverage, and no December 2026 Reddit/FB leads were found. Tenant chatter came from VeryApt, LucidRents, BBB, the owner's review page, apartments.com and a tenant blog. Yelp (robots-blocked), apartmentratings.com, top-rated.online and widewail failed; several LucidRents pages returned server errors (406 S St Andrews, 201 S Alexandria, 730 S Kingsley, Lyman, 3430 11th). Side leads screened and rejected: 230 S Carondelet #1 (690 sf, off market), 6407 10th Ave #02 (592 sf), 1100 Elm Ave LB (62+ senior building, shared laundry), UCI-area 815 sf sublet (2025 summer only). Buildings covered: 10 Top matches + 4 Confirm-before-touring (Jia, Wilshire Valencia, Glo, One Santa Fe)."
+}

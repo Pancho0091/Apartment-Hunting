@@ -172,6 +172,115 @@ def add_freeway_distance(buildings, areas, geo_name="geo.json"):
         b["area_walk_score"] = walk.get(b.get("area_id"))
 
 
+# December 2026 sweeps (cats + in-unit W/D required; AC and dishwasher dropped). Area for each new
+# listing: the nearest scored neighborhood, with a note when the real neighborhood is not scored.
+DEC_DIR = "dec2026"
+DEC_DATE = "2026-12-15"
+DEC_AREA = {
+    "Echo Park": "Echo Park", "West Adams": "Jefferson Park / West Adams", "Leimert Park": "Jefferson Park / West Adams",
+    "East Hollywood": "Los Feliz", "Boyle Heights": "Downtown LA – Arts District", "Harvard Heights": "Koreatown",
+    "Koreatown": "Koreatown", "Historic Core, DTLA": "Downtown LA – Historic Core / Financial District / Bunker Hill",
+    "Mid-City": "Mid-City / Miracle Mile", "Hollywood": "Hollywood", "Echo Park / Westlake": "Historic Filipinotown / Westlake",
+    "Westlake": "Historic Filipinotown / Westlake", "Tustin": "Tustin – Tustin Legacy / Old Town", "Huntington Beach": "Huntington Beach",
+    "Downtown Long Beach": "Long Beach – Downtown / East Village", "Anaheim": "Anaheim – Platinum Triangle / Packing District area",
+    "Westminster": "Garden Grove", "Fullerton": "Fullerton – Downtown", "Palms": "Culver City / Palms",
+    "Long Beach": "Long Beach – Alamitos Beach", "Alamitos Beach": "Long Beach – Alamitos Beach", "San Pedro": "Long Beach – Downtown / East Village",
+    "Playa del Rey": "Westchester", "South Park, DTLA": "Downtown LA – South Park", "Arts District, DTLA": "Downtown LA – Arts District",
+    "Chinatown": "Chinatown", "Laguna Hills": "Mission Viejo", "Westlake / City West": "Historic Filipinotown / Westlake",
+    "City West, DTLA": "Historic Filipinotown / Westlake",
+}
+DEC_TRI = {"yes": "yes", "no": "no"}
+
+
+def dec_base(name):
+    """Building name without the unit: 'Avant C217' -> 'avant', 'Jia 1-502' -> 'jia'."""
+    s = re.sub(r"\(.*?\)|#.*$", "", name.lower())
+    s = re.sub(r"\s+[a-z]?\d[\w-]*$", "", s.strip())
+    return re.sub(r"^the\s+|\s+apartments?$", "", s).strip()
+
+
+def addr_key(addr):
+    m = re.match(r"\s*(\d+)\s+(?:[NSEW]\s+)?([A-Za-z0-9]+)", addr or "")
+    return (m.group(1), m.group(2).lower()) if m else None
+
+
+def apply_december(buildings, areas):
+    """Merge the Dec 2026 sweeps: update matching listings, add new ones, flag ruled-out buildings."""
+    d = RESEARCH / DEC_DIR
+    if not (d / "apartments.json").exists():
+        return
+    by_addr, by_name = {}, {}
+    for b in buildings:
+        for part in re.split(r"[;/]| & | \(", b.get("address") or ""):
+            k = addr_key(part)
+            if k:
+                by_addr.setdefault(k, b)
+        by_name.setdefault(dec_base(b["name"]), b)
+    area_by_name = {a["name"]: a for a in areas}
+    added = updated = 0
+    for r in json.loads((d / "apartments.json").read_text()):
+        b = by_addr.get(addr_key(r["address"])) or by_name.get(dec_base(r["name"]))
+        area_label = (r.get("area") or "").split(" (")[0]
+        target = DEC_AREA.get(area_label) or DEC_AREA.get(area_label.split(",")[0])
+        if b is None:
+            a = area_by_name.get(target)
+            h = sum(map(ord, r["name"])) % 997 / 997.0
+            note = ("Map position is approximate: placed near the center of " + a["name"] + "."
+                    + ("" if area_label and a["name"].startswith(area_label) else f" {area_label} is not a scored neighborhood; using the nearest one."))
+            b = {
+                "id": slug(r["name"]), "name": r["name"], "address": r["address"],
+                "area_id": a["id"] if a else None, "region": a["region"] if a else None,
+                "lat": a["lat"] + (h - 0.5) * 0.008 if a and a.get("lat") is not None else None,
+                "lng": a["lng"] + ((h * 7) % 1 - 0.5) * 0.008 if a and a.get("lng") is not None else None,
+                "location_note": note, "sqft": None, "base_rent": None, "effective_rent": None, "special": None,
+                "parking_fee": None, "year_built": None, "req": {}, "packages_detail": None, "ac_evidence": None,
+                "red_flags": "", "internet": None, "notes": "", "listing_url": None, "sources": [],
+                "reviews": {"reputation_score": None, "confidence": "low", "complaints": [], "praise": [],
+                            "dealbreakers": "", "recent_trend": "unknown", "management": {"score": None, "summary": ""}},
+                "checked_on": DEC_DATE, "source": "claude", "landlord": "company", "my_status": "new", "my_note": "",
+                "detail": {}, "detail_sources": [], "required_fees_total": None, "batch": "dec-2026",
+            }
+            buildings.append(b)
+            by_name[dec_base(r["name"])] = b
+            added += 1
+        else:
+            updated += 1
+        b["address"] = b.get("address") or r["address"]
+        for k_src, k in (("sqft", "sqft"), ("base_rent", "base_rent"), ("net_effective_rent", "effective_rent"), ("year_built", "year_built")):
+            if isinstance(r.get(k_src), (int, float)):
+                b[k] = r[k_src]
+        if r.get("parking_per_month") is not None:
+            b["parking_fee"] = r["parking_per_month"]
+        if r.get("special") and r["special"] != "None":
+            b["special"] = r["special"]
+        if isinstance(r.get("fees_monthly"), (int, float)) and r["fees_monthly"]:
+            b["required_fees_total"] = r["fees_monthly"]
+        req = b.setdefault("req", {})
+        for src, k in (("washer_dryer", "wd"), ("cats", "cats"), ("bedroom", "bedroom"), ("parking", "parking")):
+            req[k] = DEC_TRI.get(r.get(src), "unclear")
+        if r.get("rent_control"):
+            b["rent_control"] = r["rent_control"]
+        if "SCAM" in (r.get("check_notes") or ""):
+            b["scam_flags"] = r["check_notes"]
+        if r.get("listing_url"):
+            b["listing_url"] = r["listing_url"]
+            b["sources"] = list(dict.fromkeys([r["listing_url"]] + (b.get("sources") or [])))
+        b["dec"] = {k: r.get(k) for k in ("tier", "est_monthly_cost", "cost_includes_parking", "why", "check_notes", "to_confirm",
+                                           "cat_policy", "reviews", "legal", "crime", "available", "pet_rent")}
+        b["checked_on"] = DEC_DATE
+    flagged = 0
+    for r in json.loads((d / "ruled_out.json").read_text()):
+        for part in re.split(r",|:", re.sub(r"\(.*?\)", "", r["name"])):
+            base = dec_base(part)
+            b = by_name.get(base) if len(base) > 3 and base != "the" else None
+            if b is not None and "dec" not in b:
+                b["ruled_out"] = {"reason": r["reason"], "missing": r.get("missing"), "price": r.get("price"), "on": DEC_DATE}
+                if "No pets" in r["reason"]:
+                    b.setdefault("req", {})["cats"] = "no"
+                flagged += 1
+    print(f"December merge: {updated} updated, {added} added, {flagged} ruled out")
+
+
 def main():
     prior = json.loads((ROOT / "data/prior/apartments.json").read_text())
     prior_areas = {norm_name(a["neighborhood"]): a for a in json.loads((ROOT / "data/prior/neighborhoods.json").read_text())}
@@ -374,6 +483,9 @@ def main():
                 b["notes"] = u["note"] + "\n\n" + (b["notes"] or "")
             if u.get("note") or u.get("req"):
                 b["checked_on"] = u.get("source", b["checked_on"])
+
+    apply_december(buildings, areas)
+    add_freeway_distance(buildings, areas)
 
     (ROOT / "data/buildings.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False))
     (ROOT / "data/neighborhoods.json").write_text(json.dumps(areas, indent=1, ensure_ascii=False))
