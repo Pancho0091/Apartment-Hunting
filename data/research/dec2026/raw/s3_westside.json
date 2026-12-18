@@ -1,0 +1,293 @@
+{
+ "region": "Westside / South Bay / Harbor (Culver City, Palms, Mar Vista, West LA/Sawtelle, Playa Vista, Playa del Rey, Westchester, Inglewood, Hawthorne, Lawndale, El Segundo, Gardena, Torrance, Redondo Beach, Carson, Harbor City, San Pedro, Lomita)",
+ "checked_date": "2026-12-14",
+ "candidates": [
+  {
+   "name": "99th St Apartments at SoFi",
+   "address": "621 E 99th St, Inglewood, CA 90301",
+   "neighborhood": "Near SoFi Stadium",
+   "city": "Inglewood",
+   "year_built": 1964,
+   "unit": "unverified (1 unit available)",
+   "floorplan": "1 Bed / 1 Bath",
+   "sqft": 731,
+   "base_rent": 2195,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "RUBS utility billing, no utilities included (amount not stated)",
+   "concession": "none current",
+   "concession_terms": null,
+   "net_effective_monthly": "2195 + RUBS utilities",
+   "price_includes_concession": false,
+   "available_date": "unverified (apartments.com Dec 15: '1 unit available', no date; PadMapper Dec 9: no date)",
+   "parking_monthly": "unverified; ApartmentFinder (earlier pass) said covered $0, 1 per unit; apartments.com lists covered/gated parking but also 'No parking available'",
+   "cats_allowed": true,
+   "pet_policy": "PadMapper (Dec 9): cats and dogs allowed, max 1 cat + 1 dog; fees not listed. apartments.com: 'Pet Friendly', no details",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "Malin Asset Management Inc.",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "none listed (28 units; pool, gym, BBQ)",
+   "listing_url": "https://apartments.com/621-e-99th-st-inglewood-ca/s82fpy4",
+   "second_source_url": "https://www.padmapper.com/buildings/p424378/apartment-complex-near-sofi-stadium-with-pool-bbq-area-gym-and-parking-at-621-e-99th-st-inglewood-ca-90301",
+   "photo_url": "https://images.westsiderentals.com/i2/nsGJtsMwDSP3YzQ7qlm-Gegk4NrysKNo8uNSinv63s0/117/image.jpg?p=1",
+   "listing_updated": "apartments.com 2026-12-15; PadMapper 2026-12-09",
+   "tier": "candidate",
+   "confidence": "medium",
+   "notes": "Cats are now confirmed allowed (PadMapper, max 1 cat). Both sources list in-unit laundry ('Laundry in unit', 'Washer/dryer included'), but both also list on-site laundry, and an earlier floor-plan field said 'hookup'. Before applying, confirm that machines are installed, that parking is included, and the move-in date. 1964 building next to SoFi/Intuit Dome event traffic and under the LAX flight path."
+  },
+  {
+   "name": "734 W Beach Ave (townhome)",
+   "address": "734 W Beach Ave, Inglewood, CA 90302",
+   "neighborhood": "North Inglewood",
+   "city": "Inglewood",
+   "year_built": "unverified",
+   "unit": "unverified (only 1 unit)",
+   "floorplan": "1 Bed / 1 Bath townhome",
+   "sqft": 700,
+   "base_rent": 2200,
+   "mandatory_fees_monthly": "unverified ('total monthly price' $2,200)",
+   "fees_detail": "$2,200 deposit; 12-month lease",
+   "concession": "none",
+   "concession_terms": null,
+   "net_effective_monthly": 2200,
+   "price_includes_concession": false,
+   "available_date": "'Available now' (no date); currency unverified",
+   "parking_monthly": "surface lot, cost not specified",
+   "cats_allowed": true,
+   "pet_policy": "Cats allowed (apartments.com, Westside Rentals, ForRent); fee/limit not specified; dogs not mentioned",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "For Rent By Owner",
+   "package_handling": "none listed",
+   "internet": "unverified",
+   "wfh_amenities": "none",
+   "listing_url": "https://www.apartments.com/734-w-beach-ave-inglewood-ca/z4tb7yw/",
+   "second_source_url": "https://www.forrentuniversity.com/ca/inglewood/734-w-beach-ave/b4tb0y8",
+   "photo_url": "https://images1.apartments.com/i2/XD6sJ6IoU52s7GMSuhemlksnFpKwRZynjOeH-jfQxiU/116/734-w-beach-ave-inglewood-ca-primary-photo.jpg",
+   "listing_updated": "apartments.com stored copy 2026-10-04; ForRent University says 'updated 1 day ago' (no date); still on the apartments.com Townhomes-under-$2,500 LA index (undated)",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "Meets every requirement on paper: cats OK, in-unit W/D, 1BR, exactly 700 sf, $2,200, surface-lot parking. The risk is staleness. There is no dated December source, and one search snippet showed '$1,695' on the apartments.com URL, which could be a different unit or a price change. Confirm that it is still available and that the surface-lot space comes with the unit."
+  },
+  {
+   "name": "Concourse (Vintage One Bedroom)",
+   "address": "5875 Interceptor St, Los Angeles, CA 90045",
+   "neighborhood": "Westchester / LAX",
+   "city": "Los Angeles",
+   "year_built": "2020 per listings ('Vintage' product = renovated older buildings; real age unverified)",
+   "unit": "8744 ($2,291); 8804.5 ($2,455); 5841 ($2,483)",
+   "floorplan": "Vintage One Bedroom One Bath",
+   "sqft": 716,
+   "base_rent": "2291 as listed; may already be net of ~4 weeks free (implied base about 2,480)",
+   "mandatory_fees_monthly": "75 (water/trash; listed, whether required is unclear)",
+   "fees_detail": "$75/mo water+trash; optional $75 Universal Package (all utilities + Wi-Fi/cable); $49 application",
+   "concession": "~4 weeks free on a 12-month lease (new residents, 'specific units'); $500 off if you apply within 24 hrs of touring (Serenity Suites/Bachelors/select units; Vintage not named)",
+   "concession_terms": "12-month lease; listed rates are 'calculated after the concession on specific units'",
+   "net_effective_monthly": "about 2,366 incl. $75 fee if $2,291 is already net; about 2,175 incl. fee if $2,291 is the base",
+   "price_includes_concession": "unverified",
+   "available_date": "Now (all three units)",
+   "parking_monthly": "$50 carport / $100 attached garage / $175 garage / $200 tandem / $125 EV",
+   "cats_allowed": true,
+   "pet_policy": "$300 pet deposit, $35/mo; weight limit shown as '0 lbs' (likely none); pet interview; spay/neuter required; no pets in Co-Living units",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "unverified",
+   "package_handling": "package lockers / package service",
+   "internet": "High-speed Wi-Fi; Wi-Fi + cable via $75/mo package",
+   "wfh_amenities": "Laptop workspaces, resident work offices, conference room",
+   "listing_url": "https://www.westsiderentals.com/los-angeles-ca/concourse-qz7vt7y",
+   "second_source_url": "https://www.homes.com/property/concourse-los-angeles-ca/914p3dgj0t07z/",
+   "photo_url": "https://images.westsiderentals.com/i2/GaRjT2ImVOQZzjepAtN_raYAwGOMLQ2ucZvGOyhXZvY/111/image.jpg?p=1",
+   "listing_updated": "Westside Rentals stored copy 2026-12-14 ('3 days ago')",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "Cats confirmed OK ($300 deposit, $35/mo). Two problems remain. (1) In-unit W/D for Vintage units is unconfirmed: the amenity carries an asterisk, and the FAQ says only some units have it. (2) Price: if the $2,291 already includes the 4-week concession, the base is about $2,480, which is over $2,450, and net with the $75 fee is about $2,366, so it fails. It qualifies only if $2,291 is the true base. Ask leasing about both for unit 8744."
+  },
+  {
+   "name": "The DeMilo",
+   "address": "201 N La Brea Ave, Inglewood, CA 90301",
+   "neighborhood": "Downtown Inglewood",
+   "city": "Inglewood",
+   "year_built": 2024,
+   "unit": "412 (B2, 723 sf) $2,509 total monthly, avail Dec 17, 2026",
+   "floorplan": "B2 (723 sf)",
+   "sqft": 723,
+   "base_rent": "about 2,500 (ApartmentFinder 'total monthly price' $2,509 includes required fees)",
+   "mandatory_fees_monthly": "about 8.50 included in the $2,509 (utility billing admin up to $5.50, pest up to $3), plus usage-based trash/electric/sewer/water",
+   "fees_detail": "Internet $75/mo listed (whether required is unclear; RentCafe says residents set up their own); third-party renters insurance required; $500-$750 deposit",
+   "concession": "'Up to 6 Weeks Free Base Rent on Select Units!' (min term req'd, offers vary by floor plan)",
+   "concession_terms": "13-16 month lease terms; 'select units' (#412 not confirmed)",
+   "net_effective_monthly": "about 2,243 on a 13-month lease with the full 6 weeks (about 2,318 if the $75 internet is mandatory); plus $50-75/mo pet rent",
+   "price_includes_concession": false,
+   "available_date": "2026-12-17 (#412). Other 700+ sf units: #321 $2,609 now, #513 $2,689 now, B1 #517 716 sf $2,724 Jan 8, B4 #511 809 sf $2,839 Dec 21",
+   "parking_monthly": "'$0.01-$420/mo, subject to availability' (actual cost unknown)",
+   "cats_allowed": true,
+   "pet_policy": "Max 2 pets; $300 deposit per pet; pet rent $50/mo (ApartmentFinder) or $75/mo (RentCafe Nov copy); breed limits apply to dogs only",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no for market units (ApartmentFinder mentions fees that may not apply to affordable units)",
+   "management_company": "Greystar",
+   "package_handling": "unverified",
+   "internet": "$75/mo listed; provider unverified",
+   "wfh_amenities": "Co-working business center",
+   "listing_url": "https://apartmentfinder.com/California/Inglewood-Apartments/The-Demilo-Apartments-wp6gexj",
+   "second_source_url": "https://www.rentcafe.com/apartments/ca/inglewood/the-demilo-0/default.aspx",
+   "photo_url": null,
+   "listing_updated": "ApartmentFinder 2026-12-15 ('1 hr ago'); RentCafe stored copy 2026-11-30",
+   "tier": "stretch",
+   "confidence": "medium",
+   "notes": "The newest building in the region with in-unit W/D, cats OK and a coworking center. Base is about $2,500, so it is stretch only: it reaches $2,300 or less only if #412 gets the full 6 weeks free on a 13-month lease and the $75 internet is optional. #412 is ready Dec 17, so ask whether they will hold it to a mid-January start. Redfin also shows The DeMilo 1BR at $2,518 with a 'Deal' badge. Event-zone and LAX-noise caveats apply."
+  },
+  {
+   "name": "959 W 17th St Unit 1/2",
+   "address": "959 W 17th St, San Pedro, CA 90731",
+   "neighborhood": "Central San Pedro",
+   "city": "Los Angeles (San Pedro)",
+   "year_built": 1922,
+   "unit": "1/2",
+   "floorplan": "1 bed / 1 bath (small multi-unit / duplex)",
+   "sqft": 725,
+   "base_rent": 2200,
+   "mandatory_fees_monthly": "none listed; tenant pays gas, electric, trash",
+   "fees_detail": "$2,200 deposit; credit report fee",
+   "concession": "none",
+   "concession_terms": null,
+   "net_effective_monthly": 2200,
+   "price_includes_concession": false,
+   "available_date": "Listed for rent 2026-11-20; move-in date not stated",
+   "parking_monthly": "unverified: '1 Car Garage' listed, but the description calls it a 'detached garage for storage' and mentions street parking",
+   "cats_allowed": "unverified",
+   "pet_policy": "'Call for details about the types of pets allowed'",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified ('utility room (washer and dryer present without warranty)'; unclear whether private to the unit)",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "private owner/agent (unverified)",
+   "package_handling": "none",
+   "internet": "unverified",
+   "wfh_amenities": "none",
+   "listing_url": "https://www.homes.com/property/959-w-17th-st-san-pedro-ca-unit-1-2/bj7k0043tq8m4/",
+   "second_source_url": null,
+   "photo_url": null,
+   "listing_updated": "2026-11-20 (homes.com property history)",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "Weak lead. Price and size fit, and there is a washer and dryer, but three requirements are open: cats (pets case by case), whether the W/D is in this unit's own utility room, and whether the garage can be used for parking. 1922 building."
+  }
+ ],
+ "ruled_out": [
+  {
+   "name": "7122 Kittyhawk Ave Unit 0 (Westchester)",
+   "reason": "Westside Rentals listing says 'No Pets Allowed'. Also furnished, and price is now 'on request' (Zillow, Nov 29)."
+  },
+  {
+   "name": "Queen Street Homes (333 W Queen St, Inglewood)",
+   "reason": "No availability (ApartmentFinder, Dec 15). The earlier pass found only 2BRs at $2,695 and shared laundry. Cats are allowed (max 2) but there is nothing to rent."
+  },
+  {
+   "name": "The DeMilo, other 700+ sf units (#321, #513, B1 #517, B4 #511, B5 #205)",
+   "reason": "$2,609-$2,874. Even with 6 weeks free on 13 months, net is about $2,330-$2,570, which is over $2,300. Only #412 is listed (as stretch)."
+  },
+  {
+   "name": "372 W 12th St (San Pedro, 2015)",
+   "reason": "1,050 sf, in-unit W/D, $2,266, parking included, but 'No pets allowed' (apartments.com, Dec 15)."
+  },
+  {
+   "name": "7221 Earldom Ave (Playa del Rey)",
+   "reason": "800 sf, in-unit stackable W/D, $2,200, but no pets; driveway/street parking (Oct copy)."
+  },
+  {
+   "name": "727 / 721 W 19th St Unit 727 (San Pedro)",
+   "reason": "700 sf, $2,095, garage included, but 'No Pets Allowed' and only 'Laundry Facilities'."
+  },
+  {
+   "name": "1311 S Grand Ave Unit 16 (San Pedro)",
+   "reason": "820 sf, but $2,350 and community laundry."
+  },
+  {
+   "name": "1032 W 1st St (San Pedro)",
+   "reason": "Cats OK, 700 sf, but laundromat next door and street parking only."
+  },
+  {
+   "name": "466 / 468 W 2nd St (San Pedro)",
+   "reason": "750 sf, $1,995, but W/D hookups only."
+  },
+  {
+   "name": "649 W 11th St (San Pedro)",
+   "reason": "900 sf, $1,895, but no pets allowed."
+  },
+  {
+   "name": "Seaport Homes (28000 S Western Ave, San Pedro, 2008)",
+   "reason": "Cats OK ($1,000 deposit, $25/mo), in-unit W/D, but no 1BR floor plans; only a 2BR at $3,120+."
+  },
+  {
+   "name": "Marine View (2905 S Cabrillo Ave, San Pedro)",
+   "reason": "695 sf, $2,350, on-site laundry only."
+  },
+  {
+   "name": "1645 Beech Ave Unit 5 (Torrance)",
+   "reason": "750 sf, $2,395, but on-site laundry and street parking only."
+  },
+  {
+   "name": "Torrance Gardens (2039 Artesia Blvd)",
+   "reason": "$2,350, cats OK, but community laundry only; sqft not listed."
+  },
+  {
+   "name": "2660 W Carson St (Torrance)",
+   "reason": "400 sf."
+  },
+  {
+   "name": "1536 W 226th St Unit D / 1613 W 227th St / 1571 W 207th St (Torrance)",
+   "reason": "Under 700 sf or sqft unlisted, with no in-unit W/D shown; 1571 W 207th has an on-site laundry room."
+  },
+  {
+   "name": "1547 Del Amo Blvd (Torrance)",
+   "reason": "580 sf."
+  },
+  {
+   "name": "Redondo Beach 1BR condos (apartments.com condo index)",
+   "reason": "Every 1BR is $2,625+ (e.g., 2750 Artesia #362 790 sf $2,695; 615 Esplanade 719 sf $2,995). None at $2,300 or less."
+  },
+  {
+   "name": "2501 W Redondo Beach Blvd #224 (Gardena)",
+   "reason": "600-646 sf."
+  },
+  {
+   "name": "Ladera Townhouse (6233 S La Brea Ln)",
+   "reason": "1BR is 615 sf; pet policy contradictory; laundry not mentioned."
+  },
+  {
+   "name": "Westside: 3840 Overland Ave #3 (Culver City, 825 sf, $2,195) and 3745 Glendon Ave #303 (Palms, 880 sf, $2,450)",
+   "reason": "Both now 'Not listed' on homes.com (off market)."
+  },
+  {
+   "name": "4365 McLaughlin Ave (Mar Vista)",
+   "reason": "Room in a 2BR townhouse, no pets."
+  },
+  {
+   "name": "2646 Military Ave (West LA)",
+   "reason": "Shared house with outside laundry, no pets."
+  },
+  {
+   "name": "7077 W Manchester Ave Front (Westchester)",
+   "reason": "500 sf, no pets, street parking."
+  },
+  {
+   "name": "202 N Locust St (Inglewood)",
+   "reason": "700 sf, $2,100, but no pets, shared laundry, and available Oct 2027."
+  },
+  {
+   "name": "11647 Ayres Ave (West LA, 800 sf)",
+   "reason": "$2,400 base with no special shown, and W/D not listed."
+  }
+ ],
+ "notes": "Results from re-checking the prior leads: 99th St at SoFi now has cats confirmed (PadMapper, max 1 cat); its open items are W/D and parking. Concourse cats OK ($300/$35); Vintage W/D and whether the price is net are still open. The DeMilo: cats OK, W/D in unit, but stretch only (#412 $2,509 total, about $2,243 net with the full 6 weeks on 13 months). 734 W Beach: cats OK and in-unit W/D at $2,200, but no dated December source. 7122 Kittyhawk is NO PETS. Queen Street Homes has no availability. The broad sweep of condo, townhome and owner-rented listings (homes.com San Pedro, Culver City and Torrance condos; apartments.com Redondo condos, Playa del Rey W/D, Mar Vista FRBO, Westchester condo FRBO, LA townhomes under $2,500; Westside Rentals townhomes; Redfin Torrance and Gardena; ForRent and ApartmentHomeLiving Torrance W/D) found no new clean qualifier. Units that combine 700+ sf, in-unit W/D and $2,300 or less mostly ban pets (372 W 12th St San Pedro, 7221 Earldom PdR, 727 W 19th San Pedro, 7122 Kittyhawk). Units that allow cats mostly have shared laundry. Redondo 1BR condos start at about $2,625. Fetch failures, not worked around: Redfin North Redondo condos, Redfin 844 W 164th St Gardena (a cats-welcome $2,175 1BR worth a manual look), apartments.com 3849 Sawtelle Blvd #B ($2,200, pets allowed; W/D and sqft unknown, worth a manual look). Several index pages were October stored copies. No one was contacted and no forms were submitted."
+}

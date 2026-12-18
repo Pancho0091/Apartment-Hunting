@@ -1,0 +1,582 @@
+[
+ {
+  "name": "La Pat Apartments #17",
+  "address": "13812 La Pat Pl #17, Westminster, CA 92683",
+  "unit": "17",
+  "still_active": true,
+  "listing_updated": "Zillow updated 2026-12-09 (price cut 11/26 from $2,242; listed 10/22, 53 days); Craigslist updated 2026-12-10",
+  "base_rent": 2142,
+  "fees_monthly": "none itemized (resident pays electric/water/sewer/trash); $52 app fee",
+  "parking_monthly": "carport/covered garage; cost not stated (likely included)",
+  "pet_rent": 50,
+  "cat_policy": "Cats & dogs OK, max 2; $50/mo + $400 deposit per cat (Zillow building page + Craigslist). Old Zumper 'no pets' note is contradicted by both current sources",
+  "in_unit_wd": true,
+  "enclosed_bedroom": "likely yes \u2014 Zillow describes it as a 2-story apartment (bedroom presumably upstairs); not photo-verified",
+  "sqft": 700,
+  "year_built": 1961,
+  "special": "none",
+  "net_effective": 2142,
+  "price_is_net": false,
+  "est_all_in": 2192,
+  "available": "Available now (lease starting Jan possible? ask; 12-month lease per CL)",
+  "rso": "no (Westminster; AB 1482 applies to 1961 bldg)",
+  "reviews": "No reviews found for this building or Mashcole PM",
+  "legal": "None found",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [
+   "Many near-identical CL reposts (normal for a management feed); no other flags"
+  ],
+  "listing_url": "https://www.zillow.com/homedetails/13812-La-Pat-Pl-17-Westminster-CA-92683/2053883329_zpid/",
+  "photo_url": "https://photos.zillowstatic.com/fp/b0e3663b07778e999b65297252fd2637-cc_ft_960.jpg",
+  "why": "Cheapest fully-qualifying OC unit: 700 sf renovated 2-story 1BR with in-unit W/D, cats OK, covered parking, ~$2,192 all-in.",
+  "flags": "Exactly 700 sf (no margin); available now so may rent before Jan; parking cost and 2-story layout not confirmed in writing; zero reviews.",
+  "to_confirm": [
+   "Carport/garage cost",
+   "Bedroom is upstairs with a door",
+   "Hold/lease start late Jan",
+   "Unit 17 sq ft"
+  ],
+  "verdict": "top",
+  "cut_reason": "",
+  "sources": [
+   {
+    "title": "Zillow #17",
+    "url": "https://www.zillow.com/homedetails/13812-La-Pat-Pl-17-Westminster-CA-92683/2053883329_zpid/"
+   },
+   {
+    "title": "Zillow building",
+    "url": "https://www.zillow.com/b/13812-la-pat-pl-westminster-ca-ChVTnv/"
+   },
+   {
+    "title": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/westminster-cat-and-dog-heaven-amazing/hUeWQ5jQ4gZSx7EbSG8akY"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "745 Barris Dr Unit 1/2 (Golden Hills)",
+  "address": "745 Barris Dr Unit 1/2, Fullerton, CA 92832",
+  "unit": "1/2 (ground floor)",
+  "still_active": true,
+  "listing_updated": "apartments.com metadata 2026-12-15; MLS PW26249899",
+  "base_rent": 2000,
+  "fees_monthly": "0 (water+trash included)",
+  "parking_monthly": "unstated in listing; building is a 1951 fourplex with a 4-car garage (2023 sale MLS), so likely 1 garage space \u2014 confirm",
+  "pet_rent": "unknown (cats allowed, fees not stated)",
+  "cat_policy": "Cats allowed (apartments.com); dogs not mentioned; fees not stated",
+  "in_unit_wd": "likely \u2014 listing: 'refrigerator, washer, and dryer included'; 2023 sale MLS says each unit has its own laundry hook-up",
+  "enclosed_bedroom": "unverified (1BR condo; 'original condition')",
+  "sqft": 742,
+  "year_built": 1951,
+  "special": "none",
+  "net_effective": 2000,
+  "price_is_net": false,
+  "est_all_in": "~2,000\u20132,075 (if garage included + cat fee \u2264$75)",
+  "available": "Available now, 12-mo lease",
+  "rso": "no (Fullerton; AB 1482 likely applies)",
+  "reviews": "n/a (small owner/agent rental)",
+  "legal": "None found",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [
+   "None: real MLS listing via licensed agent (OneTop Realty, 714 number); deposit $2,050 normal"
+  ],
+  "listing_url": "https://www.apartments.com/745-barris-dr-fullerton-ca-unit-1-2/4dzbbvh/",
+  "photo_url": "https://images1.apartments.com/i2/IPn3nnEG1t_3zNzmVepsJj4h0fWXWqia1voXu8gROAQ/116/745-barris-dr-unit-12-fullerton-ca-buildingphoto.jpg",
+  "why": "Best price in the set: 742 sf for $2,000 with water/trash included, W/D included, cats OK, legit MLS agent listing.",
+  "flags": "Parking not stated (fourplex has a 4-car garage), W/D location not explicit, dated 'original condition' interior, 1951 building.",
+  "to_confirm": [
+   "Garage/parking space included and cost",
+   "W/D is inside the unit",
+   "Cat deposit/rent",
+   "Lease start late Jan"
+  ],
+  "verdict": "keep with flags",
+  "cut_reason": "",
+  "sources": [
+   {
+    "title": "apartments.com",
+    "url": "https://www.apartments.com/745-barris-dr-fullerton-ca-unit-1-2/4dzbbvh/"
+   },
+   {
+    "title": "2023 fourplex sale MLS",
+    "url": "https://www.mlslistings.com/property/crpw23072414/745-barris-dr-fullerton-ca-92832"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "Tamarack Gardens #1011",
+  "address": "250 W Central Ave #1011, Brea, CA 92821",
+  "unit": "1011",
+  "still_active": true,
+  "listing_updated": "Zillow: price rose $2,250\u2192$2,270 total on 12/6/2026",
+  "base_rent": 2220,
+  "fees_monthly": 50,
+  "parking_monthly": "1 covered spot included for 1BR (apartments.com)",
+  "pet_rent": 50,
+  "cat_policy": "Cats OK, max 2, interview + spay/neuter; $50/mo cat rent (apartments.com)",
+  "in_unit_wd": "unverified \u2014 Zillow says in-unit but also 'In Unit, Shared'; apartments.com says W/D in SELECT units",
+  "enclosed_bedroom": "unverified",
+  "sqft": 700,
+  "year_built": 1988,
+  "special": "none for 1BR ($500 off 2BR only)",
+  "net_effective": 2270,
+  "price_is_net": false,
+  "est_all_in": 2320,
+  "available": "Feb 8, 2027 (after Jan 29 move-out)",
+  "rso": "no",
+  "reviews": "3.8/5 from 4 reviews (apartments.com)",
+  "legal": "None found",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [],
+  "listing_url": "https://www.zillow.com/homedetails/250-W-Central-Ave-1011-Brea-CA-92821/466626626_zpid/",
+  "photo_url": "https://photos.zillowstatic.com/fp/d1740aa6e1f754f2f6712ab669487553-cc_ft_960.jpg",
+  "why": "Gated 1988 complex with pool, parking included.",
+  "flags": "All-in ~$2,320 with cat rent, available only Feb 8, W/D 'select units'.",
+  "to_confirm": [],
+  "verdict": "cut",
+  "cut_reason": "All-in ~$2,320 (>$2,300), available Feb 8 2027 after the Jan 29 deadline, and in-unit W/D only in select units.",
+  "sources": [
+   {
+    "title": "Zillow #1011",
+    "url": "https://www.zillow.com/homedetails/250-W-Central-Ave-1011-Brea-CA-92821/466626626_zpid/"
+   },
+   {
+    "title": "apartments.com",
+    "url": "https://www.apartments.com/tamarack-gardens-apartments-brea-ca/gf3sbdy/"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "Sundial Apartments #G-12",
+  "address": "2704 W Ball Rd #G-12, Anaheim, CA 92804",
+  "unit": "G-12",
+  "still_active": true,
+  "listing_updated": "active 2026-12-15 (Zillow + apartments.com)",
+  "base_rent": 2295,
+  "fees_monthly": "none itemized; $250 hold deposit",
+  "parking_monthly": "vertical parking lifts; cost not stated",
+  "pet_rent": 75,
+  "cat_policy": "Cats only listed; $250 deposit + $75/mo per pet (apartments.com)",
+  "in_unit_wd": "probably (apartments.com says units have in-unit W/D; Zillow 'In Unit, Shared')",
+  "enclosed_bedroom": "unverified",
+  "sqft": 700,
+  "year_built": "1971 (remodel 2015)",
+  "special": "none",
+  "net_effective": 2295,
+  "price_is_net": false,
+  "est_all_in": "2,370+ (before any parking fee)",
+  "available": "Now",
+  "rso": "no",
+  "reviews": "4.9/5 from 8 reviews (apartments.com); mgmt Advanced Real Estate",
+  "legal": "None found",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [],
+  "listing_url": "https://www.zillow.com/homedetails/2704-W-Ball-Rd-G-12-Anaheim-CA-92804/465245508_zpid/",
+  "photo_url": "https://photos.zillowstatic.com/fp/04ad3af553a14352e841dc83611c585c-cc_ft_1536.jpg",
+  "why": "Well-reviewed remodeled complex.",
+  "flags": "$75 cat rent pushes it over budget; lift parking is awkward.",
+  "to_confirm": [],
+  "verdict": "cut",
+  "cut_reason": "All-in \u2265$2,370 with $75/mo cat rent (plus possible parking fee); vertical-lift parking.",
+  "sources": [
+   {
+    "title": "apartments.com",
+    "url": "https://www.apartments.com/sundial-apartments-anaheim-ca/4bxlkzj/"
+   },
+   {
+    "title": "Zillow G-12",
+    "url": "https://www.zillow.com/homedetails/2704-W-Ball-Rd-G-12-Anaheim-CA-92804/465245508_zpid/"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "Horizon A1 #24-N01",
+  "address": "2414 N Tustin Ave #24-N01, Santa Ana, CA 92705",
+  "unit": "24-N01",
+  "still_active": true,
+  "listing_updated": "Zillow active 2026-12-15",
+  "base_rent": 2299,
+  "fees_monthly": "114\u2013137 (Zillow required fees)",
+  "parking_monthly": "on-site, cost not stated",
+  "pet_rent": 50,
+  "cat_policy": "Cats & dogs, max 2; $500 deposit ($0 option OAC) + $50/mo (RentCafe)",
+  "in_unit_wd": "varies by home (RentCafe); Zillow says in-unit for this unit",
+  "enclosed_bedroom": "unverified",
+  "sqft": 700,
+  "year_built": 1972,
+  "special": "none found ('Great deal' badge only)",
+  "net_effective": 2299,
+  "price_is_net": false,
+  "est_all_in": "~2,465\u20132,490",
+  "available": "Feb 21, 2027 (too late); other A1 units 14-J07 $2,424+, 14-K11 $2,569+",
+  "rso": "no",
+  "reviews": "5.0 from 1 review (RentCafe); mgmt Bridge Property Management",
+  "legal": "None found",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [],
+  "listing_url": "https://www.zillow.com/homedetails/2414-N-Tustin-Ave-24-N01-Santa-Ana-CA-92705/443899772_zpid/",
+  "photo_url": "https://photos.zillowstatic.com/fp/3e3dffa5927d071c10e977d57b53c0b3-cc_ft_1536.jpg",
+  "why": "n/a",
+  "flags": "Fees + cat rent ~$165\u2013190 over cap; available Feb 21.",
+  "to_confirm": [],
+  "verdict": "cut",
+  "cut_reason": "All-in ~$2,465+ with no special, and available Feb 21 2027 (after Jan 29).",
+  "sources": [
+   {
+    "title": "RentCafe",
+    "url": "https://www.rentcafe.com/apartments/ca/santa-ana/horizon3/default.aspx"
+   },
+   {
+    "title": "Zillow",
+    "url": "https://www.zillow.com/homedetails/2414-N-Tustin-Ave-24-N01-Santa-Ana-CA-92705/443899772_zpid/"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "1111 Orizaba Ave Unit A",
+  "address": "1111 Orizaba Ave Unit A, Long Beach, CA 90804",
+  "unit": "A",
+  "still_active": true,
+  "listing_updated": "Westside Rentals 'updated today/1 day ago' (MLS 26105787)",
+  "base_rent": 2095,
+  "fees_monthly": "0 (owner pays water)",
+  "parking_monthly": "'included' (Westside); Zillow text: off-street + private garages subject to availability/extra charge",
+  "pet_rent": "unstated ('additional pet rent')",
+  "cat_policy": "CONFLICT: Westside/MLS listing: cats & small dogs welcome w/ pet rent; Zillow building card: 'Sorry Not Pets' (and says 3BR, 900 sf \u2014 looks like a stale/different listing)",
+  "in_unit_wd": true,
+  "enclosed_bedroom": "unverified",
+  "sqft": "unknown (Zillow card 900 sf, unreliable)",
+  "year_built": "unknown",
+  "special": "none",
+  "net_effective": 2095,
+  "price_is_net": false,
+  "est_all_in": "~2,145\u20132,200 if parking included",
+  "available": "Immediate",
+  "rso": "no (Long Beach; no local rent control, AB 1482)",
+  "reviews": "n/a",
+  "legal": "None found",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [
+   "Contradictory Zillow card (no pets, 3BR) \u2014 likely stale, but verify"
+  ],
+  "listing_url": "https://www.westsiderentals.com/long-beach-ca/1111-orizaba-ave-unit-a-tn9vfd8",
+  "photo_url": "https://images.westsiderentals.com/i2/TCfX3B3IIRNEP-6hSerF_DKotycAgyELpL16z5DviZo/117/image.jpg?p=1",
+  "why": "Remodeled LB 1BR near Retro Row with W/D installed in unit, parking included, $2,095.",
+  "flags": "Sq ft unknown and pet policy contradicted on Zillow; parking type unclear.",
+  "to_confirm": [
+   "Sq ft \u2265700",
+   "Cats OK in writing + pet rent",
+   "Parking type (garage vs off-street) and cost",
+   "Enclosed bedroom"
+  ],
+  "verdict": "confirm first",
+  "cut_reason": "",
+  "sources": [
+   {
+    "title": "Westside Rentals",
+    "url": "https://www.westsiderentals.com/long-beach-ca/1111-orizaba-ave-unit-a-tn9vfd8"
+   },
+   {
+    "title": "Zillow building",
+    "url": "https://www.zillow.com/b/1111-orizaba-ave-long-beach-ca-9MTgG9"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "1005 E 2nd St (upper unit)",
+  "address": "1005 E 2nd St, Long Beach, CA 90802",
+  "unit": "1005",
+  "still_active": true,
+  "listing_updated": "Westside 'updated 1 day ago'; RentCafe 2026-12-14",
+  "base_rent": 2195,
+  "fees_monthly": "0 stated",
+  "parking_monthly": "tandem off-street, 1\u20132 cars; cost not stated",
+  "pet_rent": 100,
+  "cat_policy": "Dogs & cats; pet agreement, $100/mo per pet; $350 pet deposit (conflicting deposit text)",
+  "in_unit_wd": "unverified \u2014 not mentioned on Westside, ForRent or RentCafe; owner-occupied small building with shared backyard",
+  "enclosed_bedroom": "unverified (1BR + small office)",
+  "sqft": "~1,000 (approx.)",
+  "year_built": "unknown",
+  "special": "none",
+  "net_effective": 2195,
+  "price_is_net": false,
+  "est_all_in": "~2,295 (if parking free)",
+  "available": "Showings now; no date",
+  "rso": "no",
+  "reviews": "n/a",
+  "legal": "None found",
+  "crime": "Alamitos Beach \u2014 dense, busy area; not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [
+   "Asks applicants to text name/email/phone before showing (mild); SSN card copy requested at application"
+  ],
+  "listing_url": "https://www.westsiderentals.com/long-beach-ca/1005-2nd-st-unit-1005-dzb1btj",
+  "photo_url": "https://images.westsiderentals.com/i2/wr9lbTbDicYXZdK_Ag-ABqZc5XwDTJ2FexQqkGKty0w/110/image.jpg?p=1",
+  "why": "Big (~1,000 sf) upper unit in walkable Alamitos Beach with off-street parking.",
+  "flags": "No W/D mentioned anywhere (likely none or shared); $100 cat rent puts it at the cap.",
+  "to_confirm": [
+   "In-unit W/D (likely fail)",
+   "Parking cost"
+  ],
+  "verdict": "confirm first",
+  "cut_reason": "",
+  "sources": [
+   {
+    "title": "Westside Rentals",
+    "url": "https://www.westsiderentals.com/long-beach-ca/1005-2nd-st-unit-1005-dzb1btj"
+   },
+   {
+    "title": "ForRent",
+    "url": "https://www.forrent.com/ca/long-beach/1005-2nd-st/szb1et5"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "3901 E 11th St #06",
+  "address": "3901 E 11th St #06, Long Beach, CA 90804",
+  "unit": "06",
+  "still_active": true,
+  "listing_updated": "Westside 1 day ago; Zillow active",
+  "base_rent": 2295,
+  "fees_monthly": "unknown",
+  "parking_monthly": 50,
+  "pet_rent": 25,
+  "cat_policy": "Cats & small dogs, $25/mo",
+  "in_unit_wd": false,
+  "enclosed_bedroom": "likely (two-story townhouse style)",
+  "sqft": "not listed",
+  "year_built": "unknown",
+  "special": "none",
+  "net_effective": 2295,
+  "price_is_net": false,
+  "est_all_in": 2370,
+  "available": "Now",
+  "rso": "no",
+  "reviews": "n/a (NPS Management)",
+  "legal": "None found",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [
+   "Photos partly virtually staged (disclosed)"
+  ],
+  "listing_url": "https://www.westsiderentals.com/long-beach-ca/3901-e-11th-st-unit-06-5sc5htm",
+  "photo_url": "https://images.westsiderentals.com/i2/L61Pjne1wh0P1cdr2bsU0TKVtVTnJutr0kL4yOtRTGU/117/image.png?p=1",
+  "why": "n/a",
+  "flags": "Shared laundry; over budget.",
+  "to_confirm": [],
+  "verdict": "cut",
+  "cut_reason": "Zillow building page says shared on-site laundry, and all-in ~$2,370 with parking + cat rent.",
+  "sources": [
+   {
+    "title": "Zillow building",
+    "url": "https://www.zillow.com/b/3901-e-11th-st-long-beach-ca-9V3qFv"
+   },
+   {
+    "title": "Westside",
+    "url": "https://www.westsiderentals.com/long-beach-ca/3901-e-11th-st-unit-06-5sc5htm"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "3500 S Greenville St #47 (Chelsea Court)",
+  "address": "3500 S Greenville St #47, Santa Ana, CA 92704",
+  "unit": "47",
+  "still_active": "unverified",
+  "listing_updated": "apartments.com metadata 2026-12-15",
+  "base_rent": 1950,
+  "fees_monthly": "0 (all utilities 'included')",
+  "parking_monthly": "'designated parking'",
+  "pet_rent": "unknown",
+  "cat_policy": "Cats allowed (listing)",
+  "in_unit_wd": "contradictory (W/D + hookups + 'on-site laundry facilities')",
+  "enclosed_bedroom": "unverified ('open-concept')",
+  "sqft": 878,
+  "year_built": "unknown",
+  "special": "none",
+  "net_effective": 1950,
+  "price_is_net": false,
+  "est_all_in": 1950,
+  "available": "Now",
+  "rso": "no",
+  "reviews": "n/a",
+  "legal": "n/a",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [
+   "Chelsea Court units use letter-number IDs (G1, F3, H8, E5); '#47' doesn't fit",
+   "Sibling listings #38 ($1,900) and #40 ($1,850) in same complex: all utilities included, no contact, 'historic charm' boilerplate for a condo",
+   "Out-of-state NY 646 number",
+   "Short-term/corporate wording",
+   "Condos here sell for ~$475k; all-utilities-included at $1,950 is below market"
+  ],
+  "listing_url": "https://www.apartments.com/3500-s-greenville-st-santa-ana-ca-unit-47/ql9mq2y/",
+  "photo_url": "https://images1.apartments.com/i2/Sun9JksnywopqSHCHuN2q0CsP5exmO0N1F07sgj3Hto/116/3500-s-greenville-st-unit-47-santa-ana-ca-buildingphoto.jpg",
+  "why": "n/a",
+  "flags": "Likely scam template.",
+  "to_confirm": [],
+  "verdict": "cut",
+  "cut_reason": "Multiple scam markers (unit # doesn't match complex numbering, templated sibling listings, NY number, below market) plus contradictory laundry.",
+  "sources": [
+   {
+    "title": "apartments.com #47",
+    "url": "https://www.apartments.com/3500-s-greenville-st-santa-ana-ca-unit-47/ql9mq2y/"
+   },
+   {
+    "title": "apartments.com #38",
+    "url": "https://www.apartments.com/3500-s-greenville-st-santa-ana-ca-unit-38/szv67m4/"
+   },
+   {
+    "title": "Zillow building",
+    "url": "https://www.zillow.com/b/3500-s-greenville-st-santa-ana-ca-ChbvQK"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "3582 W Stonepine Ln (Evergreen Village)",
+  "address": "3582 W Stonepine Ln, Anaheim, CA 92804",
+  "unit": "none given",
+  "still_active": "unverified (cached CL post dated 2026-11-02, 6 weeks old)",
+  "listing_updated": "2026-11-02",
+  "base_rent": 1830,
+  "fees_monthly": "unknown",
+  "parking_monthly": "garage + carport claimed",
+  "pet_rent": "unknown",
+  "cat_policy": "cats/dogs OK tag",
+  "in_unit_wd": "claimed (tag)",
+  "enclosed_bedroom": "unverified",
+  "sqft": 798,
+  "year_built": "unknown",
+  "special": "none",
+  "net_effective": 1830,
+  "price_is_net": false,
+  "est_all_in": 1830,
+  "available": "unknown",
+  "rso": "no",
+  "reviews": "n/a",
+  "legal": "n/a",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [
+   "No unit number in a multi-unit condo complex",
+   "No contact info",
+   "'Furnished' tag unexplained",
+   "Same tag template as other suspect OC posts",
+   "~$400+ below comparable condos"
+  ],
+  "listing_url": "https://www.craigslist.org/view/d/anaheim-peaceful-evergreen-village/pFKvL7GtjS48E2cRarsEDP",
+  "photo_url": "",
+  "why": "n/a",
+  "flags": "Likely scam/stale.",
+  "to_confirm": [],
+  "verdict": "cut",
+  "cut_reason": "Stale (Nov 2) post with no unit number or contact, far below market, templated tags \u2014 likely scam.",
+  "sources": [
+   {
+    "title": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/anaheim-peaceful-evergreen-village/pFKvL7GtjS48E2cRarsEDP"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "705 E Palm Ave (Old Towne house)",
+  "address": "705 E Palm Ave, Orange, CA 92866",
+  "unit": "house",
+  "still_active": "unverified (cached CL post 2026-11-19)",
+  "listing_updated": "2026-11-19",
+  "base_rent": 2200,
+  "fees_monthly": "unknown",
+  "parking_monthly": "post says attached garage \u2014 MLS says NO garage (2-car driveway)",
+  "pet_rent": "unknown",
+  "cat_policy": "cats/dogs OK tag",
+  "in_unit_wd": "claimed (MLS: indoor laundry room)",
+  "enclosed_bedroom": "unverified (MLS notes open floor plan)",
+  "sqft": 754,
+  "year_built": 1915,
+  "special": "none",
+  "net_effective": 2200,
+  "price_is_net": false,
+  "est_all_in": 2200,
+  "available": "unknown",
+  "rso": "no",
+  "reviews": "n/a",
+  "legal": "n/a",
+  "crime": "not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [
+   "Parking contradicts MLS (garage vs driveway)",
+   "Tagged furnished, no contact, 'CA, CA' address",
+   "Same tag template as Stonepine post",
+   "$879k house (pending Jul 2025) offered at $2,200"
+  ],
+  "listing_url": "https://www.craigslist.org/view/d/orange-charming-remodeled-single-story/sArTbUkz8CXf8CWuBsZgyD",
+  "photo_url": "",
+  "why": "n/a",
+  "flags": "Likely hijacked-listing scam.",
+  "to_confirm": [],
+  "verdict": "cut",
+  "cut_reason": "Details contradict the 2025 MLS sale listing (no garage), templated tags, no contact, below market \u2014 likely scam.",
+  "sources": [
+   {
+    "title": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/orange-charming-remodeled-single-story/sArTbUkz8CXf8CWuBsZgyD"
+   },
+   {
+    "title": "2025 MLS",
+    "url": "https://theboutiquere.com/orange-county-real-estate-search/705-e-palm-avenue-orange-92866-ca/PW25153788"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ },
+ {
+  "name": "Urban Village (A3 712 sf)",
+  "address": "1081 Long Beach Blvd, Long Beach, CA 90813",
+  "unit": "A3 #0225 (now) or #0427 (Jan 16, 2027) at $2,285; A2 #0419 $2,290 (Feb 7). Zillow's $2,217 is the 669 sf A1 #0106",
+  "still_active": true,
+  "listing_updated": "apartments.com + building site 2026-12-15",
+  "base_rent": 2285,
+  "fees_monthly": "~5 (utility billing $4.15\u20134.95) + usage utilities",
+  "parking_monthly": "50\u2013150",
+  "pet_rent": "50\u201375",
+  "cat_policy": "Cats OK, max 2, $500 deposit, $50\u201375/mo",
+  "in_unit_wd": true,
+  "enclosed_bedroom": true,
+  "sqft": 712,
+  "year_built": 2014,
+  "special": "none",
+  "net_effective": 2285,
+  "price_is_net": false,
+  "est_all_in": "~2,390\u20132,515",
+  "available": "#0427 Jan 16, 2027 (good timing)",
+  "rso": "no",
+  "reviews": "5.0 from 2 reviews (apartments.com); prior DD green",
+  "legal": "None found (Sares-Regis)",
+  "crime": "North Downtown LB / Long Beach Blvd corridor; not researched at address level (LB/OC qualitative only); no incident news found in listing searches",
+  "scam_flags": [],
+  "listing_url": "https://www.apartments.com/urban-village-apartments-long-beach-ca/0bwhjk2/",
+  "photo_url": "https://images1.apartments.com/i2/mHo-jqY4_zeaYhhoagT4snM8fHX5eRibio09n4oQBlI/116/urban-village-long-beach-ca-1-bedroom.jpg",
+  "why": "Newer 2014 building, all requirements met, #0427 available Jan 16.",
+  "flags": "Base qualifies but parking + cat rent push all-in ~$90\u2013215 over cap; no special.",
+  "to_confirm": [
+   "Ask for cheapest parking ($50) and cat rent ($50) \u2192 $2,390",
+   "Any January special"
+  ],
+  "verdict": "keep with flags",
+  "cut_reason": "",
+  "sources": [
+   {
+    "title": "apartments.com",
+    "url": "https://www.apartments.com/urban-village-apartments-long-beach-ca/0bwhjk2/"
+   },
+   {
+    "title": "Floorplans",
+    "url": "https://www.urbanvillagelb.com/floorplans"
+   }
+  ],
+  "checked_date": "2026-12-15"
+ }
+]

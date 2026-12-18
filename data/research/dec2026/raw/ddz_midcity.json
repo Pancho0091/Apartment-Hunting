@@ -1,0 +1,657 @@
+{
+ "checked_date": "2026-12-15",
+ "listings": [
+  {
+   "name": "Lafayette Place",
+   "address": "1625 Crenshaw Blvd, Los Angeles, CA 90019 (Mid-City / Arlington Heights)",
+   "unit": "305",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-12-11. RentCafe (Dec 15 copy) shows 305 at $2,295, available now; unit 311 is $2,495, available Jan 6.",
+   "sqft": 750,
+   "base_rent": 2295,
+   "mandatory_fees": "None itemized. Utilities are extra. $1,000 deposit (limited-time offer).",
+   "concession": "2 weeks free (Zillow, Apartments.com, ForRent). Lease term is 1 year.",
+   "net_effective": "~$2,200 if the 2 weeks are spread over 12 months",
+   "price_is_net": false,
+   "parking": "Assigned garage $100/mo; tandem $150/mo (Apartments.com)",
+   "cats": "Cats OK, max 2, 25 lb weight limit, $250 one-time pet fee, no pet rent listed (Apartments.com Oct 2026; ForRent)",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "None. This is a professionally managed 43-unit building (Concord Companies), and the same unit and price appear on RentCafe and Zillow."
+   ],
+   "reviews_summary": "Few reviews, mostly negative. ForRent/Apartments.com: 1.0 from 1 review (Feb 18 2025, 'Not worth the stress'). It cites package theft, car break-ins, people living on the roof, neighbors' smoke coming through shared vents, and unresponsive management. Management replied that Concord took over in May 2025, added on-site maintenance staff and keeps cameras active. RentCafe: 3.0 from 4 reviews, with noise scored lowest at 2.5. VeryApt: no reviews.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "Capital & Main (May 2015) reported that a new owner, Lafayette Square Apt. LLC, served notices to end the leases of the whole 43-unit building (then 'Boulevard Villa'), many of them elderly and Section 8 tenants, ahead of the 2018 remodel. That is history under prior conditions, not a current case. No current lawsuits or LAHD cases were found. Built 1984, so the building is not RSO; AB 1482 caps apply.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Wilshire area): 136 total, 57 against persons, 4 robberies, 7 aggravated assaults, 7 thefts from vehicles, 8 vehicle thefts, 1 vehicle crimes coded at lots or garages, 12 burglaries, 10 other larcenies (includes porch and package theft), 0 shooting victims.  City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "Pre-Concord review (Feb 2025) reports package theft and car break-ins. Ask how packages are handled now (lockers? locked lobby?).",
+    "Noise is the lowest RentCafe sub-score (2.5). The building is on Crenshaw Blvd, a busy arterial.",
+    "The 25 lb pet limit is fine for a cat.",
+    "Available now, so ask them to hold it to Jan 10-15, or consider unit 311 (Jan 6, $2,495)."
+   ],
+   "all_in_monthly": "$2,395 gross ($2,295 + $100 garage) + utilities; ~$2,300 net of the 2-week special",
+   "verdict": "keep with flags",
+   "reason": "Meets every requirement on paper with a real 2-week special. Confirm the bedroom door, and treat package handling and noise as the main risks.",
+   "listing_url": "https://www.zillow.com/homedetails/1625-Crenshaw-Blvd-APT-305-Los-Angeles-CA-90019/2100357706_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/ce397f80ae876587fe446a6b0e1f8872-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 1625 Crenshaw #305",
+     "url": "https://www.zillow.com/homedetails/1625-Crenshaw-Blvd-APT-305-Los-Angeles-CA-90019/2100357706_zpid/"
+    },
+    {
+     "title": "RentCafe - Lafayette Place",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/lafayette3/default.aspx"
+    },
+    {
+     "title": "Apartments.com - Lafayette Place",
+     "url": "https://www.apartments.com/lafayette-place-los-angeles-ca/3hs3z5g"
+    },
+    {
+     "title": "ForRent - Lafayette Place (review + mgmt reply)",
+     "url": "https://forrent.com/ca/los-angeles/lafayette-place/phs3r5v"
+    },
+    {
+     "title": "Capital & Main - 1625 Crenshaw evictions (2015)",
+     "url": "https://capitalandmain.com/evicted-crenshaw-tenant-this-aint-nothing-but-greed"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "3430 11th Ave (front unit)",
+   "address": "3430 11th Ave, Los Angeles, CA 90018 (Jefferson Park / West Adams)",
+   "unit": "Front",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-12-14",
+   "sqft": "800 (Zillow; the 2025 MLS gives 1,872 sf for the whole duplex, which includes a 3BR/2BA rear unit, so 800 is plausible but unverified)",
+   "base_rent": 2200,
+   "mandatory_fees": "None stated. Water and sewer are included. Deposit is $2,200.",
+   "concession": "1 month free on a 12-month lease (OAC)",
+   "net_effective": 1915,
+   "price_is_net": true,
+   "parking": "1 off-street space, $100/mo",
+   "cats": "Cats and dogs OK. Deposit, pet rent and limits are not stated.",
+   "in_unit_wd": true,
+   "enclosed_bedroom": true,
+   "rso": "unverified",
+   "scam_flags": [
+    "Low risk. Photos carry a Hoffman Brothers Realty (property manager) watermark, and the 2025 MLS sale listing for the duplex confirms a front 1BR/1BA with its own W/D. Zillow shows its generic 'photos may be virtually staged' notice.",
+    "Zillow headline price $1,915 is net of the free month; the gross is $2,200."
+   ],
+   "reviews_summary": "Two-unit duplex, so there are no building reviews. No tenant reviews of the manager (Hoffman Brothers Realty) were found by search.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No lawsuits or code cases were found by web search. The duplex was listed for sale in Jul 2025 at $895,000 (MLS #25562351). Both units were renovated in 2012, and the front unit rented for $2,106 at the time. RSO status: LA's RSO covers 2+ units on a lot built before Oct 1978, and this looks like an early-1900s bungalow, so it is likely covered. Year built is unverified, so ask.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Southwest area): 121 total, 50 against persons, 4 robberies, 12 aggravated assaults, 14 thefts from vehicles, 15 vehicle thefts, 2 vehicle crimes coded at lots or garages, 1 burglaries, 2 other larcenies (includes porch and package theft), 0 shooting victims.  City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "The rear unit is a 3BR/2BA, so expect shared-lot noise and shared parking access.",
+    "Package delivery goes to a front door or porch on a residential street. Theft-from-vehicle and vehicle-theft counts are about 2x the city average; robbery is near average.",
+    "Zillow tags it 'Open Floor Plan', but the description says 'separate bedroom' and the photos show a room with a door. Confirm at the tour."
+   ],
+   "all_in_monthly": "$2,300 gross ($2,200 + $100 parking) + electric/gas; ~$2,015 net of the free month",
+   "verdict": "top",
+   "reason": "Passes every requirement with a documented in-unit W/D (MLS) and a separate bedroom. The net price is low and likely RSO; confirm cat terms and the year built.",
+   "listing_url": "https://www.zillow.com/homedetails/3430-11th-Ave-FRONT-3430-Los-Angeles-CA-90018/467084353_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/cc758823b2de6a443c5ad38fa8cd9f9f-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 3430 11th Ave Front",
+     "url": "https://www.zillow.com/homedetails/3430-11th-Ave-FRONT-3430-Los-Angeles-CA-90018/467084353_zpid/"
+    },
+    {
+     "title": "MLS sale listing 3430 11th Ave (Jul 2025)",
+     "url": "https://theboutiquere.com/los-angeles-real-estate-search/3430-11th-avenue-los-angeles-90018-ca/25562351"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "1275 S Dunsmuir Ave #3",
+   "address": "1275 S Dunsmuir Ave, Los Angeles, CA 90019 (Mid-City, south of Miracle Mile)",
+   "unit": "3",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-12-10 (updated Dec 9); available Jan 1, 2027",
+   "sqft": 750,
+   "base_rent": 2250,
+   "mandatory_fees": "None stated. Owner pays water and trash; tenant pays electric and gas. Deposit amount not stated.",
+   "concession": "none",
+   "net_effective": 2250,
+   "price_is_net": false,
+   "parking": "Covered garage space near the unit; cost not stated",
+   "cats": "Cats and small dogs OK; fees not stated",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "unverified",
+   "scam_flags": [
+    "Manager is unnamed, and the listing was found only on Zillow. The price is in line with the street (1285 S Dunsmuir 1BR $1,895 on Apartments.com). No red-flag language. Don't pay anything before a tour and lease."
+   ],
+   "reviews_summary": "Small gated building with no reviews found on Apartments.com, Zillow or LucidRents.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No lawsuits, code cases or news were found. Year built is unknown; neighboring buildings on this block are mostly 1920s-1960s, so RSO coverage is plausible but unverified.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Wilshire area): 136 total, 41 against persons, 2 robberies, 5 aggravated assaults, 14 thefts from vehicles, 9 vehicle thefts, 2 vehicle crimes coded at lots or garages, 11 burglaries, 9 other larcenies (includes porch and package theft), 0 shooting victims. Robbery and assault are low for central LA. Vehicle crime is about 2x the city average. City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "Parking cost and pet fees unknown",
+    "Five interior photos show rooms with doors, but there is no floor plan, so the bedroom enclosure is unconfirmed",
+    "Package handling unknown (small gated building)"
+   ],
+   "all_in_monthly": "$2,250 + parking (unknown, often $0-100 in small buildings) + electric/gas",
+   "verdict": "keep with flags",
+   "reason": "A Jan 1 start fits the timeline and the price is under the cap. Before touring, get the parking cost, cat terms, year built and bedroom layout from the manager.",
+   "listing_url": "https://www.zillow.com/homedetails/1275-S-Dunsmuir-Ave-3-Los-Angeles-CA-90019/467017468_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/f552478e29cdfaa6c529e5318b93acb6-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 1275 S Dunsmuir #3",
+     "url": "https://www.zillow.com/homedetails/1275-S-Dunsmuir-Ave-3-Los-Angeles-CA-90019/467017468_zpid/"
+    },
+    {
+     "title": "Apartments.com - 1285 S Dunsmuir (comparable)",
+     "url": "https://www.apartments.com/1285-s-dunsmuir-ave-los-angeles-ca/jkezk75"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "1816 Alsace Ave #1/2 (rear detached unit)",
+   "address": "1816 Alsace Ave, Los Angeles, CA 90019 (Mid-City / Picfair Village)",
+   "unit": "1/2",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-12-06 (updated Dec 7) at $2,100. Apartments.com (updated Dec 15) shows $2,000 with no availability date.",
+   "sqft": 800,
+   "base_rent": "2100 (Zillow) / 2000 (Apartments.com)",
+   "mandatory_fees": "None stated. Owner pays water, sewer, gas and basic internet (Zillow). Apartments.com also lists electricity and trash as included.",
+   "concession": "none",
+   "net_effective": "2000-2100",
+   "price_is_net": false,
+   "parking": "Off-street per Zillow; cost not stated. Apartments.com does not mention parking.",
+   "cats": "Cats and small dogs OK; fees not stated",
+   "in_unit_wd": "unverified",
+   "enclosed_bedroom": "unverified",
+   "rso": "unverified",
+   "scam_flags": [
+    "The price differs between sites ($2,100 vs $2,000), and the manager is unnamed on both.",
+    "LucidRents records 1816 Alsace as a single unit built in 1947, so the detached rear unit may be an unrecorded or unpermitted conversion. Ask whether it is a permitted ADU (an unpermitted unit carries eviction and habitability risk).",
+    "Zillow says W/D is in the unit; Apartments.com lists 'Washer/Dryer' without saying where."
+   ],
+   "reviews_summary": "Single-family lot; no reviews. LucidRents grade C (5.0/10) for the address, with no LAHD violations shown.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No cases or news found. A house plus rear unit is likely exempt from RSO, but this is unverified.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Wilshire area): 183 total, 72 against persons, 2 robberies, 10 aggravated assaults, 24 thefts from vehicles, 19 vehicle thefts, 0 vehicle crimes coded at lots or garages, 8 burglaries, 13 other larcenies (includes porch and package theft), 0 shooting victims.  City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "The listing advertises an 'open floor plan', so a walled bedroom is unconfirmed (the main open question). No floor plan was published, and the one photo retrieved is the kitchen.",
+    "Permit status of the rear unit",
+    "Packages are delivered to the main house's front or the side gate"
+   ],
+   "all_in_monthly": "~$2,000-2,100 with most utilities and internet included (cheapest in this set if parking is free)",
+   "verdict": "confirm first",
+   "reason": "Very cheap with utilities included, but the bedroom may not be enclosed ('open floor plan'), and the rear unit's permit status and W/D location need confirming.",
+   "listing_url": "https://www.zillow.com/homedetails/1816-Alsace-Ave-1-2-Los-Angeles-CA-90019/448622787_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/2b3580eb44d0341a2d6982d72cdc279c-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 1816 Alsace #1/2",
+     "url": "https://www.zillow.com/homedetails/1816-Alsace-Ave-1-2-Los-Angeles-CA-90019/448622787_zpid/"
+    },
+    {
+     "title": "Apartments.com - 1816 Alsace 1/2",
+     "url": "https://apartments.com/1816-alsace-ave-los-angeles-ca-unit-1-2/61te7wv"
+    },
+    {
+     "title": "LucidRents - 1816 Alsace",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/los-angeles/1816-alsace-ave-90019"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Elm Wood",
+   "address": "4749 Elmwood Ave, Los Angeles, CA 90004 (East Hollywood / Melrose Hill, near LACC)",
+   "unit": "304 (Redwood plan)",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-12-14 (was $2,599 in 2024). RentCafe (Dec 10 copy) lists the Redwood 789 sf plan at $2,495.",
+   "sqft": 789,
+   "base_rent": 2200,
+   "mandatory_fees": "Utilities billed by usage (Zillow). The Tripalink listing for this building charges a flat $125/mo per tenant for utilities and internet, plus about $10-15 for renters insurance. Confirm which applies.",
+   "concession": "none",
+   "net_effective": 2200,
+   "price_is_net": false,
+   "parking": "Garage, $75/mo (Apartments.com). Tripalink lists $125 single or $75 half-tandem.",
+   "cats": "Cats OK; $50/mo cat rent, no deposit (Tripalink)",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "unverified",
+   "scam_flags": [
+    "Not a scam, but this is a CO-LIVING-oriented building. RentCafe/Apartments.com list 'Individual Locking Bedrooms', 'Roommate Matching' and 'Individual Leases', with rooms from $1,100-1,225. The operator is Live Angeles / Tripalink. Confirm that 304 is leased as a whole private 1BR, not a room in a shared unit.",
+    "Price is inconsistent: Zillow $2,200 vs RentCafe $2,495 for the same plan"
+   ],
+   "reviews_summary": "RentCafe: 4.0 from 9 reviews (company rating; Amenities 2.0, Noise 3.5). Tripalink on Trustpilot: 1.9/5 from 17 reviews (71% one-star), recent ones May-Jun 2026. Complaints: withheld deposits, move-out charges, slow maintenance, leaks and pests.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building). A Tripalink search also found nothing on Reddit.",
+   "legal": "No building-specific lawsuits or LAHD cases were found by search. Tripalink complaints are about deposits and fees (Trustpilot, ComplaintsBoard), not court judgments.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Olympic/Hollywood/Wilshire area): 686 total, 111 against persons, 17 robberies, 12 aggravated assaults, 30 thefts from vehicles, 25 vehicle thefts, 11 vehicle crimes coded at lots or garages, 51 burglaries, 28 other larcenies (includes porch and package theft), 1 shooting victims. HIGH for this set: 51 burglaries and 30 thefts from vehicles within 0.25 mi. Counts may include the Vermont Ave / LA City College commercial strip. City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "Co-living operator: per-tenant flat fees, roommate-style house rules, and deposit-return complaints",
+    "A $125/mo flat utility fee plus $50 cat rent plus parking pushes all-in to about $2,450-2,500",
+    "High nearby burglary count, so ask about package security"
+   ],
+   "all_in_monthly": "~$2,450-2,500 ($2,200 + $50 cat + $75-125 parking + $125 utilities/internet if Tripalink fees apply)",
+   "verdict": "confirm first",
+   "reason": "Size and price qualify, but it is a Tripalink/Live Angeles co-living building with per-tenant fees and poor operator reviews. Confirm a whole-unit lease and the real fees.",
+   "listing_url": "https://www.zillow.com/homedetails/4749-Elmwood-Ave-UNIT-304-Los-Angeles-CA-90004/399933957_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/1a12a9b468ec832261f79266e79e3849-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 4749 Elmwood #304",
+     "url": "https://www.zillow.com/homedetails/4749-Elmwood-Ave-UNIT-304-Los-Angeles-CA-90004/399933957_zpid/"
+    },
+    {
+     "title": "RentCafe - Elm Wood",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/elm-wood/default.aspx"
+    },
+    {
+     "title": "Apartments.com - 4749 Elmwood",
+     "url": "https://www.apartments.com/4749-elmwood-los-angeles-ca/ryttq61/"
+    },
+    {
+     "title": "Tripalink - Elmwood",
+     "url": "https://tripalink.com/apartments/los-angeles/apartments-in-hollywood/10000076"
+    },
+    {
+     "title": "Trustpilot - Tripalink",
+     "url": "https://fi.trustpilot.com/review/tripalink.com"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Renaissance Tower (Windsor)",
+   "address": "501 W Olympic Blvd, Los Angeles, CA 90015 (South Park, DTLA)",
+   "unit": "917 (plan A5)",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-12-11, cut daily to $2,232 on Dec 14. RentCafe shows A5 unit 0917, 770 sf, $2,050+, available Dec 22.",
+   "sqft": 770,
+   "base_rent": "~2050 (RentCafe base); Zillow $2,232 total incl. required fees",
+   "mandatory_fees": "SCEP $2.83, utility admin $3.38, and usage-billed electric, water, sewer, trash and pest. Renters insurance is required ($15.75 via Windsor or bring your own).",
+   "concession": "none listed",
+   "net_effective": 2232,
+   "price_is_net": false,
+   "parking": "Reserved garage $175/mo (EV $190)",
+   "cats": "Cats OK, max 2 pets, $75/mo per pet, $500 unit deposit",
+   "in_unit_wd": "unverified",
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "None. PRICE CONFLICT RESOLVED: Windsor's $3,250 figure is a different 1BR (720 sf with balcony and island). RentCafe confirms A5/917 at $2,050+, which matches Zillow's $2,232 with fees. The price is set by revenue-management software and moves daily."
+   ],
+   "reviews_summary": "VeryApt: 7.5/10 from 2 reviews; the visible one (Apr 2020) is titled 'Terrible Front Desk and Management' and complains of 'dog piss at entrance'. RentCafe 4.0 from 437 is a Windsor company-wide figure. No recent building-specific review text was found.",
+   "reddit": "No Reddit threads found by WebSearch.",
+   "legal": "Windsor Property Management is a settling defendant in the In re RealPage rent-pricing antitrust class action (company-wide settlement, not a finding of liability). No building-specific cases or news were found. Built 1992, so not RSO; AB 1482 applies.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Central/Hollywood area): 1140 total, 336 against persons, 50 robberies, 66 aggravated assaults, 195 thefts from vehicles, 77 vehicle thefts, 150 vehicle crimes coded at lots or garages, 23 burglaries, 159 other larcenies (includes porch and package theft), 1 shooting victims. Very high, typical of South Park/LA Live: 195 thefts from vehicles and 150 vehicle crimes coded at lots or garages within 0.25 mi. City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "W/D is listed for 'select apartments' only (RentCafe). Zillow says in-unit for 917, so confirm.",
+    "Available Dec 22, so they would need to hold it about 3 weeks",
+    "Heavy garage and vehicle crime nearby; LA Live event noise",
+    "14-month lease on Zillow; the price may change before signing"
+   ],
+   "all_in_monthly": "~$2,480 + usage utilities ($2,232 incl. fees + $75 cat + $175 parking)",
+   "verdict": "keep with flags",
+   "reason": "A real Windsor unit with the price conflict resolved and base under the cap, but parking and pet rent push all-in to about $2,480. Confirm the in-unit W/D.",
+   "listing_url": "https://www.zillow.com/homedetails/501-W-Olympic-Blvd-APT-917-Los-Angeles-CA-90015/2090443054_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/4a0960c620bb85b46e6713d3dfec53e5-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 501 W Olympic #917",
+     "url": "https://www.zillow.com/homedetails/501-W-Olympic-Blvd-APT-917-Los-Angeles-CA-90015/2090443054_zpid/"
+    },
+    {
+     "title": "RentCafe - Renaissance Tower (unit 0917)",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/renaissance-tower/default.aspx"
+    },
+    {
+     "title": "Windsor - Renaissance Tower floorplans/fees",
+     "url": "https://windsorcommunities.com/properties/renaissance-tower/floorplans"
+    },
+    {
+     "title": "VeryApt - Renaissance Tower",
+     "url": "https://veryapt.com/ApartmentReview-a15960-renaissance-tower-los-angeles"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "The Cooper Hollywood",
+   "address": "6615 Franklin Ave, Los Angeles, CA 90028 (Hollywood, Franklin near Highland)",
+   "unit": "318",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-11-23, updated Nov 30 (21 days on market)",
+   "sqft": 750,
+   "base_rent": 2295,
+   "mandatory_fees": "RUBS utilities (water, sewer, trash billed back; amount not stated)",
+   "concession": "2 weeks free with an approved application, expires Dec 31 2026",
+   "net_effective": "~$2,200 if spread over 12 months",
+   "price_is_net": false,
+   "parking": "Garage. The 2025 listing for #121 said 1 space included; confirm for 318.",
+   "cats": "Cats OK, max 2 pets, $50/mo per pet (2025 listing for #121)",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "yes",
+   "scam_flags": [
+    "None. Managed by HighPoint Real Estate, Inc. (ShowMojo listing for #121). The 75-unit building sold through Marcus & Millichap (~$18.2M; date not shown)."
+   ],
+   "reviews_summary": "LucidRents: grade A (8.7/10), no LAHD violations, 9 complaints on record (types not shown). No Yelp or Apartments.com reviews with text were found.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No lawsuits or news found. LucidRents: built 1962, 75 units, all RSO, so annual increases are capped (good for the renter). Requirements: income 2.5x rent and credit score 650+.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Hollywood area): 429 total, 133 against persons, 16 robberies, 24 aggravated assaults, 53 thefts from vehicles, 39 vehicle thefts, 24 vehicle crimes coded at lots or garages, 14 burglaries, 68 other larcenies (includes porch and package theft), 2 shooting victims. Hollywood tourist corridor: car break-ins are the main issue (53 thefts from vehicles). City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "The special requires applying by Dec 31; ask whether they will hold to mid-January",
+    "RUBS amount unknown, and pet rent is $50",
+    "Hollywood nightlife and tourist noise; Franklin Ave traffic"
+   ],
+   "all_in_monthly": "~$2,345 + RUBS ($2,295 + $50 cat; parking likely included); ~$2,250 + RUBS net of the special",
+   "verdict": "keep with flags",
+   "reason": "RSO-covered, well-graded building with in-unit W/D and a short-fuse special. Confirm the bedroom, parking inclusion and the RUBS amount.",
+   "listing_url": "https://www.zillow.com/homedetails/6615-Franklin-Ave-APT-318-Los-Angeles-CA-90028/457312653_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/690b13ea01f28f10b37ce2f04368a9cf-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 6615 Franklin #318",
+     "url": "https://www.zillow.com/homedetails/6615-Franklin-Ave-APT-318-Los-Angeles-CA-90028/457312653_zpid/"
+    },
+    {
+     "title": "ShowMojo - The Cooper #121 (HighPoint, 2025)",
+     "url": "https://showmojo.com/l/3f59bef03e/6615-franklin-ave-121-los-angeles-ca-90028"
+    },
+    {
+     "title": "LucidRents - 6615 Franklin",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/hollywood/6615-franklin-ave"
+    },
+    {
+     "title": "Weichert - 6615 Franklin sale record",
+     "url": "https://www.weichert.com/136945602/"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "930 S Gramercy Dr (17 Grams)",
+   "address": "930 S Gramercy Dr, Los Angeles, CA 90019 (Koreatown / Country Club Park edge)",
+   "unit": "302",
+   "still_active": true,
+   "listing_updated": "Zillow updated 2026-11-30; price cut to $2,200 on Dec 1 (first listed Oct 2025 at $2,493, 148 days on Zillow)",
+   "sqft": "CONFLICT: 735 (Zillow) vs 645 (HotPads, from the same manager's feed)",
+   "base_rent": 2200,
+   "mandatory_fees": "None stated; tenant pays electric and gas. Deposit is 1 month.",
+   "concession": "$1,000 off the first month if signed by Dec 31 2026",
+   "net_effective": "~$2,117 over 12 months",
+   "price_is_net": false,
+   "parking": "1 secured garage space included free for #302",
+   "cats": "Cats and small dogs OK; deposit/rent not stated",
+   "in_unit_wd": "unverified",
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "None (GoldStream Capital LLC, a verified HotPads listing; new 4-story building matches the photo). Minimum credit score 680."
+   ],
+   "reviews_summary": "New 17-unit building; no reviews found.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No cases or news found. New construction, so not RSO (AB 1482 likely does not apply until the building is 15 years old).",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Olympic area): 225 total, 70 against persons, 6 robberies, 13 aggravated assaults, 19 thefts from vehicles, 17 vehicle thefts, 2 vehicle crimes coded at lots or garages, 13 burglaries, 16 other larcenies (includes porch and package theft), 0 shooting victims. The address geocoded to the street centroid, which is within ~0.1 mi of the building. City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "SIZE: HotPads lists 302 at 645 sf, under the 700 sf minimum. Zillow says 735.",
+    "LAUNDRY: Zillow says 'In-unit, with washer/dryer hookups'. Confirm the machines are installed, not just hookups.",
+    "The description says 'open layout', so confirm the bedroom has a door",
+    "Slow lease-up (148 days, repeated cuts)"
+   ],
+   "all_in_monthly": "$2,200 + electric/gas (parking free)",
+   "verdict": "confirm first",
+   "reason": "Cheap, new and parking is free, but sq ft (645 vs 735), installed W/D vs hookups, and 'open layout' could each disqualify it.",
+   "listing_url": "https://www.zillow.com/homedetails/930-S-Gramercy-Dr-302-Los-Angeles-CA-90019/457338212_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/e95d903bcb0750221fc0239245761544-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 930 S Gramercy #302",
+     "url": "https://www.zillow.com/homedetails/930-S-Gramercy-Dr-302-Los-Angeles-CA-90019/457338212_zpid/"
+    },
+    {
+     "title": "HotPads - 17 Grams LLC (645 sf)",
+     "url": "https://hotpads.com/17-grams-llc-los-angeles-ca-90019-1n1vhsa/pad"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Lyman Place Apartments",
+   "address": "1118 Lyman Pl, Los Angeles, CA 90029 (East Hollywood, near Santa Monica Blvd / Westmoreland)",
+   "unit": "1118-A",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-11-20 at $2,150, cut to $2,050 Dec 7. Apartments.com updated Dec 15.",
+   "sqft": 740,
+   "base_rent": "2050 (Apartments.com calls it base/gross; Zillow calls it net of the special)",
+   "mandatory_fees": "None. Utilities not included. Deposit from $1,000.",
+   "concession": "5 weeks free on a 14-month lease",
+   "net_effective": "~$1,880 if $2,050 is gross; $2,050 if Zillow is right that it is already net",
+   "price_is_net": "unverified",
+   "parking": "Off-street, $0/mo, 1 vehicle (Apartments.com)",
+   "cats": "Cats OK under 25 lb; $500 deposit per pet, $25/mo cat rent; spay/neuter and pet interview required",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "yes",
+   "scam_flags": [
+    "Explained, not a scam: the Zillow description names '1125 N Westmoreland Ave' because the property is 1118 Lyman Pl + 1121/1125 N Westmoreland (ApartmentIQ/Rentler). Managed by North Oak Real Estate Investments; consistent across Zillow and Apartments.com."
+   ],
+   "reviews_summary": "No reviews on Apartments.com ('No Renter Ratings Yet') or elsewhere.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No cases or news found. Built 1957 (Apartments.com), so RSO-covered and increases are capped.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Rampart/Northeast/Hollywood area): 368 total, 157 against persons, 16 robberies, 31 aggravated assaults, 13 thefts from vehicles, 18 vehicle thefts, 5 vehicle crimes coded at lots or garages, 16 burglaries, 28 other larcenies (includes porch and package theft), 0 shooting victims. Violent counts are elevated (31 aggravated assaults, 16 robberies), consistent with the Santa Monica Blvd / Vermont corridor. City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "W/D described for 'renovated units'; confirm in 1118-A (Zillow lists in-unit)",
+    "Gross vs net price is ambiguous",
+    "The 14-month lease is needed for the special",
+    "Small building, no package room"
+   ],
+   "all_in_monthly": "$2,075 + utilities ($2,050 + $25 cat, free parking); ~$1,905 net if the special is on top of $2,050",
+   "verdict": "top",
+   "reason": "Cheapest all-in in this set: RSO-covered, free parking, $25 cat rent and in-unit W/D. Confirm the bedroom door and whether $2,050 is before or after the special.",
+   "listing_url": "https://www.zillow.com/homedetails/1118-Lyman-Pl-A-Los-Angeles-CA-90029/349980765_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/5d87459be8be781cc8434076127d7497-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 1118 Lyman Pl #A",
+     "url": "https://www.zillow.com/homedetails/1118-Lyman-Pl-A-Los-Angeles-CA-90029/349980765_zpid/"
+    },
+    {
+     "title": "Apartments.com - Lyman Place Apartments",
+     "url": "https://www.apartments.com/lyman-place-apartments-los-angeles-ca/gfc0wfx"
+    },
+    {
+     "title": "Rentler - 1118 Lyman Place / 1121 & 1125 N Westmoreland",
+     "url": "https://rentler.com/places-for-rent/ca/los-angeles/1118-lyman-place/10179036"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Kelsey Apartments",
+   "address": "1408 W Washington Blvd, Los Angeles, CA 90007 (Pico-Union / North University Park)",
+   "unit": "301",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-11-09, updated Dec 10 (35 days)",
+   "sqft": 715,
+   "base_rent": 2195,
+   "mandatory_fees": "None listed",
+   "concession": "unverified: an earlier extract cited a '$1,740 concession over 12 months', but the Dec 15 Zillow page shows none",
+   "net_effective": "2195 (or ~$2,050 if the concession is real)",
+   "price_is_net": false,
+   "parking": "1 assigned space in a gated garage; cost not stated",
+   "cats": "Cats OK; $250 deposit, $25/mo, max 2 (ApartmentFinder; weight limit 25-30 lb)",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "Zillow listing came through a Craigslist feed (CLAW #26106590), typed 'condo', with no manager named. ApartmentFinder lists only 2BR/3BR plans for this 41-unit building, so a 715 sf 1BR is unconfirmed. Tour before paying anything."
+   ],
+   "reviews_summary": "VeryApt 8.3/10 from 3 reviews (all Feb 2019, USC students in a 3BR). Praise: spacious, balconies, skyline views. Complaints: 'Nice inside but not a great area', I-10 freeway noise.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No cases or news found. Built 2012-2013, so not RSO; AB 1482 applies.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Olympic/Rampart area): 357 total, 143 against persons, 13 robberies, 18 aggravated assaults, 15 thefts from vehicles, 32 vehicle thefts, 12 vehicle crimes coded at lots or garages, 5 burglaries, 22 other larcenies (includes porch and package theft), 1 shooting victims. 32 vehicle thefts and 12 vehicle crimes at lots or garages. City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "Student-oriented building near USC (roommate units, party and move-in noise)",
+    "I-10 freeway adjacent",
+    "Whether a 1BR exists and who the lister is",
+    "Parking cost unknown"
+   ],
+   "all_in_monthly": "$2,220 + parking (unknown) + utilities ($2,195 + $25 cat)",
+   "verdict": "confirm first",
+   "reason": "Newer building with full-size W/D, but the 1BR layout and lister are unconfirmed (only 2/3BR plans are published), and the building is student-heavy near the I-10.",
+   "listing_url": "https://www.zillow.com/homedetails/1408-W-Washington-Blvd-APT-301-Los-Angeles-CA-90007/2090545199_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/56aea614e072253d5e74fe6174312a49-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 1408 W Washington #301",
+     "url": "https://www.zillow.com/homedetails/1408-W-Washington-Blvd-APT-301-Los-Angeles-CA-90007/2090545199_zpid/"
+    },
+    {
+     "title": "ApartmentFinder - The Kelsey",
+     "url": "https://www.apartmentfinder.com/California/Los-Angeles-Apartments/The-Kelsey-Apartments"
+    },
+    {
+     "title": "VeryApt - The Kelsey",
+     "url": "https://www.veryapt.com/ApartmentReview-a23690-the-kelsey-los-angeles"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "1809 S Manhattan Pl #6",
+   "address": "1809 S Manhattan Pl, Los Angeles, CA 90019 (Harvard Heights / Adams-Normandie)",
+   "unit": "6",
+   "still_active": true,
+   "listing_updated": "Zillow updated 2026-11-28; first listed Jul 21 2026 at $1,895, raised to $1,945 Sep 15 (146 days on Zillow)",
+   "sqft": 700,
+   "base_rent": 1945,
+   "mandatory_fees": "None stated; landlord pays water and trash",
+   "concession": "none",
+   "net_effective": 1945,
+   "price_is_net": false,
+   "parking": "1 space included (description)",
+   "cats": "Cats and dogs OK; fees not stated",
+   "in_unit_wd": true,
+   "enclosed_bedroom": "unverified",
+   "rso": "no",
+   "scam_flags": [
+    "Low risk. The manager is unnamed, but the address is consistent with an 11-unit 1988 building (LucidRents, owner Chapin). On the map, a trucking company is registered at the same address, probably the owner's business; worth a question. 146 days on market at a low price is unusual. Ask why it hasn't rented, and don't pay before touring."
+   ],
+   "reviews_summary": "LucidRents grade A (5.0/5), no LAHD violations, 2 complaints on record. No other reviews found.",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No cases or news found. Built 1988, so not RSO; AB 1482 caps apply (LucidRents).",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Olympic/Southwest/Wilshire area): 408 total, 162 against persons, 34 robberies, 42 aggravated assaults, 22 thefts from vehicles, 20 vehicle thefts, 22 vehicle crimes coded at lots or garages, 9 burglaries, 35 other larcenies (includes porch and package theft), 1 shooting victims. Violent crime is the highest in this set outside DTLA (34 robberies, 42 aggravated assaults), around the Washington Blvd / Western Ave corridor. City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "Exactly 700 sf, no margin",
+    "Long time on market",
+    "Nearby robbery and assault levels are elevated",
+    "No package room (small building)"
+   ],
+   "all_in_monthly": "~$1,945 + electric/gas (parking included; cat fees unknown)",
+   "verdict": "keep with flags",
+   "reason": "Cheapest base rent with parking included and in-unit W/D, but it is exactly 700 sf, has sat for 146 days, and nearby violent crime is elevated.",
+   "listing_url": "https://www.zillow.com/homedetails/1809-S-Manhattan-Pl-APT-6-Los-Angeles-CA-90019/464031307_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/51a40c9b6288170c0c7bc531fa2c7591-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 1809 S Manhattan #6",
+     "url": "https://www.zillow.com/homedetails/1809-S-Manhattan-Pl-APT-6-Los-Angeles-CA-90019/464031307_zpid/"
+    },
+    {
+     "title": "LucidRents - 1809 S Manhattan Pl",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/los-angeles/1809-s-manhattan-pl-90019"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  },
+  {
+   "name": "Formosa Deco Apartments",
+   "address": "1623 N Formosa Ave, Los Angeles, CA 90046 (Hollywood, Spaulding Square edge)",
+   "unit": "3",
+   "still_active": true,
+   "listing_updated": "Zillow listed 2026-11-30 (14 days); Apartments.com updated Dec 15",
+   "sqft": 700,
+   "base_rent": 2295,
+   "mandatory_fees": "RUBS share of water, sewer, trash and gas (amount not stated) plus tenant-paid electric",
+   "concession": "none",
+   "net_effective": "2295 + RUBS",
+   "price_is_net": false,
+   "parking": "1 spot in a gated, covered carport (Apartments.com); cost not stated",
+   "cats": "Cats and dogs OK; fees not stated",
+   "in_unit_wd": "unverified",
+   "enclosed_bedroom": "unverified",
+   "rso": "yes",
+   "scam_flags": [
+    "None. Long-time manager Stern Property Management (Zillow history back to 2014). Rent rose from $1,895 (2020) to $2,295."
+   ],
+   "reviews_summary": "No reviews found (Apartments.com shows none).",
+   "reddit": "No Reddit threads found (site:reddit.com WebSearch returned nothing for this address or building).",
+   "legal": "No cases or news found. Built 1958, 12 units (Apartments.com), so RSO-covered.",
+   "crime_area": "LAPD NIBRS offenses, Dec 1 2025 - Nov 30 2026, within 0.25 mi (Hollywood/Northeast area): 485 total, 182 against persons, 15 robberies, 38 aggravated assaults, 62 thefts from vehicles, 32 vehicle thefts, 21 vehicle crimes coded at lots or garages, 19 burglaries, 62 other larcenies (includes porch and package theft), 1 shooting victims. Hollywood flats: 62 thefts from vehicles and 38 aggravated assaults. The carport offers less protection than a garage. City average for a 0.25-mi circle is about 91 offenses, 3 robberies, 6 aggravated assaults and 7.5 thefts from vehicles (from the earlier DTLA due-diligence run). LAPD geocodes to the hundred-block, so counts are approximate.",
+   "red_flags": [
+    "W/D: Zillow says in-unit, but Apartments.com's features list omits it, so confirm machines are in unit 3",
+    "RUBS could push the total over $2,300",
+    "Exactly 700 sf",
+    "Open carport, and car break-ins are common nearby",
+    "Lower unit (street-level noise)"
+   ],
+   "all_in_monthly": "~$2,295 + RUBS (likely $50-100; not stated) + electric + any pet rent",
+   "verdict": "keep with flags",
+   "reason": "RSO-covered building with a long-standing manager, but the W/D is unconfirmed on the second source, RUBS is unknown, and it is exactly 700 sf with carport parking.",
+   "listing_url": "https://www.zillow.com/homedetails/1623-N-Formosa-Ave-APT-3-Los-Angeles-CA-90046/2104131908_zpid/",
+   "photo_url": "https://photos.zillowstatic.com/fp/57c77da4ded7b4d98b990d534f2a307d-cc_ft_960.jpg",
+   "sources": [
+    {
+     "title": "Zillow - 1623 N Formosa #3",
+     "url": "https://www.zillow.com/homedetails/1623-N-Formosa-Ave-APT-3-Los-Angeles-CA-90046/2104131908_zpid/"
+    },
+    {
+     "title": "Apartments.com - 1623 N Formosa",
+     "url": "https://www.apartments.com/1623-n-formosa-los-angeles-ca/zs6v0rw"
+    },
+    {
+     "title": "LAPD NIBRS Offenses dataset (data.lacity.org k7nn-b2ep)",
+     "url": "https://data.lacity.org/Public-Safety/LAPD-NIBRS-Offenses-Dataset/k7nn-b2ep"
+    }
+   ]
+  }
+ ]
+}

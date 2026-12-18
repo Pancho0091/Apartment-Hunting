@@ -1,0 +1,41 @@
+[
+ {
+  "name": "The Jasmine Collection (3761 Jasmine Ave) #17",
+  "address": "3761 Jasmine Ave #17, Los Angeles, CA 90034",
+  "neighborhood": "Palms (near Culver City / Mar Vista)",
+  "city": "Los Angeles",
+  "year_built": "1969 (renovated 2020)",
+  "unit": "17",
+  "floorplan": "1BR/1BA",
+  "sqft": "780+ (Zumper building page, 1BR plan; unit #17 sqft not separately shown)",
+  "base_rent": 2241,
+  "mandatory_fees_monthly": "unverified",
+  "fees_detail": "Deposit and application fee 'contact property'; apartments.com lists income 2.5x and credit 650+",
+  "concession": "none listed",
+  "concession_terms": null,
+  "net_effective_monthly": 2241,
+  "price_includes_concession": "unverified",
+  "available_date": "unverified (listed in Zumper Palms pet-friendly results, Dec 11 snapshot)",
+  "parking_monthly": "included per Zumper ('parking included, covered'); apartments.com says assigned parking, cost not given",
+  "cats_allowed": true,
+  "pet_policy": "Zumper: cats and dogs 'Allowed', 'Pets Welcome!'; deposit/pet rent not listed. apartments.com page does not mention pets \u2014 confirm.",
+  "in_unit_wd": true,
+  "wd_type": "combo (apartments.com: 'ALL NEW in-unit 1-in-1 washer and dryer')",
+  "true_1br": "unverified",
+  "income_or_age_restricted": "no",
+  "management_company": "Crescent Canyon Management (Zumper) / Highpoint Real Estate logo (apartments.com) \u2014 inconsistent",
+  "package_handling": "unverified (on-site property manager listed)",
+  "internet": "unverified",
+  "wfh_amenities": "none listed; private balconies/patios on most units",
+  "listing_url": "https://www.zumper.com/address/3761-jasmine-ave-los-angeles-ca-90034-usa",
+  "second_source_url": "https://www.apartments.com/the-jasmine-collection-los-angeles-ca/g97h6vw/",
+  "photo_url": null,
+  "listing_updated": "apartments.com metadata 2026-12-15; Zumper 'updated 5+ days ago' (cached 2026-12-12)",
+  "tier": "candidate",
+  "confidence": "low",
+  "notes": "Found via Zumper Palms pet-friendly search card: '3761 Jasmine Ave #17, 1 bed, $2,241, In-unit laundry'. Detail page shows the 1BR plan at 780+ sqft with W/D in unit, cats allowed, covered parking included, but no rent or availability for #17 specifically. Washer/dryer is an all-in-one combo machine. Two different management names across sources. Not a scam pattern (multi-site, management company), but unit-level price/sqft/bedroom door need a call. Walk score 95."
+ },
+ {
+  "coverage_note": "Sources: Zumper worked well (search pages + building/address detail pages, many are cached copies Oct\u2013Dec 2026; Zumper query-string filters like laundry/cats/max-price are ignored, so I screened neighborhood 'pet-friendly' pages by in-unit tag and checked details). PadMapper detail pages fetch but search-indexed ones were mostly off-market/stale; PadMapper filter pages have no usable URLs. BLOCKED: HotPads (all pages client_error), Trulia rental pages (client_error), Rentals.com (robots unreachable). Screened ~550 listing cards across Zumper LA 1-beds (2 pages), Koreatown, Mid-City West, Mid City, Greater Echo Park, Silver Lake, Highland Park, Eagle Rock, Palms, Mar Vista, West Adams, Long Beach (pet-friendly + 1-beds), Costa Mesa, Huntington Beach, Santa Ana, Anaheim, Garden Grove, Orange, Fullerton, Tustin; plus ~25 detail pages. Only 1 new qualifier (low confidence). Ruled out on detail pages: 4019 Oakwood (650sf), Versailles Koreatown 918 S Oxford (647sf), Park Catalina (666sf), 249 S Coronado (620sf), 425 N Coronado (505sf), 107 S Carondelet (480sf/shared W/D), 1037 E 1st LB (street parking only, laundry unclear), 1026 E Broadway LB (shared laundry), 2301 S Center Santa Ana (1BR on-site laundry), 321 S Orange Santa Ana (640sf), 3524 Chesapeake (546sf), 2620 West Blvd (550sf), 2561 West Blvd (620sf, laundry conflicting), 2621 Hillcrest (394/561sf, shared W/D), 222 S Brookhurst Fullerton (550sf, hookups, occupied), 3743 McLaughlin #2 (700sf but shared laundry, price unclear), 6559 N Figueroa (650sf, no price), 2827 S La Brea #15 (800sf W/D but occupied), 409 N Genesee (occupied/street parking), 1222 N Ave 49 ($2,500, no W/D info). Near-but-over: Cloud Nine, 3567 Chesapeake Ave 90016 (brand-new, 700sf, cats OK, W/D in unit, $2,395 base, only a $250 gift-card special, parking not mentioned) \u2014 fails budget unless negotiated. Shortlist check: Rosemont Heights still $2,100 gross / $1,938 net (2nd month free), unchanged \u2014 no update."
+ }
+]

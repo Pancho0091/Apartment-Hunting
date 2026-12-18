@@ -1,0 +1,396 @@
+{
+ "checked_date": "2026-12-15",
+ "findings": [
+  {
+   "name": "Avant (1420 S Figueroa) - C217",
+   "verdict": "keep with flags",
+   "severity": "medium",
+   "all_in_monthly": "~$2,207 + usage utilities ($2,007 base + $50 cat + ~$150 parking; parking price not on Dec 15 listing). Gross price; no concession applies.",
+   "issues": [
+    "Still listed Dec 15: C217, plan 1F, 728 sf, $2,007, available NOW. The 6-weeks-free special requires a lease START by 12/27/26, so it does not apply to a January start. The $2,007 price is gross.",
+    "Floor plan 1F (rt_img/avant_c217.jpg) shows a fully walled bedroom with a swing door and a W/D closet. Both requirements look OK from the plan, but the image is a plan, not unit-specific.",
+    "C217 is $70-220 cheaper than every similar 1BR in the building (C329 709 sf $2,167; C730 703 sf $2,227). Ask why. It may face the freeway, garage ramp or an alley, or be a low floor.",
+    "Apartments.com rating 1.4/5 (6 of 7 one-star) with no readable text. A 2023 VeryApt review says packages 'sometimes get stolen', and no lockers are documented. Heavy Amazon use is the main risk here.",
+    "Available now, so they must agree to hold it to ~Jan 10-15, or he pays double rent for 2-3 weeks."
+   ],
+   "must_ask_leasing": [
+    "Will you hold C217 for a Jan 10-15 start? If not, is any 700+ sf 1F/1B/1E unit open in January?",
+    "Why is C217 priced below the other units? What does it face?",
+    "Garage parking price, and is it assigned?",
+    "Package lockers or a secured package room? Who has access?",
+    "Any required monthly fees (trash, SCEP, billing) not shown?"
+   ],
+   "sources": [
+    {
+     "title": "Apartments.com - Avant (Dec 2026)",
+     "url": "https://www.apartments.com/avant-los-angeles-ca/dzvg37h"
+    },
+    {
+     "title": "VeryApt - Avant reviews",
+     "url": "https://www.veryapt.com/ApartmentReview-a15998-avant-los-angeles"
+    },
+    {
+     "title": "Essex - Avant",
+     "url": "https://www.essexapartmenthomes.com/apartments/los-angeles/avant/floor-plans-and-pricing"
+    }
+   ]
+  },
+  {
+   "name": "The Hamilton (1041 N Cummings St, Boyle Heights) - Unit 304",
+   "verdict": "keep with flags",
+   "severity": "medium",
+   "all_in_monthly": "~$2,095 + cat rent (unpublished; budget ~$50) + usage utilities = ~$2,145. Trash is included. $1,995 is gross; no concession.",
+   "issues": [
+    "EXISTS / NOT A SCAM (mostly corroborated): the building appears consistently on Apartments.com (updated Dec 15, 2024 build, 18 units, 3 stories, on-site manager), Zillow, ForRent, Rentable and WestsideRentals. A Keller Williams Beverly Hills agent listed unit 301 on MLS ($3,280, now Rented), and another MLS listing from Jul 2025 also describes a new 2024 18-unit building. The building has its own site (thehamiltonplaza.com) that links to an AppFolio listings portal. I did not check permits; LADBS needs form lookups.",
+    "SCAM-HYGIENE FLAGS: the building site's tour contact is a personal Gmail address and a (562) number, while Apartments.com shows (626) 414-1521 and Rentable shows (415) 690-2355 ext. 5. Three different phone numbers is unusual for an 18-unit building.",
+    "Aggregator data is inconsistent: Rentable lists a unit '402' in a 3-story building, and unit 301 is shown as 2bd/1ba 1,048 sf in one place and 2bd/2ba 850 sf in another.",
+    "Price history: the same 707 sf 1BR asked $2,350-$2,500 in 2025 (MLS Jul 2025 $2,500; Rentable $2,350/$2,450). $1,995 now is a 15-20% drop. That could mean a slow lease-up, which is plausible, or bait. Either way, ask.",
+    "Bedroom layout is UNVERIFIED. No floor plan is published, and the marketing copy says 'open layouts'. Confirm the bedroom has walls and a swing door before touring.",
+    "Cat fees are unpublished ('additional fees may apply'). Package handling: no lockers and no front desk.",
+    "One stored MLS listing shows laundry as 'electric and gas hookups', although every rental listing says W/D is in the unit. Confirm the machines are installed in 304."
+   ],
+   "must_ask_leasing": [
+    "Is there a floor plan or photo of 304 showing the bedroom door?",
+    "Cat deposit, pet rent and any pet fee, in writing",
+    "Are the W/D machines installed in 304 (not just hookups)? Full-size or a combo unit?",
+    "Why did the 1BR rent drop from ~$2,350-2,500 to $1,995?",
+    "How are packages handled (locked lobby, mailroom, lockers)?",
+    "Who is the management entity? Apply only through the AppFolio portal linked from thehamiltonplaza.com, after an in-person tour. Never wire money or pay before a tour and a signed lease."
+   ],
+   "sources": [
+    {
+     "title": "Apartments.com - The Hamilton",
+     "url": "https://www.apartments.com/the-hamilton-los-angeles-ca/86mhln1"
+    },
+    {
+     "title": "Zillow - The Hamilton",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/the-hamilton/9TyzVX"
+    },
+    {
+     "title": "The Hamilton official site",
+     "url": "https://thehamiltonplaza.com"
+    },
+    {
+     "title": "Elliman/KW MLS - 1041 N Cummings #301 (Rented)",
+     "url": "https://www.elliman.com/listing/1041-n-cummings-st-301-los-angeles-ca-90033/16776053"
+    },
+    {
+     "title": "Rentable - The Hamilton",
+     "url": "https://www.rentable.co/los-angeles-ca/usc-village-properties-llc-the-hamilton"
+    },
+    {
+     "title": "Ashkon Group MLS mirror - 1041 N Cummings (Jul 2025, $2,500)",
+     "url": "https://ashkongroup.com/ca/los-angeles/1041-n-cummings"
+    }
+   ]
+  },
+  {
+   "name": "Trademark (437 S Hill) - Unit 224",
+   "verdict": "keep with flags",
+   "severity": "medium",
+   "all_in_monthly": "Gross $2,556 ($2,331 incl ~$15 fees + $50 cat + $175 unreserved parking). If 6 weeks free applies on a 12-month lease: ~$2,267. With the $1,500 look & lease spread over 12 months: ~$2,142.",
+   "issues": [
+    "Still listed Dec 15 on Zillow: 224, 718 sf, $2,331 total, available now. Base is over the $2,300 cap, so this unit depends on the special.",
+    "The special '6 weeks free + $1,500 look & lease on select residences' is live on Bozzuto's site with no deadline or lease term stated. Nothing shows that it covers 224.",
+    "The bedroom is confirmed enclosed with a swing door (unit 224 floor plan, dd_img/tm224.jpg), and there is a W/D closet. Bozzuto reviews are strong, and the concierge is a plus for packages.",
+    "Historic Core / Pershing Square: high street crime and car break-ins nearby."
+   ],
+   "must_ask_leasing": [
+    "Does 6 weeks free + $1,500 apply to 224 for a mid-January start, and on what lease term?",
+    "Is $2,331 base + fees, or already net of anything?",
+    "Parking: $175 unreserved vs $225 reserved, confirm",
+    "Concierge package acceptance or lockers?"
+   ],
+   "sources": [
+    {
+     "title": "Zillow - Trademark",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/trademark/9TyMR6"
+    },
+    {
+     "title": "Bozzuto - Trademark",
+     "url": "https://bozzuto.com/apartments-for-rent/ca/los-angeles/trademark"
+    }
+   ]
+  },
+  {
+   "name": "Wilshire Valencia (1515 Wilshire) - Unit 207",
+   "verdict": "keep with flags",
+   "severity": "high",
+   "all_in_monthly": "Gross $2,128 ($1,948 + $25 valet trash + ~$5 billing + $50 cat + $100 parking) + usage utilities. With '2 months free' on 12 months: ~$1,803. RentCafe says 'This listing displays base rent', so $1,948 is gross.",
+   "issues": [
+    "W/D is STILL CONTRADICTORY. RentCafe (Dec 15) and the Apartments.com amenities list say 'In Unit Washer & Dryer'. But the Apartments.com FAQ says it 'does not offer in-unit laundry', and its fee table lists a 'Laundry Care Center' charge. The 1x1B plan (rt_img/wv_1b.png) shows a small square by the bath that may be a stacked W/D, but it is not labeled. This is a non-negotiable requirement, so confirm with a photo before touring.",
+    "Management appears to have moved to GREYSTAR: Greystar hosts the property page, and directories say 'Wilshire Valencia by Greystar'. The DD named SRG. Greystar is also a RealPage-litigation defendant, and its fee practices vary.",
+    "The special is inconsistent: RentCafe shows '2 Months Free, offers vary by floor plan', while an Oct Apartments.com copy said no specials. Get it in writing for 207.",
+    "The bedroom looks enclosed with a door on the plan image.",
+    "About 0.4 mi from MacArthur Park (drug market, Oct 2026 shooting). High robbery and assault counts within 0.25 mi.",
+    "Available Dec 22, so they need to hold it ~3 weeks."
+   ],
+   "must_ask_leasing": [
+    "Does unit 207 have a washer AND dryer installed? Send a photo.",
+    "Does 2 months free apply to 207 for a Jan 10-15 start? Lease term? Is it taken off the first months, or spread over the lease?",
+    "Is the property now managed by Greystar? Any fee changes?",
+    "Parking $100 assigned, confirm; package lockers?"
+   ],
+   "sources": [
+    {
+     "title": "RentCafe - Wilshire Valencia",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/wilshire-valencia0/default.aspx"
+    },
+    {
+     "title": "Apartments.com - Wilshire Valencia",
+     "url": "https://www.apartments.com/wilshire-valencia-los-angeles-ca/h4511e3/"
+    },
+    {
+     "title": "Greystar - Wilshire Valencia",
+     "url": "https://greystar.com/properties/los-angeles-ca/wilshire-valencia"
+    }
+   ]
+  },
+  {
+   "name": "Glo (1050 Wilshire)",
+   "verdict": "keep with flags",
+   "severity": "medium",
+   "all_in_monthly": "Replacement unit: $2,181 + $45 cat + parking (unpublished; ~$150-200) = ~$2,376-2,426 + any Equity/Vivmark trash/utility fees.",
+   "issues": [
+    "Unit A-409 (730 sf, $2,231, Jan 9) is NO LONGER on the official site. The site now shows a 777 sf 1BR + den/study, floor 4, $2,181 (12-mo), available 1/9/2027, with no special tag. That is a better unit and price, but the unit number is not shown. Also listed: 763 sf, floor 2, $2,257, available now, with a special tag.",
+    "Management is now 'Vivmark Residential', the merged AvalonBay + Equity REIT (2026 merger), not a sale to an unknown operator. Pet and fee policies may be harmonized, so get current cat terms in writing ($500 deposit / $45 per month were from HotPads).",
+    "The 730 sf plan image (rt_img/glo_730.png) shows a walled bedroom with a door and a W/D closet. The 777 sf den plan has not been verified. Confirm the den is extra space and the bedroom is still enclosed.",
+    "Aggregator reviews from 2026 mention lost packages, roaches and dirty elevators. There were 6 shooting victims within 0.25 mi in the last 12 months."
+   ],
+   "must_ask_leasing": [
+    "Unit number for the 777 sf floor-4 Jan 9 unit; send the floor plan",
+    "Current Vivmark cat policy and fees",
+    "Parking price",
+    "Required monthly fees (trash/pest/utility billing)",
+    "How the front desk handles packages, and whether there are lockers"
+   ],
+   "sources": [
+    {
+     "title": "Glo - official (Vivmark/Equity)",
+     "url": "https://www.equityapartments.com/los-angeles/mid-city-west/glo-apartments"
+    },
+    {
+     "title": "Bisnow - Vivmark merged entity",
+     "url": "https://www.bisnow.com/news/national/multifamily/vivmark-becoming-largest-us-apartment-reit-reveals-merged-entity-details"
+    }
+   ]
+  },
+  {
+   "name": "Jia (639 N Broadway) - One B, floor 5 (1-502)",
+   "verdict": "keep with flags",
+   "severity": "medium",
+   "all_in_monthly": "$2,222 + $45 cat + parking (unpublished) + Equity/Vivmark utility/trash fees = likely ~$2,400-2,500 all-in. No special on 1BRs (official site, Dec 15).",
+   "issues": [
+    "Still listed Dec 15: One B, 700 sf, floor 5, $2,222, available 12/15. This matches 1-502. It is exactly 700 sf, so there is no margin.",
+    "The official site shows NO special for 1BRs. The DD's 'up to 1/2 month free' was from Zillow and is not confirmed.",
+    "The One B plan (rt_img/jia_oneb.png) shows a walled bedroom with a door and a W/D closet. OK.",
+    "Parking is unpublished. Chinatown/DTLA garages are typically $100-200/mo, which could push all-in past $2,300.",
+    "Management changed to Vivmark (Equity merger). There is litigation over Equity's California fee practices (late fees, trash/pest fees). Read the lease addenda.",
+    "Available now, so they need to hold it ~4 weeks."
+   ],
+   "must_ask_leasing": [
+    "Parking price",
+    "Itemized mandatory monthly fees",
+    "Will they hold the floor-5 One B until mid-January?",
+    "Package lockers or concierge?"
+   ],
+   "sources": [
+    {
+     "title": "Jia - official",
+     "url": "https://www.equityapartments.com/los-angeles/chinatown/jia-apartments"
+    },
+    {
+     "title": "Zillow - Jia",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/jia/CkCM7M/"
+    }
+   ]
+  },
+  {
+   "name": "One Santa Fe (300 S Santa Fe) - 1-3-687",
+   "verdict": "keep with flags",
+   "severity": "medium",
+   "all_in_monthly": "Gross ~$2,374 + parking ($2,281 + $43.23 fees + $50 cat; plus $30/yr pet screening). With 1 month free on 12 months: ~$2,184 + parking. Parking is unpublished, so the realistic total is ~$2,330-2,580.",
+   "issues": [
+    "Still listed (RentCafe Dec 15): 1.1F, 713 sf, $2,281+, now. The '+' means the lowest-term price, so the 12-month price may be higher.",
+    "Bedroom enclosure for plan 1.1F is UNVERIFIED. The saved image is plan B9, not 1.1F, and the building also has loft/'FR' plans. Get the 1.1F floor plan.",
+    "The Apartments.com FAQ says 'some units' have in-unit W/D, while the features list says in-home W/D. Confirm for 1-3-687.",
+    "'Some units at this property may be income restricted.' The DD's reasoning that this unit is market-rate is plausible. Oct pricing for 1.1F units was $2,115-2,226, so $2,281 is normal, not an outlier.",
+    "No 2025-26 incident news was found at 300 S Santa Fe. The Aug 2026 LAFD fire was at 900 S Santa Fe, a different address. Car break-ins in the area are high."
+   ],
+   "must_ask_leasing": [
+    "1.1F floor plan: bedroom walls and door?",
+    "Confirm W/D is in 1-3-687 and the unit is market-rate",
+    "12-month price for 1-3-687 and whether 1 month free + $1,000 applies with a January start",
+    "Parking price"
+   ],
+   "sources": [
+    {
+     "title": "RentCafe - One Santa Fe",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/one-santa-fe-residential/default.aspx"
+    },
+    {
+     "title": "Apartments.com - One Santa Fe",
+     "url": "https://apartments.com/one-santa-fe-los-angeles-ca/4q9v7cl"
+    },
+    {
+     "title": "LAFD - 900 S Santa Fe fire 8/5/2026 (different address)",
+     "url": "https://lafd.org/alert/knockdown-structure-fire-08052026-inc1222"
+    }
+   ]
+  },
+  {
+   "name": "Courtyard at La Pat Place (Westminster) - Unit 01",
+   "verdict": "keep with flags",
+   "severity": "medium",
+   "all_in_monthly": "~$2,322 + carport fee (unpublished) + usage utilities ($2,272 + $50 cat). Gross; no special.",
+   "issues": [
+    "Still listed: unit 01, $2,272, now (RentCafe 'updated today'). The Oct Apartments.com copy had the same plan at $2,197, so the price has RISEN about $75.",
+    "W/D wording is cleaner than the DD found. RentCafe now shows 'In Home Washer and Dryer' with the 'select units' asterisk tied to community amenities, and the Apartments.com FAQ says units have in-unit W/D. Still confirm for unit 01.",
+    "Sqft (700) comes only from Apartments.com, so there is zero margin. 1963 building; the one review flags noise. 'Unit 01' is likely ground floor.",
+    "No floor plan was found (only a kitchen photo), so the bedroom enclosure is unverified, though older 1963 1BRs are almost always walled.",
+    "No staff or lockers for packages."
+   ],
+   "must_ask_leasing": [
+    "Is there a W/D in unit 01? Full-size or combo?",
+    "Carport fee",
+    "Sqft of unit 01, and is it ground floor?",
+    "Where are packages left?"
+   ],
+   "sources": [
+    {
+     "title": "RentCafe - La Pat Place",
+     "url": "https://www.rentcafe.com/apartments/ca/westminster/courtyard-apartments-at-la-pat-place/default.aspx"
+    },
+    {
+     "title": "Apartments.com - La Pat Place",
+     "url": "https://www.apartments.com/courtyard-apartments-at-la-pat-place-westminster-ca/fsx5hyr/"
+    }
+   ]
+  },
+  {
+   "name": "Urban Village (1081 Long Beach Blvd, Long Beach)",
+   "verdict": "downgrade",
+   "severity": "medium",
+   "all_in_monthly": "~$2,390-2,541 ($2,285-2,311 + ~$5 billing + $50-75 cat + $50-150 parking) + usage utilities.",
+   "issues": [
+    "The building site's A3 range is $2,285-$2,639. The low end is probably the longest term, and the per-unit aggregator prices are over the cap ($2,311/$2,316). No special.",
+    "A3 plan image (rt_img/uv_a3.jpg): the wall between living room and bedroom shows an offset segment that looks like a SLIDING or pocket door, not a swing door. The brief excludes sliders. Verify.",
+    "An Apartments.com single-unit page (unit 0419, $1,910, updated Dec 15) lists 'Laundry Facilities' rather than in-unit. Probably sloppy data, but confirm for the specific unit.",
+    "Management is unclear: SRG vs Pinnacle (RentCafe 'pinn-shell' URL). A Line trains run in the street with bells."
+   ],
+   "must_ask_leasing": [
+    "What kind of bedroom door does A3 have?",
+    "12-month price for #0427 (Jan 16)",
+    "Pet rent $50 vs $75 for a cat; parking tier"
+   ],
+   "sources": [
+    {
+     "title": "Urban Village floorplans",
+     "url": "https://www.urbanvillagelb.com/floorplans"
+    },
+    {
+     "title": "Apartments.com - unit 0419",
+     "url": "https://www.apartments.com/1081-long-beach-blvd-long-beach-ca-unit-0419/05hyfl2"
+    }
+   ]
+  },
+  {
+   "name": "South Park by Windsor (939 S Hill) - Unit 412",
+   "verdict": "downgrade",
+   "severity": "medium",
+   "all_in_monthly": "$2,546 ($2,275 + $6.49 fees + $75 pet rent + $190 parking) + usage utilities (+$15.75 if he uses Windsor's insurance). No special. Over budget all-in.",
+   "issues": [
+    "Still listed: 412 (A4, 752-789 sf), $2,275+, now. No concession, so the all-in is about $250 over $2,300.",
+    "The A4 plan (rt_img/sp_a4.jpg) shows an enclosed bedroom with a swing door and a W/D closet. Full-size W/D per Windsor.",
+    "Highest garage and car-crime numbers in the set. A Nov 2025 shots-fired standoff at Broadway Palace (9th & Broadway) was about one block away.",
+    "The RentCafe pet section no longer lists the $75 pet rent; confirm it."
+   ],
+   "must_ask_leasing": [
+    "Any move-in special for a January start?",
+    "Pet rent amount",
+    "Garage security"
+   ],
+   "sources": [
+    {
+     "title": "RentCafe - South Park by Windsor",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/south-park-by-windsor/default.aspx"
+    },
+    {
+     "title": "LucidRents - 939 S Hill",
+     "url": "https://lucidrents.com/CA/Los-Angeles/building/downtown/939-s-hill-st"
+    },
+    {
+     "title": "ABC7 - Broadway Palace shooting report Nov 2025",
+     "url": "https://abc7.com/post/lapd-responds-apartment-building-report-of-shooting/18147539/"
+    }
+   ]
+  },
+  {
+   "name": "1400 FIG (1400 S Figueroa) - Unit 218 (B7)",
+   "verdict": "downgrade",
+   "severity": "medium",
+   "all_in_monthly": "Gross $2,535 ($2,325 + $35 cat + $175 parking). Only if the 6 weeks free plus 3 months free parking from Point2 applies: ~$2,200.",
+   "issues": [
+    "Availability RESOLVED: Apartments.com (Dec 15) lists B7 unit 218, 729 sf, $2,325, available now.",
+    "Apartments.com (Dec 15) shows NO special. The 6-week concession comes only from Point2. Without it, base is $25 over the cap.",
+    "The B7 plan image (rt_img/fig_b7.jpg) shows an enclosed bedroom with a door and a W/D closet. W/D is in every home.",
+    "No lockers ('package service' only)."
+   ],
+   "must_ask_leasing": [
+    "Is the 6-weeks-free special still active for 218 with a January start?",
+    "Will you hold 218 until mid-January?"
+   ],
+   "sources": [
+    {
+     "title": "Apartments.com - 1400 FIG",
+     "url": "https://www.apartments.com/1400-fig-apartments-los-angeles-ca/838zj23/"
+    }
+   ]
+  },
+  {
+   "name": "Sofi Laguna Hills - Unit 09-251",
+   "verdict": "downgrade",
+   "severity": "medium",
+   "all_in_monthly": "$2,338 + $40 cat + parking (unpublished) + unit fees = $2,378+ gross. The $1,000 look & lease is one-time, worth ~$83/mo over 12 months, so ~$2,295 + parking and fees. Realistically over $2,300.",
+   "issues": [
+    "Base is $2,338 (over the cap) and the only concession is a one-time $1,000 with 'restrictions apply'. Any parking or required fee pushes it over budget.",
+    "W/D is a standard amenity with no qualifier, and the plan image (rt_img/sofi_a.jpg) shows a W/D closet and an enclosed bedroom. OK.",
+    "Management is listed as PUI on RentCafe and Willow Bridge elsewhere. No negative news found."
+   ],
+   "must_ask_leasing": [
+    "Carport or garage price",
+    "Mandatory monthly fees",
+    "Does look & lease apply to a mid-January move-in?"
+   ],
+   "sources": [
+    {
+     "title": "RentCafe - Sofi Laguna Hills",
+     "url": "https://www.rentcafe.com/apartments/ca/laguna-hills/sofi-laguna-hills-2/default.aspx"
+    }
+   ]
+  }
+ ],
+ "cross_cutting": [
+  "All-in cost is what breaks the budget, not base rent. Unpublished parking ($100-225) sinks Jia, Glo, One Santa Fe, South Park and 1400 FIG. Get the parking price before touring.",
+  "'Available now' units (Avant, Jia, One Santa Fe, Trademark, South Park, 1400 FIG, Hamilton, La Pat) need a hold to Jan 10-15. Large buildings usually hold only about 2 weeks. Ask before touring.",
+  "Avant's and other DTLA move-in specials have deadlines (Avant: lease start by 12/27). Confirm that any special applies to a JANUARY start before counting it.",
+  "Equity is now Vivmark Residential (merged with AvalonBay in 2026). Glo and Jia policies may change. Wilshire Valencia now appears to be run by Greystar, not SRG.",
+  "RentCafe '+' prices are the lowest-term price. Always ask for the 12-month price.",
+  "Package handling is weak at almost every pick. Only Trademark (concierge) and Urban Village (lockers) show a real solution.",
+  "Hamilton: use scam hygiene. Tour in person, verify the manager on site, apply only through the AppFolio portal linked from the official site, and pay nothing before a signed lease."
+ ],
+ "final_ranking": [
+  "Avant",
+  "The Hamilton",
+  "Trademark",
+  "Wilshire Valencia",
+  "Glo",
+  "Jia",
+  "One Santa Fe",
+  "Courtyard at La Pat Place",
+  "1400 FIG",
+  "Urban Village",
+  "South Park by Windsor",
+  "Sofi Laguna Hills"
+ ]
+}

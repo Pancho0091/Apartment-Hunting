@@ -1,0 +1,184 @@
+{
+ "region": "Orange County - coastal/south/central (Costa Mesa, HB, Irvine, Newport, Seal Beach, Los Alamitos, Lake Forest, Mission Viejo, Laguna Niguel/Hills, Aliso Viejo, RSM, SJC, Dana Point, San Clemente)",
+ "candidates": [
+  {
+   "name": "Sofi Laguna Hills",
+   "address": "24555 Los Alisos Blvd, Laguna Hills, CA 92653",
+   "neighborhood": "Laguna Hills (near Laguna Hills Mall / I-5)",
+   "city": "Laguna Hills",
+   "year_built": 1978,
+   "unit": "09-251 (also 09-150 $2,338 avail Dec 18; 11-266 $2,345 now)",
+   "floorplan": "1 Bed / 1 Bath A",
+   "sqft": 736,
+   "base_rent": 2338,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "Zillow: 'Price may not include required fees and charges'; cost calculator did not load. Not itemized anywhere found.",
+   "concession": "Look & Lease $1,000 off",
+   "concession_terms": "'Restrictions apply. Applies to new move-ins only.' No end date or lease-term requirement published.",
+   "net_effective_monthly": 2255,
+   "price_includes_concession": false,
+   "available_date": "Now (09-251); Dec 18 (09-150)",
+   "parking_monthly": "unverified (assigned, carport and garages listed; no prices)",
+   "cats_allowed": true,
+   "pet_policy": "Cats allowed, max 2 per apartment, $50/mo pet rent per Zillow (earlier copy said $40), must be litter-trained and indoor; no pet deposit listed",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "Sofi (Prime/Sofi brand)",
+   "package_handling": "package acceptance (prior pass); not on current Zillow page",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.zillow.com/apartments/laguna-hills-ca/sofi-laguna-hills/5XjxRd",
+   "second_source_url": "https://www.rentcafe.com/apartments/ca/laguna-hills/sofi-laguna-hills-2/default.aspx",
+   "photo_url": "https://photos.zillowstatic.com/fp/354b6ad95d8797ebfc2eb8e4bbb98572-o_a.jpg",
+   "listing_updated": "Zillow stored copy 2026-12-13; RentCafe search 2026-12-14 still shows 1 bd $2,338+",
+   "tier": "near_miss",
+   "confidence": "medium",
+   "notes": "Re-checked Dec 14: unchanged price, 12 1BR units listed ($2,338-$2,603). 'In Unit: Washer And Dryer' with no select-unit qualifier. Net $2,255 assumes a 12-month lease and $1,000 spread over it; required monthly fees unknown and could push all-in over $2,300. Must confirm fees, parking cost and that look-and-lease applies for a mid/late-January start."
+  },
+  {
+   "name": "Campana Crown Valley Apartments",
+   "address": "26891 La Alameda, Mission Viejo, CA 92691",
+   "neighborhood": "Crown Valley / Oso Pkwy",
+   "city": "Mission Viejo",
+   "year_built": "2001 (apartments.com/Zillow); RentCafe says 1998",
+   "unit": "14-4104",
+   "floorplan": "A2",
+   "sqft": 751,
+   "base_rent": 2280,
+   "mandatory_fees_monthly": 225,
+   "fees_detail": "Fairfield 2026 fee schedule (from pass 2): Technology Package $123 (cable+internet), Trash $56, Valet Trash $31, HOA allocation $8.42, Utility admin $4.50, Pest $2 = ~$225 required, plus usage-billed utilities. A possible $75 amenity fee appeared on an Oct apartments.com copy (unverified). Apartments.com now headlines '$2,880+ total monthly' for the building, which suggests total costs well above base.",
+   "concession": "none",
+   "concession_terms": "Zillow Dec 13-14 lists no specials",
+   "net_effective_monthly": 2505,
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "Unassigned lot ~$25/vehicle/year permit (pass 2); garage $200/mo or reserved $150/mo optional",
+   "cats_allowed": true,
+   "pet_policy": "Cats allowed, max 2; $50/mo per cat; $500 deposit per cat; animal addendum required",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "Fairfield",
+   "package_handling": "unverified",
+   "internet": "Included in mandatory $123 tech package (cable + internet)",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.zillow.com/apartments/mission-viejo-ca/campana-crown-valley-apartments/5XjQS5/",
+   "second_source_url": "https://www.rentcafe.com/apartments/ca/mission-viejo/campana-crown-valley-apartments/default.aspx",
+   "photo_url": null,
+   "listing_updated": "Zillow 2026-12-14 (14-4104 $2,280 still Now); RentCafe search 12/14 '1 bd $2,282+'",
+   "tier": "candidate",
+   "confidence": "medium",
+   "notes": "Only verified unit with base <= $2,300, cats OK and in-unit W/D in this region. But base + required fees = ~$2,505 (+$50 cat rent = ~$2,555) before utilities; the tech package does cover internet. Qualifies on base by the brief's literal rule but not on all-in cost. Next-cheapest 1BR is 874 sf at $2,451."
+  },
+  {
+   "name": "25671 Le Parc, Unit 51 (owner-rented condo)",
+   "address": "25671 Le Parc, Unit 51, Lake Forest, CA 92630",
+   "neighborhood": "Le Parc condo complex",
+   "city": "Lake Forest",
+   "year_built": "1983 (per another Le Parc unit listing)",
+   "unit": "51",
+   "floorplan": "unverified",
+   "sqft": 733,
+   "base_rent": 2300,
+   "mandatory_fees_monthly": "unverified ('Fees may apply')",
+   "fees_detail": "none itemized",
+   "concession": "none",
+   "concession_terms": null,
+   "net_effective_monthly": 2300,
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "unverified (other Le Parc listings show 'Surface Lot' or blank)",
+   "cats_allowed": "unverified",
+   "pet_policy": "unverified for #51. Two other Le Parc units (#3) list 'No Pets Allowed'.",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": "unverified (listed 1 bd/1 ba)",
+   "income_or_age_restricted": "unverified (none mentioned)",
+   "management_company": "private owner/agent (unverified)",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.zillow.com/b/25671-le-parc-lake-forest-ca-5XmMVv/",
+   "second_source_url": "https://www.apartments.com/25671-le-parc-lake-forest-ca-unit-3/5ffjpdm",
+   "photo_url": "https://photos.zillowstatic.com/fp/f24af2da558209eea36769db94471c39-cc_ft_960.webp",
+   "listing_updated": "Zillow (Dec 13-14 copy) still lists #51 at $2,300, Now",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "Re-checked Dec 14: Zillow still has no pet, laundry or parking data for #51. Other Le Parc units list a washer/dryer but 'No Pets Allowed' and surface-lot parking. Cats, W/D and parking are all unverified, so this cannot be a top pick without a call."
+  }
+ ],
+ "ruled_out": [
+  {
+   "name": "The Huntington (Essex), 8400 Edinger Ave, Huntington Beach",
+   "reason": "Zillow Dec 13: 700 sf 1BRs are E201 $2,307 (Jan 11), N102 $2,357, H207 $2,389, Z103 $2,427, H104 $2,467, with no special. Base is over $2,300 and there is no concession, so it is not a near miss. In-unit W/D is still unclear: apartments.com lists both 'Washer/Dryer' and 'Laundry Facilities', and Essex's amenities page doesn't mention laundry. Cats OK ($50/mo, $500 deposit, up to 2 pets)."
+  },
+  {
+   "name": "eaves Huntington Beach, 6700 Warner Ave",
+   "reason": "Avalon site: all 750 sf 1BRs are $2,480-$2,490 (15-month lease), with no unit special. Cats OK; in-unit W/D. Fails price."
+  },
+  {
+   "name": "Avila at Rancho Santa Margarita (Greystar)",
+   "reason": "RentCafe Dec 14: 1BR from $2,320 (apartments.com shows $2,471+). There's no rent concession. Required monthly fees per the Greystar cost table: HOA $95 + doorstep trash $28 + pest $2 + utility billing $7.03 = ~$132, plus usage utilities. Has full-size in-unit W/D; cat terms aren't stated ('Pet Friendly'). Fails price."
+  },
+  {
+   "name": "Villas Antonio, Rancho Santa Margarita",
+   "reason": "apartments.com: 719 sf Plan Three is $2,565 and 672 sf is $2,560+. The special is unspecified. Cats max 1, $50/mo. Fails price."
+  },
+  {
+   "name": "Cortesia at Rancho Santa Margarita (Essex)",
+   "reason": "apartments.com: Venice 835 sf is $2,669-$2,679 (now / Jan 12), and Siena is 615 sf ($2,409+). No special. Fails price/size."
+  },
+  {
+   "name": "eaves Mission Viejo, 24950 Via Florecer",
+   "reason": "Zillow: 750 sf 1BRs are $2,250, and there is '1 month off if lease starts by 12/31'. However, Zillow lists only 'On-site Laundry', Avalon lists only on-site laundry, and apartments.com features no W/D, so in-unit W/D is very likely absent. Cats welcome. Worth one call only to confirm laundry."
+  },
+  {
+   "name": "eaves South Coast, 555 Paularino Ave, Costa Mesa",
+   "reason": "Avalon: 735-750 sf 1BRs are $2,500-$2,595 (15-month lease). Fails price."
+  },
+  {
+   "name": "Saddleback Ranch, Mission Viejo",
+   "reason": "750-774 sf at $2,099+ and cats allowed, but only community 'Laundry Facilities' are listed (no in-unit W/D; matches prior finding)."
+  },
+  {
+   "name": "Huntington Gardens, 4901 Heil Ave, Huntington Beach",
+   "reason": "850 sf at $2,325 (price cut 12/03), and cats are allowed, but laundry is 'on-site laundry facilities' and parking is carport only. Fails W/D."
+  },
+  {
+   "name": "25671 Le Parc #3, Lake Forest",
+   "reason": "686 sf, $2,390-$2,500, 'No Pets Allowed'. Fails cats/size."
+  },
+  {
+   "name": "9732 Pettswood Dr, Huntington Beach",
+   "reason": "A room in a shared 3BR condo (Sept listing). Not a private apartment."
+  },
+  {
+   "name": "24371 El Pilar #140, Laguna Niguel",
+   "reason": "Has an in-unit stackable W/D, but it is 673 sf at $2,350. Fails size."
+  },
+  {
+   "name": "20702 El Toro Rd #72 (River Oaks), Lake Forest",
+   "reason": "610 sf, furnished, $2,300. Fails size."
+  },
+  {
+   "name": "Sub-$2,000 Irvine/Lake Forest '1BR' condos on apartments.com/Craigslist (68 Eagle Point, 2 Redhawk, 161 Coyote Brush, 113 Pacer, 21496 Firwood, Portola Springs $1,650)",
+   "reason": "Priced as rooms or likely scams (Craigslist 'Furnished 1Bed near Valley College and UC Irvine' reposts). None lists sqft or W/D; not pursued."
+  },
+  {
+   "name": "San Clemente / Dana Point owner rentals",
+   "reason": "Homes.com 1BR list: everything 700+ sf is $2,800+ (217 Avenida Del Mar #3, 728 sf, $2,800, has no laundry on site). Units under $2,500 are 400-578 sf."
+  },
+  {
+   "name": "Laguna Niguel apartment communities (IMT, Blu, Apex, Palms, Hanover, Vilara, Skye)",
+   "reason": "1BRs start at $2,404-$2,845+. Nothing at or under $2,300 with W/D."
+  },
+  {
+   "name": "Costa Mesa (Bay Breeze $2,235+, Westbay Eldon $2,250+, Apex Wilson $2,150+, Harbor Village $2,095+)",
+   "reason": "Starting prices from homes.com Sept copy. These are older complexes with on-site laundry where stated, and none showed in-unit W/D. Costa Mesa W/D-filtered apartments.com search returned no qualifying Costa Mesa units."
+  }
+ ],
+ "notes": "Dec 14 recheck of 8 prior leads, plus a sweep of apartments.com '1BR under $2,300 + W/D' filters (Costa Mesa, HB, Lake Forest, Mission Viejo, Irvine, Laguna Niguel), homes.com 1BR rental lists (Mission Viejo, Laguna Niguel, San Clemente, HB, Costa Mesa), RentCafe RSM/Costa Mesa, and Craigslist OC (cats + laundry filter). No new qualifying unit was found. The OC W/D filters mostly return Corona/Murrieta/Westminster or room shares. Owner-rented condos with in-unit W/D and a garage in budget did not turn up: 700+ sf condo 1BRs in Lake Forest/Laguna Niguel/Mission Viejo/San Clemente are $2,500-$3,300, and the cheap ones are under 700 sf or say no pets. Best options: Sofi Laguna Hills (near miss, ~$2,255 net on a 12-month lease; fees unknown) and Campana Crown Valley ($2,280 base, but ~$2,505 with required fees). Le Parc #51 is still entirely unverified on cats, W/D and parking. Many sources were stored copies (Zillow Dec 13; some homes.com Sept-Oct), and dates are noted per item. Huntington Vista ($2,298+), Huntington Parkside ($2,095+), Delaware Pines ($2,200+) and Woodlake HB ($2,150+) were seen only as starting prices and not checked for in-unit W/D (older complexes; probably not)."
+}

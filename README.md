@@ -1,11 +1,14 @@
 # Apartment Search 2027
 
-Markets: **Los Angeles** (120 listings, 46 neighborhoods), **Seattle** (20 / 15) and **New York** (11 / 17),
+Markets: **Los Angeles** (297 listings, 46 neighborhoods), **Seattle** (20 / 15) and **New York** (11 / 17),
 switchable with the tabs at the top of the tool. Same requirements everywhere.
 
-A web app for finding a 1BR (700+ sq ft, rent ≤ $2,300 after specials, in-unit W/D, central AC,
-dishwasher, parking, package handling) in LA, Long Beach and Orange County, before The Jayne lease
-ends on 2027-01-29.
+A web app for finding a 1BR in LA, Long Beach and Orange County before The Jayne lease ends on
+2027-01-29 (written notice due 2026-12-30).
+
+**Requirements (updated Dec 2026):** cats allowed (non-negotiable), in-unit washer and dryer, an enclosed
+bedroom, 700+ sq ft, parking, ≤ $2,300 a month after specials, no income or age limits. Central AC,
+dishwasher and package handling are no longer requirements.
 
 **Open `Apartment-Search-2027.html` in any browser.** It is one self-contained file: all listing and
 neighborhood data is embedded, nothing is hosted. Statuses, notes and listings you add are saved in that
@@ -28,6 +31,12 @@ browser; use Export / Import at the bottom of the page to back them up or move t
 - `screenshots/` — current look of every view.
 - `data/buildings.json`, `data/neighborhoods.json` — merged data the app loads.
 - `data/prior/` — the Oct 14 2026 search from the earlier chat.
+- `data/research/dec2026/` — the Dec 2026 sweeps (cats + in-unit W/D required): `apartments.json`
+  (50 vetted candidates with tier, estimated monthly cost, cat policy, reviews, legal records, LAPD crime
+  within ¼ mile and what to ask before touring), `ruled_out.json` (80 buildings with neighborhood, price,
+  missing requirements and reason) and `raw/` (search, due-diligence and red-team outputs). `build_data.py`
+  merges them last: matching listings are updated, new ones added near their neighborhood's center, and
+  ruled-out buildings fail with the reason. The "December picks" chip shows only these listings.
 - `data/research/` — raw research: neighborhood reports (`out_*`), requirement checks (`verified_*`),
   resident reviews (`reviews_out_*`).
 - `scripts/build_data.py` — merges the above: `python3 -I scripts/build_data.py data/research`.
@@ -36,7 +45,12 @@ browser; use Export / Import at the bottom of the page to back them up or move t
   into `data/buildings-<market>.json` and `data/neighborhoods-<market>.json`; maps from `scripts/build_geo_market.py`.
 - Rebuild the tool after any data change: `python3 -I scripts/build_html.py`.
 
-## Data limits (Oct 15 2026)
+## Data limits (Oct 15 2026; Dec 2026 notes below)
 Research came from web-search snippets; page fetches and Reddit were blocked. Building coordinates are
 hand-placed estimates, drive times are estimates, and per-capita crime rates are missing for most areas.
 Unit prices and specials date from Oct 14 and will change before a January move.
+
+Dec 2026: sources were the Zillow connector, Apartments.com, Zumper, Redfin, RentCafe, Apartment List,
+Westside Rentals, Craigslist, property-manager portals and owners' sites. HotPads, Trulia, Realtor.com,
+Reddit and Facebook could not be read. New listings are placed at their neighborhood's center (no geocoder),
+and most "enclosed bedroom" values are not confirmed — ask before touring.

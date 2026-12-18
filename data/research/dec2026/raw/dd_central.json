@@ -1,0 +1,746 @@
+{
+ "checked_date": "2026-12-15",
+ "notes": "Reddit is blocked for direct fetch and WebSearch returned no reddit.com threads for any building. Yelp is robots-blocked. LAHD property activity reports require a form submission and were not checked. Apartments.com review text was not exposed in fetches, only rating distributions.",
+ "buildings": [
+  {
+   "name": "The Hamilton",
+   "address": "1041 N Cummings St, Los Angeles, CA 90033 (Boyle Heights / Lincoln Heights edge)",
+   "management_company": "USC Village Properties LLC (owner-manager with an on-site manager). The name aside, I found nothing showing this LLC is affiliated with the University of Southern California; USC's own 'USC Village' is a different property.",
+   "reviews": {
+    "summary": "No resident reviews exist anywhere I checked (Apartments.com: 'No Renter Ratings Yet'; Zillow, ForRent, Rentable, WestsideRentals: none). It is a brand-new (2024), 18-unit, 3-story building, so the lack of reviews is expected rather than a warning sign.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "none",
+      "count": 0,
+      "date_range": "n/a"
+     }
+    ],
+    "top_complaints": [
+     "None found (no reviews exist)"
+    ],
+    "top_praise": [
+     "Listings: new construction, rooftop lounge, balconies, secure building, elevator, central AC, in-unit W/D"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "I found no lawsuits, news incidents or code cases for 1041 N Cummings St or USC Village Properties LLC. As a 2024 building it is not covered by LA's RSO (pre-Oct-1978 buildings only), and I did not check whether AB 1482 applies. I did not check LAHD records (form submission required).",
+   "crime_area": "LAPD Hollenbeck Division. Boyle Heights' violent crime has trended down since 2022 (Boyle Heights Beat and ABC7 coverage of 2024 declines). I found no incidents reported at or next to the address. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Small 18-unit building with no front desk or package lockers mentioned. Ask how Amazon packages are handled, since a WFH resident will be home but theft from the lobby or doorstep is still a risk.",
+    "No published cat deposit or pet rent. Listings say 'breed restrictions, weight limits, and additional fees may apply', so get the amounts in writing.",
+    "Parking: assigned garage $100/mo (Apartments.com).",
+    "Not student housing: no listing (Apartments.com, Zillow, ForRent, ForRentUniversity, WestsideRentals) mentions students-only, by-the-bed or USC-affiliation rules. It is a standard 12-month lease, though it is marketed near the USC Health Sciences campus and Cal State LA, so some neighbors may be students or medical staff.",
+    "Not checked: freeway or rail proximity and nearby nightlife noise. Visit the site."
+   ],
+   "requirement_recheck": "Cats: allowed (Apartments.com 'Cats Allowed'; Zillow 'cats and small dogs'), fees unpublished. W/D: in-unit (Zillow, ForRent, WestsideRentals 'washer and dryer in every unit'). Unit 304 is 1bd/1ba, 707 sq ft, $1,995, available now. Deposit $1,995, application fee $45. No contradictions found.",
+   "dd_verdict": "green",
+   "dd_reason": "New 2024 owner-managed building with no negative findings and not student-restricted, but I found almost no information: no reviews, and cat fees and package handling still need to be confirmed.",
+   "sources": [
+    {
+     "title": "Apartments.com - The Hamilton",
+     "url": "https://www.apartments.com/the-hamilton-los-angeles-ca/86mhln1"
+    },
+    {
+     "title": "Zillow - The Hamilton",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/the-hamilton/9TyzVX"
+    },
+    {
+     "title": "ForRentUniversity - The Hamilton (2024, 18 units)",
+     "url": "https://forrentuniversity.com/ca/los-angeles/the-hamilton/x6mhmnn"
+    },
+    {
+     "title": "WestsideRentals - 1041 N Cummings St",
+     "url": "https://westsiderentals.com/los-angeles-ca/1041-n-cummings-st-bfzepy9"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    }
+   ]
+  },
+  {
+   "name": "Jia",
+   "address": "639 N Broadway, Los Angeles, CA 90012 (Chinatown)",
+   "management_company": "Equity Residential",
+   "reviews": {
+    "summary": "The only review sources are curated or small. Equity's own testimonial page shows 4.2/5 (about 180-190 curated testimonials from 2014 to Aug 2026, 11 from 2025-26, all positive, praising front desk and leasing staff and maintenance responding 'within 24 hrs'). Zumper shows 8 web reviews from 2019-2025, all 5 stars. VeryApt has 1 review from 2020 (8/10). I could not get independent Google or Yelp data (Yelp blocks fetches). Management replies are not shown.",
+    "ratings": [
+     {
+      "source": "EquityApartments.com (curated testimonials)",
+      "rating": "4.2/5",
+      "count": "~185 shown",
+      "date_range": "2014-2026"
+     },
+     {
+      "source": "Zumper (aggregated web reviews)",
+      "rating": "5/5 (all 8)",
+      "count": 8,
+      "date_range": "2019-2025"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "8.0/10",
+      "count": 1,
+      "date_range": "Dec 2020"
+     }
+    ],
+    "top_complaints": [
+     "No package, noise, security or maintenance complaints in any source I could read. The sources are curated or thin, so this is weak evidence."
+    ],
+    "top_praise": [
+     "Front desk and leasing staff (named staff)",
+     "Quick maintenance",
+     "Pool, spa, gym, lounge",
+     "Reviewer: 'Safe, quiet, amenities, and spacious' (VeryApt 2020)"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "Corporate-level, Equity Residential (EQR): (1) Munguia-Brown v. Equity Residential (N.D. Cal. 4:16-cv-01225). After a June 2023 trial the court found its California late-fee practices unlawful. The case settled for about $22.7M in class payments, with final approval July 24, 2026. (2) A proposed California class action was reported March 2025 alleging unlawful separate pest-control and trash fees. It is an allegation and its status is unknown. (3) RealPage rent-pricing antitrust class action: EQR agreed to pay $56M (SEC filing April 2026) and denies wrongdoing. (4) Earlier LA suits over background-check (investigative consumer report) practices, reported by Bisnow; outcome not checked. I found no building-specific lawsuits, LAHD cases or news incidents. LAHD property activity reports were not checked because the site needs a form submission.",
+   "crime_area": "LAPD Central Division (Chinatown). Chinatown had a run of arson fires in 2024 (ABC7, NBC LA), plus recurring car break-ins and auto thefts typical of the Central and Downtown area. I found no incidents reported at 639 N Broadway itself. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Equity's fee practices: California late-fee case found unlawful, and a separate pest and trash fee suit was filed in 2025. Read the lease addenda for utility, trash and pest charges.",
+    "Cat: up to 3 cats, $45/mo each, $500 deposit (Zillow and Zumper).",
+    "Parking: underground garage, price not published.",
+    "Package handling not stated on the pages I read (the listing page shows a front desk/concierge). Confirm lockers.",
+    "Busy Broadway/Chinatown commercial street, Metro A Line nearby. No noise complaints found."
+   ],
+   "requirement_recheck": "Cats allowed (up to 3). In-unit W/D (Equity: 'in-home washer/dryer' in each home). Unit 1-502 at $2,222. Consistent with the wave-1 data.",
+   "dd_verdict": "green",
+   "dd_reason": "No building-level red flags. Reviews are curated but consistently positive. The only concerns are Equity's corporate fee litigation, so read the lease fee addenda carefully.",
+   "sources": [
+    {
+     "title": "Equity - Jia reviews",
+     "url": "https://equityapartments.com/los-angeles/chinatown/jia-apartments-reviews"
+    },
+    {
+     "title": "Equity - Jia",
+     "url": "https://equityapartments.com/los-angeles/chinatown/jia-apartments"
+    },
+    {
+     "title": "Zumper - Jia",
+     "url": "https://www.zumper.com/apartment-buildings/p13116/jia-historic-cultural-los-angeles-ca"
+    },
+    {
+     "title": "VeryApt - Jia",
+     "url": "https://www.veryapt.com/ApartmentReview-a2585-jia-los-angeles?reviews_page=1"
+    },
+    {
+     "title": "ABC7 - Chinatown arson investigation",
+     "url": "https://abc7.com/post/arson-investigation-underway-witness-reports-seeing-suspect-gas-can-igniting-fires/15932566/"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    },
+    {
+     "title": "ClaimDepot - Equity Residential CA late fee settlement",
+     "url": "https://www.claimdepot.com/settlements/equity-late-fee-settlement"
+    },
+    {
+     "title": "Law360 - Calif. tenants claim REIT charged extra for pests, trash (Mar 2025)",
+     "url": "https://law360.com/real-estate-authority/articles/2317169"
+    },
+    {
+     "title": "Bisnow - REIT's $56M deal extends RealPage settlement wave (Apr 2026)",
+     "url": "https://www.bisnow.com/news/national/multifamily/reits-56m-deal-latest-growing-realpage-class-action-settlement-streak-134156"
+    },
+    {
+     "title": "Bisnow - More LA-area tenants suing Equity Residential over background checks",
+     "url": "https://www.bisnow.com/news/los-angeles/multifamily/more-la-area-tenants-sued-equity-residential-over-background-checks-119378"
+    }
+   ]
+  },
+  {
+   "name": "Mozaic at Union Station",
+   "address": "888 N Alameda St, Los Angeles, CA 90012",
+   "management_company": "Equity Residential",
+   "reviews": {
+    "summary": "Equity's curated page shows 4.3/5 based on 2,831 testimonials. The 7 shown from 2025-26 praise staff and prompt repairs, and there are no management replies. VeryApt shows 8.8/10 from 5 reviews (2019-2024), praising the transit location, rooftop pool and responsive management; the only criticism is 'apartments seemed to be a bit crammed' (2019). Yelp was not reachable (robots-blocked).",
+    "ratings": [
+     {
+      "source": "EquityApartments.com (curated)",
+      "rating": "4.3/5",
+      "count": 2831,
+      "date_range": "to 2026"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "8.8/10",
+      "count": 5,
+      "date_range": "2019-Oct 2024"
+     }
+    ],
+    "top_complaints": [
+     "'apartments seemed to be a bit crammed' (VeryApt 2019)",
+     "Lack of guest parking in the garage (2009 testimonial)"
+    ],
+    "top_praise": [
+     "Next to Union Station and Metro",
+     "Responsive staff and maintenance",
+     "Rooftop pool, food trucks, pet-friendly"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "Corporate-level, Equity Residential (EQR): (1) Munguia-Brown v. Equity Residential (N.D. Cal. 4:16-cv-01225). After a June 2023 trial the court found its California late-fee practices unlawful. The case settled for about $22.7M in class payments, with final approval July 24, 2026. (2) A proposed California class action was reported March 2025 alleging unlawful separate pest-control and trash fees. It is an allegation and its status is unknown. (3) RealPage rent-pricing antitrust class action: EQR agreed to pay $56M (SEC filing April 2026) and denies wrongdoing. (4) Earlier LA suits over background-check (investigative consumer report) practices, reported by Bisnow; outcome not checked. I found no building-specific lawsuits, LAHD cases or news incidents. LAHD property activity reports were not checked because the site needs a form submission. Building-specific planning risk: Metro's Link Union Station (Link US) Final Supplemental EIR noise study (Oct 2025) names Mozaic Apartments as a sensitive receptor. It predicts construction noise above the City's 75 dBA limit at 82 Mozaic units, plus vibration impacts, with 'effects would remain adverse' even after mitigation. The study models a 6-year construction period, with interim work as early as 2026 and full build-out as early as 2031. I did not verify actual construction start dates.",
+   "crime_area": "LAPD Central Division: Union Station, Alameda and Chinatown edge. Typical Downtown-adjacent car break-ins and transit-hub disorder. I found no specific incidents at 888 N Alameda. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Future construction: Link US run-through tracks right next to the building. Projected noise above 75 dBA at 82 units over a multi-year build is a real problem for someone home all day. Ask leasing which side and stack E-412E is on, and whether Metro construction has started or been scheduled.",
+    "Located between rail approaches and the US-101. Expect train and freeway noise; check window orientation.",
+    "Base $2,399 is a near miss (over $2,300).",
+    "Cats: up to 3, $45/mo, $500 deposit.",
+    "Equity fee practices (see legal)."
+   ],
+   "requirement_recheck": "Cats allowed. In-unit W/D confirmed by Equity ('in-home washer and dryer'). Unit E-412E is not shown on Equity's page (it uses floor-plan names), so confirm the unit.",
+   "dd_verdict": "yellow",
+   "dd_reason": "Well-reviewed Equity building, but Metro's Link US EIR projects construction noise above 75 dBA and vibration at 82 Mozaic units over a multi-year build, which is a serious risk for someone working from home.",
+   "sources": [
+    {
+     "title": "Metro Link US Final Supplemental EIR - Noise & Vibration Study (Oct 2025)",
+     "url": "https://libraryarchives.metro.net/DPGTL/eirs/Link%20Union%20Station/2025-10-link-us-final-supplemental-eir-05-final-noise-and-vibration-study.pdf"
+    },
+    {
+     "title": "Equity - Mozaic reviews",
+     "url": "https://equityapartments.com/los-angeles/union-station/mozaic-at-union-station-apartments-reviews"
+    },
+    {
+     "title": "VeryApt - Mozaic",
+     "url": "https://www.veryapt.com/ApartmentReview-a2595-mozaic-at-union-station-los-angeles"
+    },
+    {
+     "title": "Equity - Mozaic",
+     "url": "https://www.equityapartments.com/los-angeles/union-station/mozaic-at-union-station-apartments"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    },
+    {
+     "title": "ClaimDepot - Equity Residential CA late fee settlement",
+     "url": "https://www.claimdepot.com/settlements/equity-late-fee-settlement"
+    },
+    {
+     "title": "Law360 - Calif. tenants claim REIT charged extra for pests, trash (Mar 2025)",
+     "url": "https://law360.com/real-estate-authority/articles/2317169"
+    },
+    {
+     "title": "Bisnow - REIT's $56M deal extends RealPage settlement wave (Apr 2026)",
+     "url": "https://www.bisnow.com/news/national/multifamily/reits-56m-deal-latest-growing-realpage-class-action-settlement-streak-134156"
+    },
+    {
+     "title": "Bisnow - More LA-area tenants suing Equity Residential over background checks",
+     "url": "https://www.bisnow.com/news/los-angeles/multifamily/more-la-area-tenants-sued-equity-residential-over-background-checks-119378"
+    }
+   ]
+  },
+  {
+   "name": "Wilco",
+   "address": "2525 Wilshire Blvd, Los Angeles, CA 90057 (Westlake)",
+   "management_company": "Sares-Regis Group (Apartments.com and WestsideRentals branding). Greystar also has a 'wilco-apartments' URL, so management may have changed or that page is stale; confirm with leasing.",
+   "reviews": {
+    "summary": "Apartments.com shows a 4.8 renter rating from 19 reviews (15 five-star, 4 four-star), with 'Property Manager Responded' labels, but the review text was not accessible. VeryApt shows 8.7/10 from 3 reviews (2021-2024), praising amenities, security and events and criticizing the area. Two of those reviews are marked 'during previous management'.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "4.8/5",
+      "count": 19,
+      "date_range": "unknown"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "8.7/10",
+      "count": 3,
+      "date_range": "Nov 2021-Oct 2024"
+     }
+    ],
+    "top_complaints": [
+     "'The area is quite sketchy' (VeryApt)",
+     "'It is pricey' (VeryApt)",
+     "'the immediate vicinity is not very walkable' (VeryApt)"
+    ],
+    "top_praise": [
+     "Amenities (pool, gym, rooftop lounge, pet areas)",
+     "Good security (safety 9.7/10)",
+     "Community events",
+     "Management replies to reviews"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "I found no building-specific lawsuits or news for 2525 Wilshire, and no tenant class actions or AG actions specific to Sares-Regis. If Greystar now manages it: Greystar paid $24M in a Dec 2025 FTC/Colorado settlement over hidden or 'junk' rental fees, and was among 27 landlords in a $141M RealPage antitrust settlement in Oct 2025. LAHD not checked. Built 2020, so not RSO.",
+   "crime_area": "MacArthur Park, a few blocks east, is a well-documented open-air fentanyl and meth market. A May 6, 2026 DEA/USAO operation charged 25 people (18 arrested) and named the Alvarado corridor as a stash area. Repeated LAPD/DEA sweeps took place in 2025-26. The 2500 Wilshire block lies between MacArthur Park and Lafayette Park, so expect street disorder and encampment activity nearby. I could not get block-level numbers on garage break-ins or package theft. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Neighborhood: drug market and street disorder near MacArthur Park. Reviewers call the area 'sketchy' and 'not very walkable', and the nearest specialty cafés are probably in Koreatown, not on this block.",
+    "Price: unit 217 base $2,599 (over $2,450, a stretch). Only qualifies via '1.5 months free + $1,000 look & lease' on vacant units: about $2,274 net on a 12-month lease before fees. Confirm the special applies to a January start and what term it needs.",
+    "Parking: gated, price not published.",
+    "Cat: $50/mo, $500 deposit, no listed restrictions."
+   ],
+   "requirement_recheck": "Cats allowed. W/D: 'Vented washers & dryers in all units' (Apartments.com, Zillow). Unit 217 is 732 sq ft, 1bd, available now.",
+   "dd_verdict": "yellow",
+   "dd_reason": "Strong reviews (4.8 from 19), but it is a few blocks from MacArthur Park's documented open-air drug market and only fits the budget through a concession.",
+   "sources": [
+    {
+     "title": "Apartments.com - Wilco",
+     "url": "https://www.apartments.com/wilco-los-angeles-ca/07c3d12"
+    },
+    {
+     "title": "VeryApt - Wilco",
+     "url": "https://www.veryapt.com/ApartmentReview-a29801-wilco-apartments-los-angeles?reviews_page=1"
+    },
+    {
+     "title": "WestsideRentals - Wilco",
+     "url": "https://www.westsiderentals.com/los-angeles-ca/wilco-07c3d12"
+    },
+    {
+     "title": "Zillow - Wilco",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/wilco/9MMpFy"
+    },
+    {
+     "title": "FTC - Greystar $24M settlement (Dec 2025)",
+     "url": "https://ftc.gov/news-events/news/press-releases/2025/12/greystar-agrees-pay-24-million-stop-deceptive-advertising-practices-result-ftc-colorado-lawsuit"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    },
+    {
+     "title": "DEA/USAO - Takedown targets open-air drug market at MacArthur Park (May 6, 2026)",
+     "url": "https://www.dea.gov/press-releases/2026/05/06/takedown-targets-open-air-drug-market-las-macarthur-park-long-area-run"
+    }
+   ]
+  },
+  {
+   "name": "Atlas (Atlas House)",
+   "address": "2500 Wilshire Blvd, Los Angeles, CA 90057 (Westlake)",
+   "management_company": "Carter Residential",
+   "reviews": {
+    "summary": "Apartments.com shows a 2.6 renter rating from 5 reviews (1x5, 1x4, 1x2, 2x1 stars); the review text was not accessible. VeryApt has 0 reviews. I could not find Google or Yelp ratings. The sample is small but leans negative, and it matches the poor ratings at Carter's other nearby buildings.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "2.6/5",
+      "count": 5,
+      "date_range": "unknown"
+     }
+    ],
+    "top_complaints": [
+     "Review text not accessible. 3 of 5 reviews are 1-2 stars."
+    ],
+    "top_praise": [
+     "New 2022 high-rise (13 stories, 248 units)"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "Carter Residential is the manager, and its reviews are weak across its Koreatown and Westlake buildings on Apartments.com: 30Sixty 1.7/16, Gemma 2.5/6, Atlas 2.6/5. I found no lawsuits, judgments or AG actions naming Carter Residential. LucidRents has a 'CARTER' landlord page with 681 complaints, but it is not clearly the same company, so I did not use it. Built 2022, so not RSO. I found no news incidents at 2500 Wilshire. LAHD not checked.",
+   "crime_area": "MacArthur Park, a few blocks east, is a well-documented open-air fentanyl and meth market. A May 6, 2026 DEA/USAO operation charged 25 people (18 arrested) and named the Alvarado corridor as a stash area. Repeated LAPD/DEA sweeps took place in 2025-26. The 2500 Wilshire block lies between MacArthur Park and Lafayette Park, so expect street disorder and encampment activity nearby. I could not get block-level numbers on garage break-ins or package theft. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Weak management reviews (2.6/5), and Carter Residential scores poorly at 30Sixty and Gemma too.",
+    "Price: base $2,670 (a stretch). Special: 'Up to 2 months free on a 15-month lease + $1,000 look & lease', requiring a same-day application and signing within 24 hours, a high-pressure tactic. Net about $2,247-2,314.",
+    "Parking: $90-$215/mo (surface lot from $90).",
+    "Cats: HotPads says $35/mo + $300 deposit, Apartments.com says $50/mo + $500 deposit, so the sources conflict.",
+    "Neighborhood: MacArthur Park drug market a few blocks east."
+   ],
+   "requirement_recheck": "Cats allowed (2 max). In-unit W/D (Apartments.com FAQ). Pet fee amounts conflict between sources.",
+   "dd_verdict": "yellow",
+   "dd_reason": "Poorly rated management (2.6/5, Carter Residential), a pressure-signing special, and a location near MacArthur Park's drug market. It only fits the budget through a 15-month concession.",
+   "sources": [
+    {
+     "title": "Apartments.com - Atlas",
+     "url": "https://www.apartments.com/atlas-los-angeles-ca/j8slxt6/"
+    },
+    {
+     "title": "VeryApt - Atlas House",
+     "url": "https://www.veryapt.com/ApartmentReview-a30463-atlas-house-los-angeles"
+    },
+    {
+     "title": "HotPads - Atlas",
+     "url": "https://hotpads.com/atlas-los-angeles-ca-90057-2407r6r/pad"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    },
+    {
+     "title": "DEA/USAO - Takedown targets open-air drug market at MacArthur Park (May 6, 2026)",
+     "url": "https://www.dea.gov/press-releases/2026/05/06/takedown-targets-open-air-drug-market-las-macarthur-park-long-area-run"
+    }
+   ]
+  },
+  {
+   "name": "315 South Avenue 55",
+   "address": "315 S Avenue 55, Los Angeles, CA 90042 (Highland Park)",
+   "management_company": "Bold Partners LLC (Apartments.com)",
+   "reviews": {
+    "summary": "I found no resident reviews on Apartments.com, Zillow, PadMapper, Zumper or VeryApt. It appears to be an older building remodeled and marketed on Craigslist with 'completely remodeled' listings.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "none",
+      "count": 0,
+      "date_range": "n/a"
+     }
+    ],
+    "top_complaints": [
+     "None found (no reviews)"
+    ],
+    "top_praise": [
+     "None found"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "I found no lawsuits, news or code cases for 315 S Avenue 55 or Bold Partners LLC. Year built is unverified. If the building predates Oct 1978 it would be RSO-covered, which gives the tenant rent-increase protections. LAHD not checked.",
+   "crime_area": "LAPD Northeast Division (Highland Park). Historic gang activity and occasional shootings have been reported near the Figueroa and Avenue 50s-60s corridor in past years (ABC7, CBS), but I found no recent incidents at the address. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "W/D is not confirmed: Craigslist says 'Stackable in-home units in select units only' with on-site laundry, and Apartments.com says 'some units have in-unit laundry'. Zillow says in-unit. The exact unit must be confirmed.",
+    "Pricing conflict: a Craigslist ad says the 'Advertised Rate Is After 1 Month Free', so the $2,084 figure may be net, while Zillow lists the 700 sq ft 1BRs at $2,395+. The real base may be about $2,395 (a near miss).",
+    "Unit numbers not given.",
+    "Cats: allowed (Zillow 'cats and small dogs'; Zumper 1 cat + 1 dog max), fees not published ('restrictions apply').",
+    "Parking: assigned, extra monthly fee, amount unknown.",
+    "Small building, so no package lockers or front desk are likely."
+   ],
+   "requirement_recheck": "Contradictions: W/D in 'select units only' (Craigslist, Apartments.com) vs in-unit (Zillow). Base rent $2,084 (s3) vs $2,395+ (Zillow), possibly net of 1 month free. 700 sq ft meets the minimum only exactly.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No negative history found, but in-unit W/D is only in 'select units' and the advertised rent may already include a month free, with the true base possibly about $2,395.",
+   "sources": [
+    {
+     "title": "Apartments.com - 315 South Avenue 55",
+     "url": "https://www.apartments.com/315-south-avenue-55-los-angeles-ca/mpex13k"
+    },
+    {
+     "title": "Zillow - 315 South Avenue 55",
+     "url": "https://www.zillow.com/apartments/highland-park-ca/315-south-avenue-55/9TzHb5"
+    },
+    {
+     "title": "Craigslist - 315 S Ave 55 ('Advertised rate is after 1 month free')",
+     "url": "https://losangeles.craigslist.org/lac/apa/d/los-angeles-air-conditioning-completely/7905695086.html"
+    },
+    {
+     "title": "ABC7 - Highland Park shootings, gang violence (archive)",
+     "url": "https://abc7.com/archive/8760183"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    }
+   ]
+  },
+  {
+   "name": "The 900",
+   "address": "2880 James M Wood Blvd, Los Angeles, CA 90006 (Koreatown / Pico-Union edge, at Vermont)",
+   "management_company": "Triumph Residential Services (per HotPads). Apartments.com names no manager.",
+   "reviews": {
+    "summary": "No reviews: Apartments.com 'No Renter Ratings Yet', and none on HotPads. Built 2021 (193 units, 6 stories, mixed-use at Vermont and James M Wood per Urbanize).",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "none",
+      "count": 0,
+      "date_range": "n/a"
+     }
+    ],
+    "top_complaints": [
+     "None found (no reviews)"
+    ],
+    "top_praise": [
+     "None found"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "I found no lawsuits or news incidents for 2880 James M Wood or 'The 900'. I found no public information on Triumph Residential Services' reputation; search results were for unrelated 'Triumph' companies. Built 2021, so not RSO. LAHD not checked.",
+   "crime_area": "LAPD Olympic Division, which covers Koreatown: Korea Daily's analysis of LAPD data for Jan-Jun 2024 found violent crime down 58% from 2022 (robbery -48%) and total crime the lowest since 2010, mid-pack among 21 divisions. Korea Daily also keeps reporting car break-ins in parking lots and burglaries at Koreatown apartment buildings. The building is on the Vermont Ave corridor at the Koreatown/Pico-Union edge, about 1 mile from MacArthur Park. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Parking is expensive: $150/mo per space (tandem $250).",
+    "Mandatory cable/internet $35/mo, plus water and electric billed by usage, plus an unlabeled $19/mo charge listed on Apartments.com that needs clarifying.",
+    "Effective monthly cost for unit 208: $2,260 + $35 + $50 cat + $150 parking = about $2,495 before utilities.",
+    "Pets: max 2, 25 lb limit (fine for a cat), $50/mo per pet.",
+    "Ground-floor retail on a busy arterial (Vermont), so expect street noise. No reviews to judge management."
+   ],
+   "requirement_recheck": "Cats allowed (Apartments.com, HotPads). In-unit W/D listed. Unit 208: A4-1, 705 sq ft, $2,260, available now. Consistent.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No negative findings, but no reviews either. The manager is barely identifiable, parking is $150 plus mandatory $35 internet, and it sits on a busy Vermont Ave corridor.",
+   "sources": [
+    {
+     "title": "Apartments.com - 2880 James M Wood Blvd",
+     "url": "https://apartments.com/2880-james-m-wood-blvd-los-angeles-ca/ffymj0s"
+    },
+    {
+     "title": "HotPads - The 900",
+     "url": "https://hotpads.com/the-900-los-angeles-ca-90006-24wy2ww/pad"
+    },
+    {
+     "title": "Urbanize - construction wrapping 193 apartments, Koreatown",
+     "url": "https://urbanize.la/post/construction-wrapping-193-apartments-retail-koreatown"
+    },
+    {
+     "title": "Korea Daily - Violent crime in Koreatown hits 14-year low (Jul 2024)",
+     "url": "https://en.koreadaily.com/?p=38427"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    }
+   ]
+  },
+  {
+   "name": "Wilshire Vermont",
+   "address": "3183 Wilshire Blvd, Los Angeles, CA 90010 (Koreatown, above the Wilshire/Vermont Metro station)",
+   "management_company": "Greystar (Greystar California, Inc.). LucidRents lists the owner as DWF V Wilshire Vermont LP (DivcoWest).",
+   "reviews": {
+    "summary": "Mixed. Apartments.com: 4.3 from 53 reviews (36x5, 7x4, 4x3, 2x2, 4x1). LucidRents: 3.9/5 from about 130 entries (many duplicates, undated) with recurring complaints about construction, broken elevators, false fire alarms, homelessness around the plaza, roaches and slow email responses. Praise centers on the Metro location, gym and pool, and leasing staff. VeryApt: 6.5/10 from 4 reviews (2019-2022) citing neighborhood safety and traffic noise.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "4.3/5",
+      "count": 53,
+      "date_range": "unknown"
+     },
+     {
+      "source": "LucidRents",
+      "rating": "3.9/5",
+      "count": "~130 (many duplicates)",
+      "date_range": "undated"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "6.5/10",
+      "count": 4,
+      "date_range": "2019-2022"
+     }
+    ],
+    "top_complaints": [
+     "'The elevator never works.'",
+     "'More false fire alarms than an undergrad dorm'",
+     "'Security steal packages' (one report)",
+     "'Constant construction zone!'",
+     "Building 'a little loud because of the Wilshire Vermont Station'",
+     "Homeless activity around the courtyard and plaza; roaches on move-in"
+    ],
+    "top_praise": [
+     "Walk Score 98, right on the Metro B/D Line",
+     "Fast maintenance (some reviewers)",
+     "Friendly leasing staff",
+     "Gym and pool"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "I found no building-specific lawsuits or news incidents. Greystar corporate: $24M FTC/Colorado settlement (Dec 2025) over hidden or junk fees, and part of a $141M multi-landlord RealPage antitrust settlement (Oct 2025). The building includes affordable units (Greystar fee footnotes), so confirm unit 0314/0514 is market-rate. Built 2007, not RSO, but pays the LA SCEP fee. LAHD not checked.",
+   "crime_area": "LAPD Olympic Division, which covers Koreatown: Korea Daily's analysis of LAPD data for Jan-Jun 2024 found violent crime down 58% from 2022 (robbery -48%) and total crime the lowest since 2010, mid-pack among 21 divisions. Korea Daily also keeps reporting car break-ins in parking lots and burglaries at Koreatown apartment buildings. The building sits directly over a busy Metro station plaza at Wilshire and Vermont. Reviews repeatedly mention homeless activity at the plaza. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Mandatory monthly fees (Apartments.com, Oct 2026): internet $75, renters liability program $14.50, utility billing admin $5.35, SCEP $2.83, pest $1.50, which is about $99/mo plus metered utilities. Greystar's own page does not list the $75 internet fee, so confirm it.",
+    "Elevator outages and false fire alarms recur in reviews, a real problem when working from home.",
+    "One report of package theft; package-locker status not confirmed.",
+    "Metro and street noise; ongoing construction complaints.",
+    "Parking $75-$125/mo standard.",
+    "Cat: $50/mo, $250 deposit, no restrictions."
+   ],
+   "requirement_recheck": "Cats allowed. W/D is unverified: Apartments.com says 'units with in-unit washers and dryers', which implies select units, and Greystar lists W/D as a feature without saying 'all units'. Confirm for A2.1 / unit 0314. Make sure the unit is not an income-restricted affordable unit.",
+   "dd_verdict": "yellow",
+   "dd_reason": "Mixed reviews (elevator outages, false fire alarms, plaza homelessness, one package-theft report) and about $99/mo in mandatory fees, including a $75 internet fee, on top of a base just under $2,300.",
+   "sources": [
+    {
+     "title": "Apartments.com - Wilshire Vermont",
+     "url": "https://www.apartments.com/wilshire-vermont-los-angeles-ca/1kzq096"
+    },
+    {
+     "title": "LucidRents - DWF V Wilshire Vermont LP reviews",
+     "url": "https://lucidrents.com/CA/Los-Angeles/landlord/dwf-v-wilshire-vermont-lp/reviews"
+    },
+    {
+     "title": "VeryApt - Wilshire Vermont",
+     "url": "https://www.veryapt.com/ApartmentReview-a15945-wilshire-vermont-los-angeles"
+    },
+    {
+     "title": "Greystar - Wilshire Vermont",
+     "url": "https://www.greystar.com/wilshire-vermont-los-angeles-ca/p_12701"
+    },
+    {
+     "title": "FTC - Greystar $24M settlement (Dec 2025)",
+     "url": "https://ftc.gov/news-events/news/press-releases/2025/12/greystar-agrees-pay-24-million-stop-deceptive-advertising-practices-result-ftc-colorado-lawsuit"
+    },
+    {
+     "title": "Korea Daily - Violent crime in Koreatown hits 14-year low (Jul 2024)",
+     "url": "https://en.koreadaily.com/?p=38427"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    }
+   ]
+  },
+  {
+   "name": "630 Hauser",
+   "address": "630 Hauser Blvd, Los Angeles, CA 90036 (Miracle Mile / Park La Brea area)",
+   "management_company": "Redwood Partners Inc. (Apartments.com, RentCafe)",
+   "reviews": {
+    "summary": "Very thin. RentCafe: 3.5/5 from 2 verified residents (2023), with noise scored 1.5/5; both mention a busy, noisy street. Apartments.com: no reviews. I found no reputation data for Redwood Partners Inc.",
+    "ratings": [
+     {
+      "source": "RentCafe",
+      "rating": "3.5/5",
+      "count": 2,
+      "date_range": "2023"
+     }
+    ],
+    "top_complaints": [
+     "Busy, noisy street (noise 1.5/5 on RentCafe)",
+     "Amenities 2.5/5"
+    ],
+    "top_praise": [
+     "Location 5/5",
+     "Staff 4.5/5",
+     "Maintenance 4/5"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "I found no lawsuits or news incidents for 630 Hauser or Redwood Partners Inc. Built 1992 (39 units), so not covered by LA RSO; it pays the SCEP fee. LAHD not checked.",
+   "crime_area": "LAPD Wilshire Division (Miracle Mile / Park La Brea), generally among the lower-crime parts of central LA, with car break-ins the most common property crime citywide. I found no incidents at the address. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "W/D is not confirmed for unit 108: Apartments.com lists W/D as a feature but also 'community laundry facilities', and RentCafe does not mention W/D.",
+    "Unit 108 is on the ground floor (by its number), on a street reviewers call noisy.",
+    "Older 1992 building with no package lockers mentioned.",
+    "Pet info conflicts: cats $200 deposit + $35/mo, 40 lb limit, but a generic $300 deposit + $50/mo also appears.",
+    "Parking: garage $50-$75/mo (cheap). Utility billing $1.50 + SCEP $2.83, and gas, water, trash billed by usage."
+   ],
+   "requirement_recheck": "Cats allowed. W/D unverified (community laundry also listed). Unit 108: 707 sq ft, $2,276, available now. RentCafe does not show W/D.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No legal or safety red flags and a good area, but in-unit W/D is unconfirmed (community laundry listed), and the two available reviews rate street noise 1.5/5 for a ground-floor unit.",
+   "sources": [
+    {
+     "title": "Apartments.com - 630 Hauser",
+     "url": "https://www.apartments.com/630-hauser-los-angeles-ca/jcc8xb5/"
+    },
+    {
+     "title": "RentCafe - Hauser",
+     "url": "https://www.rentcafe.com/apartments/ca/los-angeles/hauser/default.aspx"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    }
+   ]
+  },
+  {
+   "name": "30Sixty",
+   "address": "3060 W Olympic Blvd, Los Angeles, CA 90006 (Koreatown)",
+   "management_company": "Carter Residential",
+   "reviews": {
+    "summary": "Poor. Apartments.com shows a 1.7 renter rating from 16 reviews (13 one-star, one 4-star, two 5-star); review text was not accessible on Apartments.com or ApartmentFinder. VeryApt has 0 reviews. This is the worst rating among my assigned buildings.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "1.7/5",
+      "count": 16,
+      "date_range": "unknown"
+     }
+    ],
+    "top_complaints": [
+     "Review text not accessible. 13 of 16 reviews are 1-star."
+    ],
+    "top_praise": [
+     "2018 build (KTGY design), 226 units"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "Carter Residential is the manager, and its reviews are weak across its Koreatown and Westlake buildings on Apartments.com: 30Sixty 1.7/16, Gemma 2.5/6, Atlas 2.6/5. I found no lawsuits, judgments or AG actions naming Carter Residential. LucidRents has a 'CARTER' landlord page with 681 complaints, but it is not clearly the same company, so I did not use it. Apartments.com lists an 'RSO fee' of $1.61/mo, which is unusual for a 2018 building (maybe a replacement-unit or covenant condition); ask. I found no news incidents at the address. LAHD not checked.",
+   "crime_area": "LAPD Olympic Division, which covers Koreatown: Korea Daily's analysis of LAPD data for Jan-Jun 2024 found violent crime down 58% from 2022 (robbery -48%) and total crime the lowest since 2010, mid-pack among 21 divisions. Korea Daily also keeps reporting car break-ins in parking lots and burglaries at Koreatown apartment buildings. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Management reviews 1.7/5 (13 of 16 are 1-star).",
+    "Advertised $2,279 already includes 6 weeks free spread over an 18-month lease ('Price listed already includes the discount evenly applied'). Gross is about $2,486, a stretch, and it requires an 18-month lease.",
+    "Mandatory trash $35/mo + SCEP $2.83 + RSO $1.61.",
+    "Parking: no standard price listed (EV single $150).",
+    "Cats: max 2, $35/mo, $300 deposit, pet interview and spay/neuter; also a 'pet fee $125' line."
+   ],
+   "requirement_recheck": "Cats allowed. In-unit W/D (Apartments.com FAQ). Gross rent is about $2,486 before the concession, so it is a stretch tier.",
+   "dd_verdict": "red",
+   "dd_reason": "Management rated 1.7/5 from 16 reviews (13 one-star), and the advertised price hides an 18-month, 6-weeks-free concession plus a $35 trash fee.",
+   "sources": [
+    {
+     "title": "Apartments.com - 30Sixty",
+     "url": "https://apartments.com/30sixty-los-angeles-ca/dzd8p4l"
+    },
+    {
+     "title": "ApartmentFinder - 30Sixty",
+     "url": "https://apartmentfinder.com/California/Los-Angeles-Apartments/30Sixty-Apartments-5yd6k4q"
+    },
+    {
+     "title": "VeryApt - 30Sixty",
+     "url": "https://www.veryapt.com/ApartmentReview-a29567-30sixty-los-angeles"
+    },
+    {
+     "title": "Korea Daily - Violent crime in Koreatown hits 14-year low (Jul 2024)",
+     "url": "https://en.koreadaily.com/?p=38427"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    }
+   ]
+  },
+  {
+   "name": "Gemma (South building)",
+   "address": "3540 Wilshire Blvd / 678 S Ardmore Ave, Los Angeles, CA 90010 (Koreatown)",
+   "management_company": "Carter Residential",
+   "reviews": {
+    "summary": "Apartments.com: 2.5 renter rating from 6 reviews (2x5, 1x2, 3x1); review text not accessible. VeryApt: 6.7/10 from 2-3 reviews (Oct 2022), with management rated negatively. Built 2022, 329 units, 13 stories, two connected towers.",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "2.5/5",
+      "count": 6,
+      "date_range": "unknown"
+     },
+     {
+      "source": "VeryApt",
+      "rating": "6.7/10",
+      "count": "2-3",
+      "date_range": "Oct 2022"
+     }
+    ],
+    "top_complaints": [
+     "'the property management company is a mess' (VeryApt 2022)",
+     "'not worth the chaos for what you pay' (VeryApt 2022)"
+    ],
+    "top_praise": [
+     "Location and nearby Asian food",
+     "Decent amenities"
+    ]
+   },
+   "reddit": "I found no Reddit threads. WebSearch (including site:reddit.com queries) returned no reddit.com results for this building, and reddit.com blocks direct fetches here (SITE_BLOCKED). Treat this as not checked, not as clean.",
+   "legal": "Carter Residential is the manager, and its reviews are weak across its Koreatown and Westlake buildings on Apartments.com: 30Sixty 1.7/16, Gemma 2.5/6, Atlas 2.6/5. I found no lawsuits, judgments or AG actions naming Carter Residential. LucidRents has a 'CARTER' landlord page with 681 complaints, but it is not clearly the same company, so I did not use it. I found no news incidents at 3540 Wilshire. Built 2022, so not RSO. LAHD not checked.",
+   "crime_area": "LAPD Olympic Division, which covers Koreatown: Korea Daily's analysis of LAPD data for Jan-Jun 2024 found violent crime down 58% from 2022 (robbery -48%) and total crime the lowest since 2010, mid-pack among 21 divisions. Korea Daily also keeps reporting car break-ins in parking lots and burglaries at Koreatown apartment buildings. The Wilshire/Western-Normandie stretch has heavy foot traffic and is close to the Wilshire/Normandie Metro station. Caveat on the data: Crosstown (June 2026) reports that LAPD has not published reliable raw crime data since its March 2024 records-system migration, and that Compstat and Open Data disagree. So I could not pull reliable quarter-mile incident counts. Citywide in 2025, burglaries fell 31% year over year and homicides were the lowest in decades, but auto theft was still 24% above 2019.",
+   "practical_red_flags": [
+    "Management reviews poor (2.5/5; 'property management company is a mess').",
+    "Listed 'from $2,348' already includes 6 weeks free on an 18-month lease. Gross is about $2,561, a stretch. Apartments.com also lists 13-15 month terms, which conflicts with the 18-month special.",
+    "No specific unit or date: 'available soon'.",
+    "Mandatory trash $35/mo + SCEP $2.83; package locker $30 one-time.",
+    "Parking: special includes 1 free single space; otherwise about $150 on-site / $100 off-site (garbled on the listing).",
+    "$2,000 look & lease bonus requires signing within 24 hours, a pressure tactic.",
+    "Cats: max 2, 35 lb, interview, spay/neuter, $35/mo, $300 deposit."
+   ],
+   "requirement_recheck": "Cats allowed. In-unit W/D listed (communal laundry room also exists). No specific unit, so 700+ sq ft and availability are unverified.",
+   "dd_verdict": "yellow",
+   "dd_reason": "Poorly rated Carter Residential management (2.5/5), concession-inflated pricing (gross about $2,561), and no specific unit identified.",
+   "sources": [
+    {
+     "title": "Apartments.com - The Gemma",
+     "url": "https://apartments.com/the-gemma-los-angeles-ca/ssl2gk7"
+    },
+    {
+     "title": "VeryApt - The Gemma",
+     "url": "https://veryapt.com/ApartmentReview-a29535-the-gemma-los-angeles"
+    },
+    {
+     "title": "WestsideRentals - Gemma",
+     "url": "https://www.westsiderentals.com/los-angeles-ca/gemma-ssl2gk7"
+    },
+    {
+     "title": "Korea Daily - Violent crime in Koreatown hits 14-year low (Jul 2024)",
+     "url": "https://en.koreadaily.com/?p=38427"
+    },
+    {
+     "title": "Crosstown - L.A.'s blurry crime picture (Jun 2026)",
+     "url": "https://xtown.la/2026/06/02/l-a-s-blurry-crime-picture/"
+    }
+   ]
+  }
+ ]
+}

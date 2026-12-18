@@ -19,7 +19,7 @@
   const PHASES = [
     { id: "shortlist", title: "Shortlist", start: "2026-10-26", end: "2026-11-15",
       why: "Narrow the list while nothing is urgent. Two requirements are rarely stated in listings, so confirm them by phone before spending a weekend on tours.",
-      tasks: [["narrow", "Narrow the list to the buildings worth touring"], ["ac", "Call to confirm central AC"], ["wd", "Call to confirm the in-unit washer/dryer"], ["status", "Set a status on every listing you keep"]] },
+      tasks: [["narrow", "Narrow the list to the buildings worth touring"], ["cats", "Get the cat policy in writing"], ["wd", "Call to confirm the in-unit washer/dryer and a real bedroom door"], ["status", "Set a status on every listing you keep"]] },
     { id: "renewal", title: "Let the renewal offer lapse", date: "2026-11-13", hard: "renewal",
       why: "The renewal offer ($2,726.83 a month, all-in) expires on Nov 13. Let it lapse as a decision, not by accident.",
       tasks: [["decide", "Decide not to renew at $2,726.83"], ["mtm", "Optional fallback: ask The Jayne for its month-to-month or short-term rate, in writing"]] },
@@ -68,11 +68,11 @@
   ];
   const REP = { key: "rep", name: "Building reviews", def: 20 };
   const REQS = [
+    /* Dec 2026: cats became non-negotiable; central AC, dishwasher and package handling are no longer requirements. */
+    { key: "cats", short: "Cats", name: "Cats allowed" },
     { key: "wd", short: "W/D", name: "In-unit washer/dryer" },
-    { key: "ac", short: "AC", name: "Central AC" },
-    { key: "dw", short: "DW", name: "Dishwasher" },
+    { key: "bedroom", short: "Bedroom", name: "Enclosed bedroom" },
     { key: "parking", short: "Parking", name: "Parking" },
-    { key: "packages", short: "Pkgs", name: "Package handling" },
   ];
   const REVIEW_PARTS = [["management", "Management"], ["maintenance", "Maintenance"], ["cleanliness", "Cleanliness"], ["noise", "Noise"], ["security", "Security"], ["pests", "Pests"], ["costs", "Fees and renewals"]];
   const STATUSES = [{ key: "new", name: "Not reviewed" }, { key: "watch", name: "Watching" }, { key: "tour", name: "Tour" }, { key: "applied", name: "Applied" }, { key: "pass", name: "Passed on" }];
@@ -107,7 +107,7 @@
     statuses: ["new", "watch", "tour", "applied"], mustHave: [], hideScam: true, newOnly: false,
     cats: "any", dogs: "any", garage: "any", ev: "any", gym: "any", pool: "any", elevator: "any", access: "any", balcony: "any",
     minYear: YEAR_MIN, yearUnknown: true, fwy: FWY_BANDS.map(([k]) => k), maxHeat: HEAT_MAX, minWalk: 0, walkUnknown: true, minDoc: 0,
-    specials: "any", dtla: false, place: "", placeLabel: "",
+    specials: "any", dtla: false, decOnly: false, place: "", placeLabel: "",
   };
   const freshFilters = () => JSON.parse(JSON.stringify(DEFAULT_FILTERS));
   /* Saved filters from earlier versions kept an allow-list of LA regions; keep only what is hidden,
@@ -117,6 +117,7 @@
     if (Array.isArray(saved.regions)) { if (!saved.hideRegions) saved.hideRegions = MARKET_INFO.la.regions.filter(r => !saved.regions.includes(r)); delete saved.regions; }
     const f = Object.assign(freshFilters(), saved);
     for (const k of Object.keys(DEFAULT_FILTERS)) if (Array.isArray(DEFAULT_FILTERS[k]) && !Array.isArray(f[k])) f[k] = DEFAULT_FILTERS[k].slice();
+    f.mustHave = f.mustHave.filter(k => REQS.some(r => r.key === k));   // AC, dishwasher and packages were dropped in Dec 2026
     return f;
   }
   const defaultWeights = Object.fromEntries(FACTORS.concat(REP).map(f => [f.key, f.def]));
@@ -278,14 +279,19 @@
   const fm = n => n == null || isNaN(n) ? "—" : String(Math.round(n));
   const rentOf = b => b.effective_rent ?? b.base_rent;
   const ppsf = b => rentOf(b) && b.sqft ? rentOf(b) / b.sqft : null;
-  const reqVal = (b, k) => { const v = b.req && b.req[k]; return v === "yes" || v === "no" ? v : "unclear"; };
+  const reqVal = (b, k) => {
+    let v = b.req && b.req[k];
+    if (k === "cats" && v !== "yes" && v !== "no") v = triOf(dget(b, "pets", "cats"));   // older research kept cats under pets
+    return v === "yes" || v === "no" ? v : "unclear";
+  };
   function verdict(b) {
     const v = REQS.map(r => reqVal(b, r.key)), rent = rentOf(b);
-    if ((b.sqft != null && b.sqft < MIN_SQFT) || (rent != null && rent > RENT_CAP) || v.includes("no")) return "fail";
+    if (b.ruled_out || (b.sqft != null && b.sqft < MIN_SQFT) || (rent != null && rent > RENT_CAP) || v.includes("no")) return "fail";
     return v.every(x => x === "yes") ? "all" : "check";
   }
   function failReasons(b) {
     const out = [], rent = rentOf(b);
+    if (b.ruled_out) out.push("Ruled out " + b.ruled_out.on + ": " + b.ruled_out.reason);
     if (b.sqft != null && b.sqft < MIN_SQFT) out.push(`Under ${MIN_SQFT} sq ft`);
     if (rent != null && rent > RENT_CAP) out.push(`Rent ${money(rent)} > ${money(RENT_CAP)}`);
     for (const r of REQS) if (reqVal(b, r.key) === "no") out.push("No " + r.name.charAt(0).toLowerCase() + r.name.slice(1));
@@ -405,6 +411,7 @@
     if (f.minRep > 0 && !(repScore(b) >= f.minRep)) return false;
     if (f.hideScam && b.scam_flags) return false;
     if (f.newOnly && !isNew(b)) return false;
+    if (f.decOnly && !b.dec) return false;
     for (const k of f.mustHave) if (reqVal(b, k) !== "yes") return false;
     if (f.maxCost < COST_MAX) { const c = trueCost(b); if (c != null && c > f.maxCost) return false; }
     for (const t of TRI_FILTERS) { const m = f[t.k]; if (m !== "any") { const v = t.v(b); if (m === "yes" ? v !== "yes" : v === "no") return false; } }
@@ -506,7 +513,8 @@
   const CHIPS = [
     { k: "dtla", t: "Downtown LA", on: f => f.dtla, set: (f, on) => { f.dtla = on; } },
     { k: "all", t: "Meets everything", on: f => sameSet(f.verdicts, ["all"]), set: (f, on) => { f.verdicts = on ? ["all"] : DEFAULT_FILTERS.verdicts.slice(); } },
-    { k: "ac", t: "Central AC confirmed", on: f => f.mustHave.includes("ac"), set: (f, on) => toggleIn(f.mustHave, "ac", on) },
+    { k: "cats", t: "Cats confirmed", on: f => f.mustHave.includes("cats"), set: (f, on) => toggleIn(f.mustHave, "cats", on) },
+    { k: "dec", t: "December picks", on: f => f.decOnly, set: (f, on) => { f.decOnly = on; } },
     { k: "wd", t: "Washer/dryer confirmed", on: f => f.mustHave.includes("wd"), set: (f, on) => toggleIn(f.mustHave, "wd", on) },
     { k: "private", t: "Private owner", on: f => sameSet(f.landlords, ["private"]), set: (f, on) => { f.landlords = on ? ["private"] : ["company", "private"]; } },
     { k: "cheap", t: "Under $2,100", on: f => f.maxRent <= 2100, set: (f, on) => { f.maxRent = on ? 2100 : RENT_CAP; } },
@@ -528,7 +536,7 @@
       $("chips").replaceChildren(...chipEls.map(x => x.el));
     }
     for (const { c, el, n: nEl } of chipEls) {
-      el.hidden = c.k === "dtla" && S.market !== "la";
+      el.hidden = (c.k === "dtla" || c.k === "dec") && S.market !== "la";
       const on = c.on(S.f);
       const trial = JSON.parse(JSON.stringify(S.f)); c.set(trial, !on);
       const n = S.buildings.filter(b => matchesWith(b, trial, S.q)).length;
@@ -559,6 +567,7 @@
     n += f.mustHave.length; if (f.hideScam !== d.hideScam) n++; if (f.newOnly) n++;
     if (f.specials !== "any" && S.hasConc) n++;
     if (f.dtla && S.market === "la") n++;
+    if (f.decOnly) n++;
     if (f.place && S.market === "la") n++;
     return n;
   }
@@ -2504,10 +2513,9 @@
   }
   const REQ_DETAIL = {
     wd: b => null,
-    ac: b => b.ac_evidence,
-    dw: b => null,
+    cats: b => (b.dec && b.dec.cat_policy) || dget(b, "pets", "limits") || null,
+    bedroom: b => reqVal(b, "bedroom") === "unclear" ? "Ask whether the bedroom has full walls and a door (not a loft, alcove or sliding panels)." : null,
     parking: b => b.parking_fee ? money(b.parking_fee) + "/mo" : reqVal(b, "parking") === "yes" ? "Available, fee unknown" : null,
-    packages: b => b.packages_detail,
   };
   /* Particulars dossier: every field, value or a dash. "Not confirmed" for yes/no fields research
      could not settle. */
@@ -2599,6 +2607,7 @@
         h("div", { class: "hero-fig" }, h("span", { class: "fig-k", text: "Match" }), h("b", { class: "serif" }, fm(sc)), h("span", { class: "hero-sub" }, jar(sc, "xs"), "of 100, vs. all listings")),
         h("div", { class: "hero-fig " + (d == null ? "" : d >= 0 ? "pos" : "neg") }, h("span", { class: "fig-k", text: d == null || d >= 0 ? "Saves vs. Jayne" : "Costs vs. Jayne" }), h("b", { class: "serif", text: d == null ? "—" : money(Math.abs(d)) }), h("span", { class: "hero-sub", text: d == null ? "rent unknown" : `${costOf(b).missing.length ? (d >= 0 ? "at most, " : "at least, ") : ""}a month · ${money(Math.abs(d) * 12)} a year` }))),
       b.scam_flags ? h("p", { class: "callout bad" }, h("b", { text: "Scam warning. " }), b.scam_flags) : null,
+      b.ruled_out ? h("p", { class: "callout bad" }, h("b", { text: "Ruled out " + b.ruled_out.on + ". " }), b.ruled_out.reason + (b.ruled_out.missing ? " Missing: " + b.ruled_out.missing + "." : "")) : null,
       h("div", { class: "dossier-actions" }, cmpBtn,
         b.listing_url ? h("a", { class: "btn ghost sm", href: b.listing_url, target: "_blank", rel: "noopener" }, "Open listing", h("span", { "aria-hidden": "true", text: " ↗" })) : null,
         a ? h("button", { class: "btn ghost sm", type: "button", text: "Neighborhood report", onclick: () => openArea(a) }) : null),
@@ -2610,6 +2619,13 @@
             h("div", { class: "check-main" }, h("p", { class: "check-name", text: r.name }), det ? h("p", { class: "check-det", text: det }) : null),
             h("span", { class: "reqword " + x }, h("i", { "aria-hidden": "true" }), REQ_WORD[x]));
         }))),
+      b.dec ? section("December check",
+        kv([
+          ["Verdict", b.dec.tier], ["Est. monthly", b.dec.est_monthly_cost != null ? money(b.dec.est_monthly_cost) + (b.dec.cost_includes_parking ? "" : " (parking not included)") : null],
+          ["Why", b.dec.why], ["Red-team flags", b.dec.check_notes], ["Ask before touring", b.dec.to_confirm],
+          ["Cats", b.dec.cat_policy], ["Reviews", b.dec.reviews], ["Legal / violations", b.dec.legal],
+          ["Crime nearby", b.dec.crime], ["Available", b.dec.available],
+        ])) : null,
       section("My notes",
         h("div", { class: "notes-card" },
           h("p", { class: "mono-label", id: "d-status-l", text: "Status" }), statusGroup,

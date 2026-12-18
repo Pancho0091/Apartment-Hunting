@@ -1,0 +1,336 @@
+{
+ "region": "Central LA: Koreatown, Mid-Wilshire, Mid-City, Miracle Mile, Hancock Park/Larchmont, Hollywood, East Hollywood, Beverly Grove/Fairfax, Pico-Union, West Adams, Jefferson Park, Exposition Park/USC, Baldwin Hills/Leimert Park",
+ "candidates": [
+  {
+   "name": "The 900",
+   "address": "2880 James M Wood Blvd, Los Angeles, CA 90006",
+   "neighborhood": "Koreatown (south) / Pico-Union edge",
+   "city": "Los Angeles",
+   "year_built": 2021,
+   "unit": "208",
+   "floorplan": "A4-1",
+   "sqft": 705,
+   "base_rent": 2260,
+   "mandatory_fees_monthly": 54,
+   "fees_detail": "Cable/internet $35/mo (required) + an unlabeled $19/mo per-unit charge; water and electric are usage-based",
+   "concession": "none on Apartments.com (HotPads earlier showed $1,000 off if you apply within 48 h of a tour, unverified now)",
+   "concession_terms": "n/a",
+   "net_effective_monthly": 2314,
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "$150 standard/EV (max 2); $250 tandem",
+   "cats_allowed": true,
+   "pet_policy": "Cats and dogs: max 2, 25 lb limit, $50/mo per pet, no pet deposit listed",
+   "in_unit_wd": true,
+   "wd_type": "stacked full-size (LG stacked in a laundry closet, per one unit's description)",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "unverified",
+   "package_handling": "unverified",
+   "internet": "$35/mo required cable/internet package (provider unverified)",
+   "wfh_amenities": "Business center with private offices for remote work",
+   "listing_url": "https://apartments.com/2880-james-m-wood-blvd-los-angeles-ca/ffymj0s",
+   "second_source_url": "https://hotpads.com/the-900-los-angeles-ca-90006-24wy2ww/pad",
+   "photo_url": "https://images1.apartments.com/i2/zZz0ap6I317sE-9bjO3OE1ILleQG6XedTKND8n7wQTg/111/the-900-apartments-los-angeles-ca-1br-1ba---768sf---kitchen.jpg?p=1",
+   "listing_updated": "Apartments.com live fetch 2026-12-14 (unit 208 still listed)",
+   "tier": "candidate",
+   "confidence": "medium",
+   "notes": "Only unit 208 qualifies (705 sf, just over the 700 floor). Base $2,260 is under the cap, but with the required $35 internet and $19 charge it's about $2,314/mo before the $150 parking. The page markets an in-home washer and dryer and lists 'Washer/dryer included,' but the FAQ wording is generic, so ask them to confirm W/D for unit 208. A3-2 (768 sf) is $2,520, too high."
+  },
+  {
+   "name": "Wilshire Vermont",
+   "address": "3183 Wilshire Blvd, Los Angeles, CA 90010",
+   "neighborhood": "Koreatown / Mid-Wilshire (on top of the Wilshire/Vermont Metro station)",
+   "city": "Los Angeles",
+   "year_built": 2007,
+   "unit": "A2.1: 0314 $2,298; 0514 $2,318 (RentCafe 'today'); Westside Rentals shows 5 A2.1 units at $2,289-2,349, all available now",
+   "floorplan": "A2.1 (also A5.1 882 sf at $2,377-2,418)",
+   "sqft": 719,
+   "base_rent": 2298,
+   "mandatory_fees_monthly": 9.68,
+   "fees_detail": "Pest $1.50 + SCEP $2.83 + utility billing admin $5.35, plus usage-based electric/water. Internet $75/mo: Westside Rentals (Dec) lists it as an optional add-on, but the Oct Apartments.com copy lists it as required, so ask.",
+   "concession": "1 month free on base rent + 6 months free internet",
+   "concession_terms": "12-14 month lease; select units, varies by floor plan; 'limited time'",
+   "net_effective_monthly": 2117,
+   "price_includes_concession": false,
+   "available_date": "Now (A5.1 unit 0663 available Jan 11, 2027)",
+   "parking_monthly": "$75-125 standard (max 1); tandem $125-200",
+   "cats_allowed": true,
+   "pet_policy": "Cats: no weight limit or restrictions; $250 deposit, $50/mo pet rent (dogs $500 deposit with breed limits)",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no for market-rate units (building has some affordable units)",
+   "management_company": "Greystar",
+   "package_handling": "24-hour package and delivery assistance",
+   "internet": "$75/mo (required vs optional disputed); 6 months free with special",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.rentcafe.com/apartments/ca/los-angeles/wilshire-vermont/default.aspx",
+   "second_source_url": "https://www.westsiderentals.com/los-angeles-ca/wilshire-vermont-1kzq096",
+   "photo_url": "https://images1.apartments.com/i2/Zfyvz1pnEURGnF60w_Ho7FGeCGh-0TRtJele9XP3mNI/105/wilshire-vermont-los-angeles-ca-1bd-1ba---719sf.jpg?p=1",
+   "listing_updated": "RentCafe 'Updated today' (fetched 2026-12-14); Westside Rentals current",
+   "tier": "candidate",
+   "confidence": "medium",
+   "notes": "Cats are confirmed. In-unit W/D is NOT confirmed: Greystar and RentCafe say nothing about in-unit laundry, Apartments.com uses its generic 'units with in-unit washers and dryers' FAQ text, and VeryApt lists both 'Building Laundry Room' and 'Washer/Dryer In Unit.' Ask for unit 0314 specifically. Net \u2248 $2,298\u00d711/12 \u2248 $2,107 + ~$10 fees on a 12-mo lease. Cannot be a top pick until W/D is confirmed."
+  },
+  {
+   "name": "630 Hauser",
+   "address": "630 Hauser Blvd, Los Angeles, CA 90036",
+   "neighborhood": "Miracle Mile / Park La Brea edge",
+   "city": "Los Angeles",
+   "year_built": 1992,
+   "unit": "108 (RentCafe)",
+   "floorplan": "1x1",
+   "sqft": "707 (RentCafe) / 731-750 (Apartments.com, Westside Rentals)",
+   "base_rent": 2276,
+   "mandatory_fees_monthly": 4.33,
+   "fees_detail": "Utility billing admin $1.50 + SCEP $2.83; gas and water/sewer are usage-based; renters insurance (liability) amount varies",
+   "concession": "none listed",
+   "concession_terms": "n/a",
+   "net_effective_monthly": 2280,
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "Garage $50-75 (EV $25 extra)",
+   "cats_allowed": true,
+   "pet_policy": "Cats allowed: $200 deposit, $35/mo, 40 lb limit",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "Redwood Partners Inc. (per RentCafe)",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.apartments.com/630-hauser-los-angeles-ca/jcc8xb5/",
+   "second_source_url": "https://www.rentcafe.com/apartments/ca/los-angeles/hauser/default.aspx",
+   "photo_url": null,
+   "listing_updated": "Apartments.com metadata 2026-12-15; Westside Rentals copy 2026-12-10",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "NEW this sweep. A cheap all-in total (~$2,280 + $50-75 parking). The W/D evidence conflicts: Apartments.com features and FAQ say in-unit W/D, but RentCafe lists only community 'Laundry Facilities.' A Blueground furnished 2BR in this building advertises in-loft laundry, which suggests at least some units have machines. Call to confirm W/D in unit 108 and its exact sq ft (707 vs 731-750). Older building (1992)."
+  },
+  {
+   "name": "Perinos Luxury Apartments",
+   "address": "635 S Norton Ave, Los Angeles, CA 90005",
+   "neighborhood": "Mid-Wilshire / Windsor Square edge",
+   "city": "Los Angeles",
+   "year_built": 2008,
+   "unit": "unverified (1 unit available)",
+   "floorplan": "1 BD 1 BA",
+   "sqft": "unverified (plan range 650-1,000 sf; prior research had 650)",
+   "base_rent": "2250-2550 (unit price unverified)",
+   "mandatory_fees_monthly": 0,
+   "fees_detail": "Water, trash and sewer are included; no recurring fees listed",
+   "concession": "none",
+   "concession_terms": "n/a",
+   "net_effective_monthly": "2250-2550 (unverified)",
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "$0 (1 covered/garage space included per the Apartments.com FAQ)",
+   "cats_allowed": true,
+   "pet_policy": "$500 pet deposit + $50/mo; a 40 lb limit and breed restrictions are stated for dogs",
+   "in_unit_wd": "unverified",
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "unverified",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.westsiderentals.com/los-angeles-ca/perinos-luxury-apartments-w73nkyj",
+   "second_source_url": "https://www.apartments.com/perinos-luxury-apartments-los-angeles-ca/w73nkyj/",
+   "photo_url": "https://images1.apartments.com/i2/MuLya8OcpwopQDqgtKZPqcpz_QB7XSfjtW-I0S3M-jE/116/perinos-luxury-apartments-los-angeles-ca-primary-photo.jpg",
+   "listing_updated": "Westside Rentals and ForRent 'updated 2 weeks ago'; Apartments.com copy 2026-10-25",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "Cats confirmed. Exact sq ft and price of the available unit are unknown, and the prior note of 650 sf would fail. The Apartments.com FAQ says in-unit W/D, but it also lists community laundry facilities. Call for the available unit's sq ft, price, and W/D. Free parking and included utilities make it the cheapest all-in option IF the unit is 700+ sf at $2,250."
+  },
+  {
+   "name": "30Sixty",
+   "address": "3060 W Olympic Blvd, Los Angeles, CA 90006",
+   "neighborhood": "Koreatown (south)",
+   "city": "Los Angeles",
+   "year_built": 2018,
+   "unit": "306 and 308 ($2,279); 408/606 at $2,371-2,416",
+   "floorplan": "A2",
+   "sqft": 735,
+   "base_rent": "~2486 gross (estimated: the listed $2,279 already includes 6 weeks free spread over 18 months)",
+   "mandatory_fees_monthly": 39.44,
+   "fees_detail": "Trash $35 + SCEP $2.83 + RSO $1.61; electric/water/sewer usage-based (RUBS); internet $40 optional",
+   "concession": "Up to 6 weeks free (already in the listed price) + $500 Look & Lease bonus for 1BRs",
+   "concession_terms": "18-month lease; the Look & Lease bonus requires applying the same day and signing within 24 h",
+   "net_effective_monthly": "2279 listed + 39 fees = ~2318; ~2291 if the $500 L&L is spread over 18 mo",
+   "price_includes_concession": true,
+   "available_date": "Now",
+   "parking_monthly": "unverified (listing shows $125 single / $210 tandem, which look like parking charges; EV $150/$235)",
+   "cats_allowed": true,
+   "pet_policy": "Cats: max 2, $35/mo, $300 deposit, interview and spay/neuter required",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "unverified",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://apartmentfinder.com/California/Los-Angeles-Apartments/30Sixty-Apartments-5yd6k4q",
+   "second_source_url": "https://www.apartments.com/30sixty-los-angeles-ca/dzd8p4l/",
+   "photo_url": null,
+   "listing_updated": "ApartmentFinder metadata 2026-12-15",
+   "tier": "stretch",
+   "confidence": "medium",
+   "notes": "NEW this sweep. Koreatown lease-up pattern: the listed price is already net of 6 weeks free on 18 months. Gross is ~$2,486, so it is only a stretch. It reaches \u2264$2,300 only with the same-day $500 Look & Lease bonus and an 18-month lease, which would end around mid-2028. ApartmentFinder lists W/D as a feature of every floor plan, and HotPads says W/D in each unit. Parking is extra."
+  },
+  {
+   "name": "Gemma (South building)",
+   "address": "3540 Wilshire Blvd / 678 S Ardmore Ave, Los Angeles, CA 90010",
+   "neighborhood": "Koreatown",
+   "city": "Los Angeles",
+   "year_built": "unverified",
+   "unit": "S2-1 South (no specific unit; 'available soon')",
+   "floorplan": "S2-1 - South",
+   "sqft": 800,
+   "base_rent": "~2561 gross (estimated; the listed 'from $2,348' includes 6 weeks free on 18 mo)",
+   "mandatory_fees_monthly": 37.83,
+   "fees_detail": "Trash $35 + SCEP $2.83; package locker $30 one-time; internet $40 optional",
+   "concession": "6 weeks free (already in the price) + $2,000 Look & Lease + one free single parking space",
+   "concession_terms": "18-month lease; apply same day and sign within 24 h for the L&L",
+   "net_effective_monthly": "~2275 (2348 + 38 fees \u2212 111/mo for the L&L over 18 mo)",
+   "price_includes_concession": true,
+   "available_date": "'Available soon' (date unverified)",
+   "parking_monthly": "$0 (one free single space in the special)",
+   "cats_allowed": true,
+   "pet_policy": "Cats: max 2, 35 lb limit, pet interview, spay/neuter",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no",
+   "management_company": "unverified",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.westsiderentals.com/los-angeles-ca/gemma-ssl2gk7",
+   "second_source_url": null,
+   "photo_url": null,
+   "listing_updated": "Westside Rentals 'Last Updated: Today' (fetched 2026-12-14)",
+   "tier": "stretch",
+   "confidence": "low",
+   "notes": "The page says 'Each unit has in-unit washer/dryer.' The $2,348 is the bottom of a $2,348-2,800 range for a plan with no unit listed yet, so the real unit could price higher. Available units S6-1A 735 sf $2,439 and S8-1A 800 sf $2,462 net to ~$2,366-2,389 even with the L&L, which fails. Requires an 18-month lease and a same-day decision."
+  }
+ ],
+ "ruled_out": [
+  {
+   "name": "Hana (801 S Berendo)",
+   "reason": "Cats OK ($35/mo) and in-unit W/D, but unit 405 (721 sf) is $2,296 already net of 4 weeks free on an 18-mo lease (gross ~$2,420). That's ~$2,336 with $40 required fees, or ~$2,308 even with the $500 L&L. It needs 18 months, so it isn't a near_miss. Unit 303 (708 sf) is $2,447 net from Jan 5. Misses by ~$8-36/mo."
+  },
+  {
+   "name": "Nova on Wilshire (3980 Wilshire)",
+   "reason": "Cats OK ($50/mo, $500 deposit), stackable LG W/D. Only unit 206 (740 sf) is near budget, at $2,600 base. 6 weeks free on a 13-mo lease nets ~$2,300 before the required SCEP, insurance and RUBS trash, and parking is $125-250. Just over the cap; special terms are unconfirmed ('call for details')."
+  },
+  {
+   "name": "Kara (815-831 S Kingsley)",
+   "reason": "Cats OK (max 2, $35/mo). Cheapest 700+ sf 1BR is unit 203 (745 sf) at $2,414 + $35 trash; the price likely already includes the 18-mo credit (Oct copy)."
+  },
+  {
+   "name": "Harper (800 S Harvard)",
+   "reason": "700+ sf 1BRs are $2,565+ even with the credit, plus $35 trash (prior pass; not re-fetched, rate limit)."
+  },
+  {
+   "name": "Gemma 735/800 sf available units (S6-1A, S8-1A)",
+   "reason": "$2,439/$2,462 already net of 6 wks/18 mo, so ~$2,366+ even with the L&L. Only the unpriced S2-1 is listed as a stretch."
+  },
+  {
+   "name": "sageLA (200 N Vermont)",
+   "reason": "700+ sf 1BRs are $2,772-3,065 (prior Dec 3 copy; index shows from $2,395 for smaller plans)."
+  },
+  {
+   "name": "El Centro Apartments & Bungalows (6200 Hollywood Blvd)",
+   "reason": "Cheapest 700+ sf 1BR is $2,529 (702 sf) per prior pass. An Oct index shows a '2 Months Free' tag, but the price wasn't re-verified (rate limit)."
+  },
+  {
+   "name": "Sawyer (411 S Normandie)",
+   "reason": "A4 (724 sf) is $2,371-2,416 already net on 18 mo + $35 trash. W/D also conflicts: the FAQ says 'does not offer in-unit laundry'."
+  },
+  {
+   "name": "Sienna (1011 S Serrano)",
+   "reason": "Cats OK per Westside Rentals/HotPads (Apartments.com wrongly says no pets). K (723 sf) is $2,353+ and D (742 sf) $2,367+, both net of 4 wks/18 mo, plus $40 fees, so ~$2,365+ even with the L&L. An Apartments.com unit 401 (786 sf, $2,225) appears only in an undated copy and not on Westside Rentals, so it's unverified."
+  },
+  {
+   "name": "1365 / 1365\u00bd Masselin Ave (Mid-City fourplex)",
+   "reason": "Homes.com shows it rented on 2026-12-08 (last rent $2,355). The laundry is described as 'In Kitchen,' not confirmed W/D."
+  },
+  {
+   "name": "Hudson (640 S St Andrews)",
+   "reason": "No in-unit laundry (FAQ); 700+ sf 1BRs are $3,039+."
+  },
+  {
+   "name": "Mason (3325 Wilshire)",
+   "reason": "All 1BRs are 507-677 sf."
+  },
+  {
+   "name": "Coro (3045 Crenshaw)",
+   "reason": "The only priced 700+ plan is A06 (701 sf) at $2,587, and A02a (902 sf) is unpriced. The special is only up to 2+2 weeks free. W/D isn't stated."
+  },
+  {
+   "name": "Jasper (2528 S Grand)",
+   "reason": "A1 705 sf $2,799+ (prior pass)."
+  },
+  {
+   "name": "The Pearl (687 S Hobart)",
+   "reason": "Cats OK, but priced 1BRs are 575-598 sf at $2,746+. The A-L1 747 sf plan is unpriced, and W/D isn't stated."
+  },
+  {
+   "name": "Nari Koreatown (3150 Wilshire)",
+   "reason": "1BRs are 649-660 sf at $2,618+, plus $220/mo cable and connectivity fees."
+  },
+  {
+   "name": "The BORA 3170 (3170 W Olympic)",
+   "reason": "1BRs are 610-612 sf."
+  },
+  {
+   "name": "LA1440 (1440 Gordon St, Hollywood)",
+   "reason": "1BRs are 625-675 sf."
+  },
+  {
+   "name": "Atwood Hollywood (1338 Gordon St)",
+   "reason": "Only 1BR is 657 sf."
+  },
+  {
+   "name": "Roya, 738 Normandie, 983 Dewey, BORA, Fairfax Flats, Luna on Wilshire, Westmore, The Thompson",
+   "reason": "1BRs under 700 sf (prior passes and this sweep)."
+  },
+  {
+   "name": "The Normandie (1124 S Normandie)",
+   "reason": "The only 700+ 1BR (740 sf) is $2,445-2,545, already net of 1 month free (prior pass)."
+  },
+  {
+   "name": "5700 W Olympic Blvd #209 / #307 (Miracle Mile)",
+   "reason": "Cats OK and garage parking $100, but shared on-site laundry only."
+  },
+  {
+   "name": "1258 S Orange Dr Unit 1",
+   "reason": "Shared laundry room; permit street parking."
+  },
+  {
+   "name": "6151 Orange St #204 (Beverly Grove condo)",
+   "reason": "569 sf; on-site laundry."
+  },
+  {
+   "name": "8585 Burton Way (Burton West, Beverly Grove)",
+   "reason": "815 sf, $2,295, cat-friendly, but shared laundry facility."
+  },
+  {
+   "name": "3715 W 27th St (West Adams)",
+   "reason": "W/D is 'in select units' and 'planned'; no unit-level data."
+  },
+  {
+   "name": "1332 S Mansfield Ave (Mid-City fourplex)",
+   "reason": "$1,950, but no sq ft, laundry or pet info, and the description mentions only AC/fans (Nov copy). Unverified and likely fails W/D."
+  },
+  {
+   "name": "Known no-pets or dogs-only (skipped)",
+   "reason": "616 Kenmore, Fedora Flats, Atlas (dogs only per apartments.com tag), La Vida Melrose (dogs only tag)."
+  }
+ ],
+ "notes": "Sweep 3, central region, 2026-12-14. WebFetch hit its hourly rate limit near the end, so the broad sweep is incomplete. Not reached: 312 S Willaman Dr (Beverly Grove, 695-1,095 sf from $2,298, 'advertised rent is a move-in concession', W/D listed, pets unverified; worth a follow-up), Park La Brea (from $1,937; W/D only in select renovated units, needs unit-level check), Masselin Park West, The Arden (3921 Wilshire, from $2,221), Arrive Hollywood 705 sf units, and owner-rented condos in Jefferson Park, Baldwin Hills/Leimert and Exposition Park. Koreatown pattern confirmed again: Tripalink/Jamison-style buildings (Hana, Kara, Gemma, Sawyer, Sienna, 30Sixty) list prices ALREADY net of 4-6 weeks free on an 18-month lease and add $35 trash, so their 700+ sf units land at ~$2,290-2,400 effective. None meets the \u226415-month near_miss rule. Cat policy: every candidate and stretch now has cats confirmed. The open risk is in-unit W/D for Wilshire Vermont, 630 Hauser and Perinos, where Apartments.com's generic 'units with in-unit washers and dryers' FAQ text is not reliable. Call each and ask about the specific unit. Small-landlord/condo sweep (Miracle Mile, Mid-City, Beverly Grove): most sub-$2,300 1BRs found have shared laundry or are under 700 sf. In-unit W/D at this price in these areas is rare outside newer complexes."
+}

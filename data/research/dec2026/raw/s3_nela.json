@@ -1,0 +1,312 @@
+{
+ "region": "NE LA / Eastside: Chinatown, Echo Park, Historic Filipinotown, Westlake, Silver Lake, Los Feliz, Atwater Village, Glassell Park, Highland Park, Eagle Rock, Mount Washington, Cypress Park, Lincoln Heights, Elysian Valley, Boyle Heights",
+ "candidates": [
+  {
+   "name": "The Hamilton",
+   "address": "1041 N Cummings St, Los Angeles, CA 90033",
+   "neighborhood": "Boyle Heights",
+   "city": "Los Angeles",
+   "year_built": 2024,
+   "unit": "304",
+   "floorplan": "1 bd / 1 ba",
+   "sqft": 707,
+   "base_rent": 1995,
+   "mandatory_fees_monthly": 0,
+   "fees_detail": "Trash included; $45 app fee; deposit $1,995; Spectrum internet extra",
+   "concession": "none listed",
+   "concession_terms": null,
+   "net_effective_monthly": 1995,
+   "price_includes_concession": false,
+   "available_date": "Now (Dec 2026)",
+   "parking_monthly": 100,
+   "cats_allowed": true,
+   "pet_policy": "Cats allowed (Zillow: cats + small dogs); possible breed/weight limits and extra fees; amounts not published",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no (none stated)",
+   "management_company": "USC Village Properties LLC (owner/on-site manager), (626) 414-1521",
+   "package_handling": "unverified",
+   "internet": "Spectrum available",
+   "wfh_amenities": "none listed",
+   "listing_url": "https://www.apartments.com/the-hamilton-los-angeles-ca/86mhln1",
+   "second_source_url": "https://www.zillow.com/apartments/los-angeles-ca/the-hamilton/9TyzVX",
+   "photo_url": null,
+   "listing_updated": "2026-12-15 (apartments.com metadata)",
+   "tier": "candidate",
+   "confidence": "high",
+   "notes": "Best new find. 18-unit, 3-story 2024 building. Assigned garage parking costs $100/mo. All-in about $2,095 plus the unpublished cat fee. 'USC Village Properties' is just the LLC name; no student-only restriction is mentioned, but confirm. Also confirm the bedroom has a door and ask for the cat fee amounts. Only 1 unit is listed."
+  },
+  {
+   "name": "Jia",
+   "address": "639 N Broadway, Los Angeles, CA 90012",
+   "neighborhood": "Chinatown",
+   "city": "Los Angeles",
+   "year_built": 2013,
+   "unit": "1-502",
+   "floorplan": "One B",
+   "sqft": 700,
+   "base_rent": 2222,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "Equity: price may exclude required fees; residents pay utilities",
+   "concession": "Up to 1/2 month free on select homes (Zillow); Equity site tags only studios",
+   "concession_terms": "New residents, select units, through Dec 19 2026",
+   "net_effective_monthly": 2222,
+   "price_includes_concession": false,
+   "available_date": "2026-12-14 (Now)",
+   "parking_monthly": "unverified",
+   "cats_allowed": true,
+   "pet_policy": "Up to 3 cats; $45/mo per cat; $500 deposit (Zillow Dec 2026)",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "no (none stated)",
+   "management_company": "Equity Residential",
+   "package_handling": "unverified",
+   "internet": "Community Wi-Fi up to 1 Gb/s; AT&T Fiber (prior research)",
+   "wfh_amenities": "Business center (prior research)",
+   "listing_url": "https://www.equityapartments.com/los-angeles/chinatown/jia-apartments",
+   "second_source_url": "https://www.zillow.com/apartments/los-angeles-ca/jia/CkCM7M/",
+   "photo_url": null,
+   "listing_updated": "2026-12-14",
+   "tier": "candidate",
+   "confidence": "high",
+   "notes": "Cats are now confirmed ($45/mo + $500). Unit 1-502 is exactly 700 sf. The underground garage price is unpublished, so all-in is about $2,267 + parking. Other 1BRs: 1-630 (700 sf) $2,312 and 1-319 (712 sf) $2,318 are just over budget. 1-313 and 1-613 (686 sf) fail the 700 sf rule. The unit is available now, so ask whether they would hold it to mid-January."
+  },
+  {
+   "name": "315 South Avenue 55",
+   "address": "315 S Avenue 55, Los Angeles, CA 90042",
+   "neighborhood": "Highland Park",
+   "city": "Los Angeles",
+   "year_built": "unverified",
+   "unit": "2 units (numbers not given)",
+   "floorplan": "1 bd / 1 ba",
+   "sqft": 700,
+   "base_rent": 2084,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "Fees may apply (not itemized)",
+   "concession": "none listed",
+   "concession_terms": null,
+   "net_effective_monthly": 2084,
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "unverified",
+   "cats_allowed": true,
+   "pet_policy": "Cats and dogs allowed, 1 of each max (Zumper); craigslist: extra fees and deposit may apply",
+   "in_unit_wd": "unverified",
+   "wd_type": "stacked full-size (select units)",
+   "true_1br": true,
+   "income_or_age_restricted": "no (none stated)",
+   "management_company": "Bold Partners LLC",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.apartments.com/315-south-avenue-55-los-angeles-ca/mpex13k",
+   "second_source_url": "https://www.zumper.com/apartment-buildings/p548952/315-south-avenue-55-highland-park-los-angeles-ca",
+   "photo_url": null,
+   "listing_updated": "2026-12-15 (apartments.com); Zumper 2026-12-07",
+   "tier": "candidate",
+   "confidence": "low",
+   "notes": "Price conflict across sources: $2,084 to $2,287 on apartments.com and Zumper, but $2,395 on an undated Zillow copy. The stacked W/D is in 'select units' only, so confirm it is in the unit offered. Assigned parking is an extra monthly fee (amount not listed). Remodeled vintage building, walkable to York Blvd and Fig caf\u00e9s."
+  },
+  {
+   "name": "Mozaic at Union Station",
+   "address": "888 N Alameda St, Los Angeles, CA 90012",
+   "neighborhood": "Chinatown / Union Station",
+   "city": "Los Angeles",
+   "year_built": 2007,
+   "unit": "E-412E",
+   "floorplan": "1 bd / 1 ba",
+   "sqft": 770,
+   "base_rent": 2399,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "unverified",
+   "concession": "Up to 1/2 month free on select homes",
+   "concession_terms": "New residents, select units, through Dec 19 2026 (Zillow)",
+   "net_effective_monthly": 2299,
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "unverified",
+   "cats_allowed": true,
+   "pet_policy": "Up to 3 cats; $45/mo per cat; $500 deposit",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": true,
+   "income_or_age_restricted": "unverified",
+   "management_company": "Equity Residential",
+   "package_handling": "unverified",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.zillow.com/apartments/los-angeles-ca/mozaic-at-union-station/5XrWdN",
+   "second_source_url": "https://www.equityapartments.com/los-angeles/union-station/mozaic-at-union-station-apartments",
+   "photo_url": null,
+   "listing_updated": "2026-12-05 (Zillow)",
+   "tier": "near_miss",
+   "confidence": "low",
+   "notes": "Equity's site (undated copy) lists the 770 sf unit at $2,349; Zillow (Dec 5) shows $2,399. Net is about $2,251 to $2,299 on 12 months only if the half-month special applies to this unit, and it must be signed by Dec 19. Other units: 779 sf $2,385\u20132,435; the 644 sf $2,193 unit fails the sq ft rule. Garage parking price is unpublished."
+  },
+  {
+   "name": "Wilco",
+   "address": "2525 Wilshire Blvd, Los Angeles, CA 90057",
+   "neighborhood": "Westlake",
+   "city": "Los Angeles",
+   "year_built": 2019,
+   "unit": "217",
+   "floorplan": "A6",
+   "sqft": 732,
+   "base_rent": 2599,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "unverified",
+   "concession": "1.5 months free + $1,000 look & lease on vacant units",
+   "concession_terms": "Restrictions apply; lease term unverified (assumed 12 mo)",
+   "net_effective_monthly": 2191,
+   "price_includes_concession": false,
+   "available_date": "Now",
+   "parking_monthly": "unverified",
+   "cats_allowed": true,
+   "pet_policy": "Cats OK; $50/mo, $500 deposit; no restrictions listed",
+   "in_unit_wd": true,
+   "wd_type": "vented full-size (all units)",
+   "true_1br": true,
+   "income_or_age_restricted": "no (none stated)",
+   "management_company": "unverified",
+   "package_handling": "Package management system (prior research)",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.zillow.com/apartments/los-angeles-ca/wilco/9MMpFy",
+   "second_source_url": "https://www.apartments.com/wilco-los-angeles-ca/07c3d12",
+   "photo_url": null,
+   "listing_updated": "Zillow undated; apartments.com copy 2026-10-10",
+   "tier": "stretch",
+   "confidence": "low",
+   "notes": "Net on 12 months is $2,274 from the free weeks alone, or $2,191 with the $1,000 look-and-lease. Adding $50 cat rent gives $2,241 to $2,324, and the gated parking fee is unknown. Unit 702 (732 sf) is $2,659. The Oct copy listed a smaller special (1 month + $250)."
+  },
+  {
+   "name": "Atlas",
+   "address": "2500 Wilshire Blvd, Los Angeles, CA 90057",
+   "neighborhood": "Westlake",
+   "city": "Los Angeles",
+   "year_built": 2022,
+   "unit": "724 (also 812, 824; 512 from Dec 23)",
+   "floorplan": "C4-1-1BA",
+   "sqft": 724,
+   "base_rent": 2670,
+   "mandatory_fees_monthly": "unverified",
+   "fees_detail": "$300 holding fee, $51 app fee; utilities extra",
+   "concession": "Up to 2 months free on 15-mo lease + 1 free parking space + $2,000 look & lease (select units, same-day apply)",
+   "concession_terms": "15-month lease; listed prices already net of the free months",
+   "net_effective_monthly": 2181,
+   "price_includes_concession": true,
+   "available_date": "Now",
+   "parking_monthly": 0,
+   "cats_allowed": true,
+   "pet_policy": "Cats allowed, 2 max; HotPads: $35/mo + $300 deposit per cat; ForRent: $50/mo pet fee",
+   "in_unit_wd": true,
+   "wd_type": "unverified",
+   "true_1br": "unverified",
+   "income_or_age_restricted": "no (none stated)",
+   "management_company": "unverified",
+   "package_handling": "Package service (prior research)",
+   "internet": "unverified",
+   "wfh_amenities": "unverified",
+   "listing_url": "https://www.forrent.com/ca/los-angeles/atlas/48slttk",
+   "second_source_url": "https://hotpads.com/atlas-los-angeles-ca-90057-2407r6r/pad",
+   "photo_url": null,
+   "listing_updated": "ForRent 'updated 1 day ago' (undated)",
+   "tier": "stretch",
+   "confidence": "low",
+   "notes": "The listed $2,314 is already net of 2 months free on 15 months, so gross is about $2,670. With the $2,000 look-and-lease it is about $2,181, plus one free parking space. Two problems: a 724 sf '1BR + Den' plan also exists, so a separate enclosed bedroom is unverified for C4; and an undated HotPads copy shows no special with 645\u2013655 sf 1BRs at $2,400+, so the special may have changed. Call to confirm."
+  }
+ ],
+ "ruled_out": [
+  {
+   "name": "Silverlake Garden Apartments (2421-2477 Silver Lake Blvd)",
+   "reason": "Zillow: 'Cats and dogs are not allowed.' Fails the cat rule."
+  },
+  {
+   "name": "Sakura Crossing (235 S San Pedro St)",
+   "reason": "The only 700+ sf 1BR is 772 sf at $2,345, with no special on 1BRs on Equity's site. Cat terms are unverified (Equity says only 'pet friendly'). Over budget with no confirmed concession (it would net ~$2,247 if Equity's half-month 'select homes' special applied)."
+  },
+  {
+   "name": "Solari Silver Lake (505 N Silver Lake Blvd)",
+   "reason": "Cats are allowed and W/D is in-unit, but units 105/302 are $2,350/$2,375 with no special (RentCafe, Dec 13). Some units are income-restricted."
+  },
+  {
+   "name": "Avenue 34 (131 W Ave 34, Lincoln Heights)",
+   "reason": "Cheapest listed A3 is $2,631 (A120, 678\u2013726 sf range, so the unit's size is unverified). 6 weeks free + $1,000 L&L nets ~$2,241\u20132,324, but parking is $200\u2013300/mo. Pets: 2 max, $50/mo (cat-specific policy not stated). Fails on all-in cost and unverified sf."
+  },
+  {
+   "name": "Encore Echo Park (226 N Lake St)",
+   "reason": "Cats/dogs allowed and stackable W/D in all units, but no 1BR is listed anywhere (Zillow shows only a 466 sf studio). Nothing available."
+  },
+  {
+   "name": "Canyon LA / Canyon Apartments (1250 W Court St)",
+   "reason": "Cats OK and in-unit W/D, but 1BRs are 582\u2013600 sf (fails 700 sf)."
+  },
+  {
+   "name": "Zag Apartments (1750 Glendale Blvd)",
+   "reason": "Cats OK and in-unit W/D, but 1BRs start at $2,595 (666 sf); the 705 sf plan is $2,695+. Over budget."
+  },
+  {
+   "name": "Rowena (2854 Rowena Ave, Silver Lake/Los Feliz)",
+   "reason": "700 sf, in-unit W/D, cats OK ($25/mo, $500 deposit, 1 pet), but gross is $2,595 and the 5-weeks-free on 13 months nets $2,362. Fails stretch math."
+  },
+  {
+   "name": "The Rosenell (433 Rosenell Ter, Echo Park)",
+   "reason": "692 sf (fails 700 sf). $2,303 net of 1 month free; in-unit W/D; pet policy 'negotiable'."
+  },
+  {
+   "name": "Parkview Living (1902 Park Ave, Echo Park)",
+   "reason": "55+ community; 1BRs 576\u2013601 sf."
+  },
+  {
+   "name": "The Coronado (1032 N Coronado St)",
+   "reason": "1BR is 500 sf."
+  },
+  {
+   "name": "Belmont Station (1304 W 2nd St)",
+   "reason": "1BR is 681 sf (fails 700 sf). Cats $50/mo, $500 deposit."
+  },
+  {
+   "name": "230 S Carondelet St #4 (Westlake)",
+   "reason": "700 sf, stackable W/D, cats OK, $1,995, but no parking for this unit."
+  },
+  {
+   "name": "3100 W London St (Silver Lake)",
+   "reason": "1BR 450\u2013540 sf."
+  },
+  {
+   "name": "East Ave 44 (44 E Avenue 44, Highland Park)",
+   "reason": "W/D hookups only (no machines). 950 sf, $2,295, cats $35/mo."
+  },
+  {
+   "name": "6819 N Figueroa St #10/#15 (Highland Park)",
+   "reason": "550/600 sf."
+  },
+  {
+   "name": "1443 N Avenue 47 (Highland Park)",
+   "reason": "600 sf."
+  },
+  {
+   "name": "5635 Monte Vista St (Highland Park)",
+   "reason": "Zillow (Nov) lists only 650 sf 1BRs at $2,195; W/D only in select units. Zumper mentions an 800 sf plan at $2,195, which is unverified; worth a call only if that plan is real."
+  },
+  {
+   "name": "3813 Baldwin St #8 (Lincoln Heights)",
+   "reason": "No in-unit W/D (on-site laundry room)."
+  },
+  {
+   "name": "2561 W Ave 33 #3 (Glassell Park)",
+   "reason": "620 sf; description says community W/D."
+  },
+  {
+   "name": "Glenhurst (3243 Glenhurst Ave, Atwater)",
+   "reason": "550 sf, street parking only."
+  },
+  {
+   "name": "2418 Loma Vista Pl #1 (Silver Lake)",
+   "reason": "No pets; street parking; 600 sf."
+  }
+ ],
+ "notes": "Sweep run Dec 14, 2026. Cats are now confirmed at Jia and Mozaic ($45/mo, $500 deposit; Zillow, Equity listings), Wilco ($50/$500) and Atlas ($35/$300 on HotPads). Silverlake Garden is NO PETS. New find: The Hamilton (Boyle Heights, built 2024), unit 304, 707 sf, $1,995 + $100 garage parking, cats OK, in-unit W/D. Best value in the region; call to confirm cat fees and that there is no student restriction. Unverified leads (fetch limit hit before checking): 5743 Aldama St, Highland Park (Zillow building page; 1BR with in-unit W/D, $2,200 gross with 1 month free = $1,915 + $100 parking; sq ft and pets unknown) https://www.zillow.com/b/5743-aldama-st-los-angeles-ca/34.11637,-118.192856_ll ; 4138 Brunswick Ave, Atwater Village ($2,195, in-unit laundry, parking in front; sq ft and pets unknown) https://www.zumper.com/apartment-buildings/p1719037/l-urban-and-l-kessman-trustee-atwater-village-los-angeles-ca ; craigslist 'Echo Park Craftsman 1Bed w/ Yard, A/C, & Laundry' $2,295, which matched the cat + W/D-in-unit filter https://www.craigslist.org/view/d/los-angeles-echo-park-craftsman-1bed/u3M76aYFBowE48b8Fid7ow ; craigslist '318 N Ave 57' Highland Park $1,995 (same filter) https://www.craigslist.org/view/d/los-angeles-318-ave-57-hardwood/iJ5rZ2e6M1Qt88VANazfPe ; Boyle Heights 1815 E 2nd St #19 ($1,677) and 1512 Pennsylvania Ave #2 ($1,950), both tagged in-unit laundry on Zumper with no details. Method: building pages, Zillow, Zumper filtered searches (1 bd, under $2,300, cats, in-unit laundry). Apartments.com filtered and Westside Rentals pages returned errors. The WebFetch hourly rate limit was hit at the end, so the craigslist and owner-unit leads above are unchecked. Small-landlord condos and ADUs were hard to surface. Most NE LA small-building 1BRs with in-unit W/D are 500\u2013650 sf, so the 700 sf rule eliminates most of them."
+}

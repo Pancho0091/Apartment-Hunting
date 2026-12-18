@@ -1,0 +1,484 @@
+{
+ "checked_date": "2026-12-15",
+ "buildings": [
+  {
+   "name": "Urban Village Apartments",
+   "address": "1081 Long Beach Blvd, Long Beach, CA 90813",
+   "management_company": "Conflicting: apartments.com names Sares Regis Group; the manager's reply on a Jan 2026 review is signed from a pinnacleliving.com address (Pinnacle Living). A Greystar blog post also features the building (likely an older marketing piece). Ask who manages it now.",
+   "reviews": {
+    "summary": "There are very few reviews, and the ones that exist are positive. Apartments.com/ForRent show 5.0 from 2 verified-renter reviews (Jul 2025 and Jan 2026), and management replied to the 2026 one. ApartmentFinder shows the same 2 reviews. Zillow and RentCafe have no reviews for the building. Yelp is blocked by robots, so it was not checked. Google could not be checked. With so few reviews, this is weak evidence either way.",
+    "ratings": [
+     {
+      "source": "Apartments.com / ForRent (same reviews)",
+      "rating": 5.0,
+      "count": 2,
+      "date_range": "2025-07 to 2026-01"
+     },
+     {
+      "source": "ApartmentFinder",
+      "rating": "not shown",
+      "count": 2,
+      "date_range": "same reviews"
+     },
+     {
+      "source": "Zillow",
+      "rating": "none",
+      "count": 0,
+      "date_range": "n/a"
+     },
+     {
+      "source": "Yelp/Google",
+      "rating": "not checked (Yelp blocked)",
+      "count": null,
+      "date_range": null
+     }
+    ],
+    "top_complaints": [
+     "No complaints found in the accessible reviews."
+    ],
+    "top_praise": [
+     "\"Wonderful management! Living here has been nothing but easy...\" (1/17/26)",
+     "\"Great Apartments We have been living here since February...\" (7/21/25)"
+    ]
+   },
+   "reddit": "Nothing found. Searches for '\"Urban Village\" Long Beach reddit' returned only listing sites.",
+   "legal": "No lawsuits, code cases or news about this building were found. Sares Regis is a large West Coast developer/manager, and searches turned up no notable tenant suits under that name. Pinnacle has not been researched in depth. Long Beach city code enforcement records were not searched (no public per-address lookup was reached). The building is not RSO; Long Beach has no local rent control, though state AB 1482 may apply depending on its 2014 build date (buildings under 15 years old are exempt until 2029).",
+   "crime_area": "North Downtown / central Long Beach on the Long Beach Blvd A Line corridor, about 3 blocks from Anaheim St station. Citywide 2025 trends are improving: through June 2025, LBPD reported violent crime down 2.1% (shootings -29%, murders -28%) and property crime down 23.6%, with vehicle theft down 33.6%. No address-level figures were obtained. A spot-check of an LBPD daily blotter (Jan 27, 2026) showed no incidents on the 1000/1100 blocks. Residents and businesses have reported a visible homelessness presence along the A Line in downtown LB, tied to Metro's end-of-line policy (CBS LA, 2022, residents' claims). Use the LBPD crime dashboard to check the \u00bc-mile radius before signing.",
+   "practical_red_flags": [
+    "Train bells and street-running A Line trains right on Long Beach Blvd. Ask for a unit that doesn't face the boulevard if you'll be home all day.",
+    "Price is $11\u2013$16 over the cap on apartments.com ($2,311/$2,316). The building site's $2,285/$2,290 is probably for a specific lease term. Zillow shows a different 1BR (#0106) at $2,217 for Jan 15, but it is 669 sq ft, below the 700 sq ft minimum.",
+    "Utilities are billed by usage plus a $4.15\u2013$4.95/mo billing fee. Renter's insurance is required. Parking is $50\u2013$150/mo.",
+    "Pet rent is $50\u2013$75/mo per pet plus a $500 deposit per pet.",
+    "Upside: a 24/7 package locker system ($10 one-time) suits heavy Amazon use."
+   ],
+   "requirement_recheck": "Cats are allowed (max 2; $500 deposit; $50\u2013$75/mo). Zillow and apartments.com both list an in-unit washer/dryer, and the ApartmentFinder floor plans show in-home W/D. The type of machine is unverified. The A3 unit is 712 sq ft. It is a true 1BR. Rent is slightly over the cap on aggregators.",
+   "dd_verdict": "green",
+   "dd_reason": "Nothing negative turned up (few but positive reviews, no legal or news issues, package lockers). The open items are the $11\u2013$16 price overage, train noise, and confirming who manages the building.",
+   "sources": [
+    {
+     "title": "Apartments.com listing",
+     "url": "https://www.apartments.com/urban-village-apartments-long-beach-ca/0bwhjk2/"
+    },
+    {
+     "title": "ForRent reviews",
+     "url": "https://forrent.com/ca/long-beach/urban-village-apartments/nbwhpkp"
+    },
+    {
+     "title": "ApartmentFinder",
+     "url": "https://apartmentfinder.com/California/Long-Beach-Apartments/Urban-Village-Apartments"
+    },
+    {
+     "title": "Zillow building page",
+     "url": "https://www.zillow.com/apartments/long-beach-ca/urban-village-apartments/5jvGbT"
+    },
+    {
+     "title": "LBPD blotter Jan 27 2026",
+     "url": "https://longbeach.gov/police/news/lbpd-blotter-jan-27-2026/"
+    },
+    {
+     "title": "City of Long Beach memo: 2025 mid-year crime reduction update (Jul 21, 2025)",
+     "url": "https://www.longbeach.gov/globalassets/city-manager/media-library/documents/memos-to-the-mayor-tabbed-file-list-folders/2025/july-21--2025---crime-reduction-update-and-summer-review"
+    },
+    {
+     "title": "LBPD interactive crime dashboard",
+     "url": "https://longbeach.gov/police/press-releases/lbpd-launches-new-interactive-crime-dashboard/"
+    },
+    {
+     "title": "CBS LA: residents say A Line worsens downtown homelessness (Oct 2022)",
+     "url": "https://www.cbsnews.com/losangeles/news/long-beach-residents-say-public-transportation-is-making-homeless-crisis-worse"
+    }
+   ]
+  },
+  {
+   "name": "Ambassador Executive Residences (historic Ambassador Apartments)",
+   "address": "35 N Alboni Pl, Unit 107, Long Beach, CA 90802",
+   "management_company": "Ambassador Executive Residences, LLC ('The Executive Residences Team'), marketed through cityrentalsonline.com. On-site management.",
+   "reviews": {
+    "summary": "No reviews on apartments.com, PadMapper, Zillow or Rentable. Yelp and Google were not checked (Yelp blocks fetching).",
+    "ratings": [
+     {
+      "source": "Apartments.com",
+      "rating": "none",
+      "count": 0,
+      "date_range": "n/a"
+     }
+    ],
+    "top_complaints": [
+     "None found."
+    ],
+    "top_praise": [
+     "None found."
+    ]
+   },
+   "reddit": "Nothing found.",
+   "legal": "No lawsuits or news found. This is a 1925, 42-unit building, so it is likely subject to state AB 1482 rent caps and just-cause rules.",
+   "crime_area": "Alamitos Beach, about a block from Ocean Blvd and near Bixby Park and the eastern edge of downtown. It is a dense, walkable area where street parking is scarce. No address-level crime data was obtained; check the LBPD crime dashboard. Citywide, 2025 property crime fell about 24% (Jul 2025 city memo).",
+   "practical_red_flags": [
+    "LAUNDRY IS SETTLED: most likely shared on-site laundry, NOT in-unit. The operator's own listing text says 'Onsite Laundry' on Westside Rentals (updated 1 day ago), Rentable lists 'On-site Laundry', apartments.com amenities list 'Laundry Facilities' (with no W/D in units), and the sibling apartments.com listing for the same address ('35 N Alboni Plz') lists 'Laundry Facilities' only. The apartments.com 'Washer/Dryer' feature and the FAQ line about 'units with in-unit W/D' look like site template text.",
+    "$99/mo flat utility fee (confirmed in the listing description).",
+    "1925 building: older plumbing and windows, and no AC listed.",
+    "Garage parking is $100/mo, free for the first 6 months as a special."
+   ],
+   "requirement_recheck": "FAILS the in-unit W/D requirement (on-site laundry only per 3 listings including the operator's text). Cats are allowed (one listing shows a $100/mo cat fee for the studio listing). Unit 107 is 750 sq ft, $2,150, available Jan 15, 2027.",
+   "dd_verdict": "red",
+   "dd_reason": "The listing descriptions consistently say on-site laundry, so in-unit W/D (a hard requirement) is almost certainly not met.",
+   "sources": [
+    {
+     "title": "Westside Rentals listing (description: Onsite Laundry, $99 utility fee)",
+     "url": "https://www.westsiderentals.com/long-beach-ca/ambassador-executive-residences-llc-1se0816"
+    },
+    {
+     "title": "Apartments.com listing",
+     "url": "https://www.apartments.com/ambassador-executive-residences-llc-long-beach-ca/1se0816/"
+    },
+    {
+     "title": "Rentable (On-site Laundry)",
+     "url": "https://www.rentable.co/long-beach-ca/35-n-alboni-pl"
+    },
+    {
+     "title": "Apartments.com '35 N Alboni Plz' (Laundry Facilities)",
+     "url": "https://www.apartments.com/35-n-alboni-plz-long-beach-ca/5brh7em/"
+    },
+    {
+     "title": "City Rentals Online building page",
+     "url": "https://www.cityrentalsonline.com/historic-ambassador-apartments"
+    },
+    {
+     "title": "PadMapper (42 units)",
+     "url": "https://www.padmapper.com/buildings/p195375/ambassador-executive-residences-llc-apartments-at-35-n-alboni-pl-long-beach-ca-90802"
+    },
+    {
+     "title": "LBPD interactive crime dashboard",
+     "url": "https://longbeach.gov/police/press-releases/lbpd-launches-new-interactive-crime-dashboard/"
+    }
+   ]
+  },
+  {
+   "name": "23 N Alboni Pl (townhome-style 1BR)",
+   "address": "23 N Alboni Pl, Long Beach, CA 90802",
+   "management_company": "We Manage Inc. (We Manage Property Management, 316 Redondo Ave, Long Beach), per Rentler. Its Google rating is about 3.2/5 from 49 reviews (as aggregated by PropertyManagement.com). Tenant reviews average about 2.6, with complaints about unprofessional conduct, poor communication and showing problems.",
+   "reviews": {
+    "summary": "There are no reviews of the building itself (it is a small private property). The manager, We Manage, has mixed-to-poor tenant reviews on Google: about 3.2 from 49 reviews, and about 2.6 among roughly 32 tenant reviews, as aggregated by PropertyManagement.com.",
+    "ratings": [
+     {
+      "source": "Google (via PropertyManagement.com) \u2014 We Manage Inc.",
+      "rating": 3.2,
+      "count": 49,
+      "date_range": "undated aggregate"
+     }
+    ],
+    "top_complaints": [
+     "Unprofessional conduct (13 of 19 negative tenant reviews)",
+     "Communication breakdowns (9 of 19)",
+     "Showing/tour problems (5 of 19)"
+    ],
+    "top_praise": [
+     "Friendly, helpful staff; responsive communication (some reviews)"
+    ]
+   },
+   "reddit": "Nothing found.",
+   "legal": "No lawsuits or news found for the address or for We Manage Inc.",
+   "crime_area": "Same Alamitos Beach block as the Ambassador (see that entry). The area has notoriously scarce street parking. No address-level crime data was obtained.",
+   "practical_red_flags": [
+    "PARKING IS NOT SETTLED: apartments.com (Dec 15), Rentler and Walk Score never mention parking for this unit. The Alboni Pl listing on HotPads that offers '$150/mo gated lot' is a different property (a 2BR, no-pets, furnished condo), so do not rely on it. Without confirmed off-street parking, this fails the parking requirement.",
+    "Availability conflicts: apartments.com says 'Check Back Soon'; Rentler says 'Available Now' (undated copy).",
+    "Private landlord, so expect no package room or lockers, and packages left at the door or courtyard.",
+    "The manager's reviews flag communication problems."
+   ],
+   "requirement_recheck": "Cats are allowed ($25/mo pet rent). Apartments.com and Rentler both list an in-unit W/D. It is a 750 sq ft 1BR at $2,250. Parking is UNVERIFIED and is the blocker.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No source mentions parking (a hard requirement), availability is uncertain, and the manager has about a 3.2 Google rating. It fails unless the manager confirms an off-street space in writing.",
+   "sources": [
+    {
+     "title": "Apartments.com listing",
+     "url": "https://www.apartments.com/23-n-alboni-pl-long-beach-ca/c1346zf/"
+    },
+    {
+     "title": "Rentler listing (We Manage Inc.)",
+     "url": "https://www.rentler.com/places-for-rent/ca/long-beach/23-n-alboni-pl/11262360"
+    },
+    {
+     "title": "PropertyManagement.com \u2014 We Manage Property Management",
+     "url": "https://propertymanagement.com/property-manager/we-manage-property-management-long-beach-ca"
+    },
+    {
+     "title": "HotPads N Alboni Pl (different unit; no pets)",
+     "url": "https://hotpads.com/long-beach-ca-90802-1n25jed/pad"
+    }
+   ]
+  },
+  {
+   "name": "99th St Apartments at SoFi",
+   "address": "621 E 99th St, Inglewood, CA 90301",
+   "management_company": "Malin Asset Management Inc. (logo on apartments.com). Owner of record on Rentler is Regent 99, LLC. On-site manager.",
+   "reviews": {
+    "summary": "Just one review, which is negative and about the showing and how the place compares to its photos, not about living there.",
+    "ratings": [
+     {
+      "source": "ForRent / ApartmentFinder (same review)",
+      "rating": 1.0,
+      "count": 1,
+      "date_range": "2025-04"
+     }
+    ],
+    "top_complaints": [
+     "\"Looks nice but all photo shopped\" (title, 4/26/25)",
+     "\"Definitely not what I want from a place that charges this much.\" Also called the showing terrible."
+    ],
+    "top_praise": [
+     "None found."
+    ]
+   },
+   "reddit": "Nothing found.",
+   "legal": "No lawsuits, code cases or news found for the building, Regent 99 LLC, or Malin Asset Management. Inglewood has a local rent-control ordinance (Inglewood Housing Protection Ordinance, 2019) that likely covers a 1964 building. That was not verified for this property.",
+   "crime_area": "Residential block south of Century Blvd, about \u00bd mile from SoFi Stadium and Intuit Dome, in the Inglewood PD jurisdiction. No address-level data was obtained, and Inglewood PD has no searchable public dashboard that was reached. Regional 2025 trends were sharply down (LA city homicides at the lowest since 1966), but that is LAPD data, not Inglewood. Treat the area as needing an in-person check: the bigger day-to-day issues are event-day traffic and crowds plus LAX approach noise.",
+   "practical_red_flags": [
+    "LAUNDRY IS MOSTLY SETTLED IN FAVOR: the owner's description on PadMapper (Dec 9), Rentler and apartments.com says 'Inside your apartment, you'll find a laundry unit' and 'in-unit laundry plus on-site laundry options'. The 'Washer/Dryer Hookup' and on-site entries look like extra tick boxes. Still confirm the machines are physically installed in the specific unit.",
+    "PARKING IS MOSTLY SETTLED IN FAVOR: ApartmentFinder lists the parking fee at $0, max 1 vehicle; PadMapper says 'Assigned Parking'; the description mentions covered, gated, secure parking. The 'No parking available' tick box contradicts all of that and looks like a data error. Confirm 1 assigned covered space is included in rent.",
+    "RUBS utility billing (no utilities included); the amount is not stated.",
+    "Pet limit is 1 cat (PadMapper) or 2 pets (ForRent); a $300 pet deposit appeared on one listing.",
+    "A 1964 building directly under the LAX approach path; event-night noise and traffic from SoFi and Intuit Dome.",
+    "Westside Rentals copy shows $2,295 with 2 weeks free (older listing). The current asking price is $2,195 (PadMapper Dec 9)."
+   ],
+   "requirement_recheck": "Cats are allowed (max 1 cat per PadMapper). The in-unit W/D is likely, per the owner description. The 1BR is 731 sq ft at $2,195. Parking looks like 1 included assigned covered space ($0). Availability date is unverified.",
+   "dd_verdict": "yellow",
+   "dd_reason": "Laundry and parking look OK from the owner's descriptions, but there is just one review (1-star, says the photos misrepresent the unit), the building is from 1964 with RUBS billing, and it sits in the SoFi event and LAX noise zone, so see it in person.",
+   "sources": [
+    {
+     "title": "PadMapper (owner description, Dec 9 2026)",
+     "url": "https://www.padmapper.com/buildings/p424378/apartment-complex-near-sofi-stadium-with-pool-bbq-area-gym-and-parking-at-621-e-99th-st-inglewood-ca-90301"
+    },
+    {
+     "title": "Apartments.com",
+     "url": "https://apartments.com/621-e-99th-st-inglewood-ca/s82fpy4"
+    },
+    {
+     "title": "ApartmentFinder (parking $0, max 1)",
+     "url": "https://apartmentfinder.com/California/Inglewood-Apartments/621-E-99Th-St-Apartments-h920ky0"
+    },
+    {
+     "title": "ForRent (1 review)",
+     "url": "https://www.forrent.com/ca/inglewood/621-e-99th-st/d82fjyh"
+    },
+    {
+     "title": "Rentler (Regent 99, LLC)",
+     "url": "https://www.rentler.com/places-for-rent/ca/inglewood/621-e-99th-st/12612874"
+    },
+    {
+     "title": "Westside Rentals",
+     "url": "https://www.westsiderentals.com/inglewood-ca/621-e-99th-st-s82fpy4"
+    },
+    {
+     "title": "LAPD 2025 crime data report (City of LA)",
+     "url": "https://lacity.gov/news/los-angeles-police-departments-2025-crime-data-report-released"
+    }
+   ]
+  },
+  {
+   "name": "734 W Beach Ave (townhome)",
+   "address": "734 W Beach Ave, Inglewood, CA 90302",
+   "management_company": "Listed for rent by the owner; the contact named on apartments.com is 'Charles Charles'. No company is named.",
+   "reviews": {
+    "summary": "No reviews (single-unit owner listing).",
+    "ratings": [],
+    "top_complaints": [
+     "None found."
+    ],
+    "top_praise": [
+     "None found."
+    ]
+   },
+   "reddit": "Nothing found.",
+   "legal": "No lawsuits or news found. Not researched further (single private unit). Inglewood's rent ordinance may apply.",
+   "crime_area": "North Inglewood, a residential area near Centinela/La Brea north of downtown Inglewood, under the LAX flight path. No address-level crime data obtained; no incidents tied to the 700 block of W Beach Ave found in news searches.",
+   "practical_red_flags": [
+    "STILL AVAILABLE? UNCONFIRMED. The freshest dated copies are apartments.com (Oct 4, 2026, 'Available Now') and Westside Rentals (Oct 13, 2026, 'updated 1 week ago'). ForRent University says 'updated 1 day ago' and 'Available now', but its copy is undated. Search engines currently show the apartments.com URL titled '$1,695 Total Monthly Price', which suggests the listing has changed (price drop, a different unit, or relisting). The same posting has been live for at least 2+ months, so treat it as possibly stale.",
+    "Scam caution: an owner listing with an odd contact name. Before paying any deposit, check ownership against the LA County Assessor or a title record and tour inside in person.",
+    "Parking is listed only as 'Surface lot', with no cost and no confirmation that a space is assigned to this unit.",
+    "No package handling (private townhome)."
+   ],
+   "requirement_recheck": "Cats are allowed (fees unspecified). In-unit W/D per all 3 listings. 1BR townhome at about 700 sq ft (approximate, right at the minimum), $2,200 (or possibly $1,695 now). Surface-lot parking is listed but unconfirmed for this unit.",
+   "dd_verdict": "yellow",
+   "dd_reason": "No negatives were found, but availability and price can't be confirmed (newest dated copy is from October, and a '$1,695' title suggests the listing changed), and it is an owner-listed unit that needs ownership verification.",
+   "sources": [
+    {
+     "title": "Apartments.com listing (stored Oct 4 2026)",
+     "url": "https://www.apartments.com/734-w-beach-ave-inglewood-ca/z4tb7yw/"
+    },
+    {
+     "title": "Westside Rentals (stored Oct 13 2026)",
+     "url": "https://www.westsiderentals.com/inglewood-ca/734-w-beach-ave-z4tb7yw"
+    },
+    {
+     "title": "ForRent University",
+     "url": "https://www.forrentuniversity.com/ca/inglewood/734-w-beach-ave/b4tb0y8"
+    }
+   ]
+  },
+  {
+   "name": "Concourse (Vintage One Bedroom)",
+   "address": "5875 Interceptor St, Los Angeles, CA 90045",
+   "management_company": "Red Oak Enterprises / redoakprop.com (logo and link on apartments.com, Homes.com and ForRent). A 2024 review mentions 'new management' replacing a previous company. Note: an unrelated 'Red Oak' real-estate lender was sued by the DC AG in Feb 2026; no link to this operator was established.",
+   "reviews": {
+    "summary": "Very poor. Apartments.com/ForRent show 1.2/5 from 5 reviews (4 one-star, 1 two-star). The complaints are about management, packages, noise and entry without notice. Apartments.com shows a 'Property Manager Responded' label, but no reply text was visible. RateMyApartments has no reviews.",
+    "ratings": [
+     {
+      "source": "Apartments.com / ForRent / ApartmentFinder (same pool)",
+      "rating": 1.2,
+      "count": 5,
+      "date_range": "2024-01 to 2026-10"
+     }
+    ],
+    "top_complaints": [
+     "Packages: management \"will lose half your packages\" (11/4/25, titled 'AWFUL management. DO NOT LIVE HERE.')",
+     "Noise: garage banging, gym weights dropped until 10pm, poor sound insulation; \"I would not recommend living here.\" (10/8/26)",
+     "Privacy: management \"can walk in to your apartment at anytime without notice\" (3/19/24)",
+     "Money: \"all about taking your money\" (1/18/24, 'Run!'); \"its all bad here\" (3/7/24)",
+     "Unreturned calls (11/4/25)"
+    ],
+    "top_praise": [
+     "None found."
+    ]
+   },
+   "reddit": "Nothing specific found. Searches for Concourse, Westchester and Red Oak returned only listing pages.",
+   "legal": "No lawsuits or news coverage found for this complex or Red Oak Enterprises in LA. The LAHD property activity report was not reached. Building age is unclear: listings say 'built 2020' (422 units), but Yardi Matrix lists 'Concourse Living' at 8815 Belford Ave as built in 1949 (307 units). The 'Vintage' product is most likely the renovated 1949 garden buildings. If so, those units are likely under LA RSO (pre-Oct 1978), which caps annual increases. Verify through LAHD.",
+   "crime_area": "Westchester south of Manchester, next to the north LAX runways (LAPD Pacific Division). Car break-ins are the documented local problem: an LAPD 2024 release reported arrests of two juveniles for 90+ vehicle break-ins in Westchester and Playa del Rey, and ABC7 reported up to 50 vehicles hit in one spree. FOX 11 (Jul 2024) reported residents on edge after a string of organized home burglaries, with 75 reported in 3 months. LA city crime fell to record lows in 2025 (LAPD 2025 report). No address-level data was obtained.",
+   "practical_red_flags": [
+    "PACKAGE LOSS is reported directly in a review, which matters a lot for heavy Amazon delivery.",
+    "Noise: jet noise from the adjacent LAX north runways, plus reviewer complaints about garage banging and the gym, and thin walls. That's bad for working from home.",
+    "A co-living product mix (private suites) means more turnover and shared-space traffic.",
+    "In-unit W/D for Vintage units is UNCONFIRMED. The amenity carries an asterisk ('Washer/Dryer in Unit*'), the community also lists 'Laundry Facilities', and Homes.com describes Vintage as including 'a gym and optional parking' with no mention of laundry.",
+    "Pricing transparency: listings say 'Rates are calculated after concession has been taken into account on specific units'. Zillow says the 4 weeks free is applied as 2 weeks in month 3 and 2 weeks in month 6. If $2,291 is already net, the base is about $2,480, which fails.",
+    "$75/mo water and trash bundle for Vintage units; parking $50\u2013$200."
+   ],
+   "requirement_recheck": "Cats are allowed ($300 deposit, $35/mo). In-unit W/D for Vintage 1BR is UNVERIFIED. 716 sq ft. Price may already include the concession. Current units: 8744 at $2,291, 8804 at $2,250 (Oct copy).",
+   "dd_verdict": "red",
+   "dd_reason": "The 1.2/5 rating includes a 2025 report that management 'will lose half your packages', plus noise and entry-without-notice complaints, on top of the unconfirmed W/D and unclear net pricing.",
+   "sources": [
+    {
+     "title": "ForRent reviews (1.2/5, 5 reviews)",
+     "url": "https://www.forrent.com/ca/los-angeles/concourse/2z7vx7b"
+    },
+    {
+     "title": "Apartments.com listing",
+     "url": "https://www.apartments.com/concourse-los-angeles-ca/qz7vt7y/"
+    },
+    {
+     "title": "ApartmentFinder",
+     "url": "https://apartmentfinder.com/California/Los-Angeles-Apartments/Concourse-Apartments-yy7ny7t"
+    },
+    {
+     "title": "Homes.com",
+     "url": "https://www.homes.com/property/concourse-los-angeles-ca/914p3dgj0t07z/"
+    },
+    {
+     "title": "Zillow (concession schedule)",
+     "url": "https://www.zillow.com/apartments/los-angeles-ca/concourse-la/Ch7Gcw"
+    },
+    {
+     "title": "Yardi Matrix \u2014 Concourse Living (1949, 307 units)",
+     "url": "https://www.yardimatrix.com/property-types/multifamily/metrolosangeles/concourse-living-8815-belford-avenue-ca-90045--12882"
+    },
+    {
+     "title": "LAPD: burglary-from-vehicle arrests Westchester/Playa del Rey (2024)",
+     "url": "https://www.lapdonline.org/newsroom/burglary-from-motor-vehicle-arrests-in-the-westchester-and-playa-del-rey-areas-nr24128cm-ma/"
+    },
+    {
+     "title": "ABC7: up to 50 vehicles hit in Westchester break-ins",
+     "url": "https://abc7.com/westchester-car-break-ins-lapd-investigation-lincoln-boulevard/14345763"
+    },
+    {
+     "title": "FOX 11: Westchester residents on edge amid crime wave (Jul 2024)",
+     "url": "https://www.foxla.com/news/westchester-residents-edge-amid-recent-crime-wave"
+    },
+    {
+     "title": "LAPD 2025 crime data report (City of LA)",
+     "url": "https://lacity.gov/news/los-angeles-police-departments-2025-crime-data-report-released"
+    }
+   ]
+  },
+  {
+   "name": "The DeMilo",
+   "address": "201 N La Brea Ave, Inglewood, CA 90301",
+   "management_company": "Greystar. Developer: Wood Partners. 144 units over 6 stories, completed late 2024 (Urbanize LA, Dec 2024).",
+   "reviews": {
+    "summary": "Mostly positive, but the newest review is negative. ForRent/apartments.com show 4.2\u20134.3 from 8 reviews (6 five-star, 2 one-star). RentCafe shows 4.5 from 6 reviews (Jul 2025\u2013Jun 2026). Management replies to most reviews. The two most recent reviews (Jul and Dec 2026) raise trash, communication and security issues.",
+    "ratings": [
+     {
+      "source": "Apartments.com / ForRent",
+      "rating": 4.3,
+      "count": 8,
+      "date_range": "2025-08 to 2026-12"
+     },
+     {
+      "source": "RentCafe",
+      "rating": 4.5,
+      "count": 6,
+      "date_range": "2025-07 to 2026-06"
+     }
+    ],
+    "top_complaints": [
+     "\"poor communication, unanswered phone calls, inconsistent information, security concerns\" (12/4/26, no reply shown)",
+     "\"There is trash that has been lying on the ground for months.\" (7/23/26; management asked them to call)",
+     "\"the smell of the trash seems to linger\" (RentCafe, 6/4/26)"
+    ],
+    "top_praise": [
+     "\"Management and staff are attentive and always helpful.\" (8/1/25)",
+     "\"very welcoming leasing team, well-maintained common areas... safe all around\" (8/20/25)",
+     "RentCafe category scores: 5.0 for maintenance, staff and location; 4.5 for noise and parking"
+    ]
+   },
+   "reddit": "Nothing specific found. Searches for '\"DeMilo\" Inglewood reddit' returned only general Inglewood pages.",
+   "legal": "No building-specific lawsuits or news found. About Greystar (the manager): in Dec 2025 it agreed to pay $24M to resolve FTC/Colorado charges that it advertised rent without mandatory monthly fees (no admission stated). In Aug 2025 it reached a proposed DOJ settlement in the RealPage algorithmic rent-pricing antitrust case, and it has a $7M CA AG settlement over the same issue. These are settlements, not trial judgments. In practice, expect add-on fees: $14.50/mo renters-liability program, $75/mo internet listed, utility-billing charges.",
+   "crime_area": "Downtown Inglewood at La Brea, across from the Astra/Target complex and walkable to the K Line Downtown Inglewood station, in the Inglewood PD jurisdiction. No address-level data was obtained. A Dec 2026 resident review mentions 'security concerns' without details. About 1.5 mi from SoFi/Intuit Dome, so expect event-day traffic. Under the LAX approach path.",
+   "practical_red_flags": [
+    "Recent reviews (2026) point to slipping operations: trash left out for months, unanswered calls, security concerns.",
+    "Greystar fee stacking: renters-liability program $14.50/mo, internet $75/mo (whether mandatory is unclear; RentCafe implies residents set up their own), utility billing, parking '$0.01\u2013$420' (actual cost unknown).",
+    "Early termination is 200% of base rent; lease terms are 13\u201316 months.",
+    "Pet rent is $50\u2013$75/mo plus a $300 deposit.",
+    "Upside: package receiving plus 'Flex Lockers' and a co-working business center."
+   ],
+   "requirement_recheck": "Cats are allowed (max 2). In-unit W/D confirmed. #412 is a 723 sq ft true 1BR, $2,509 total monthly, available Dec 17. It is a stretch-tier price that qualifies only with the full 6 weeks free on a 13-month lease. No income restriction found for market units.",
+   "dd_verdict": "yellow",
+   "dd_reason": "A new, well-reviewed building with lockers and coworking, but the recent reviews flag trash and security problems, Greystar has a settled history of hidden-fee advertising, and the price only works with the full concession.",
+   "sources": [
+    {
+     "title": "ForRent reviews (4.3, 8 reviews)",
+     "url": "https://www.forrent.com/ca/inglewood/the-demilo/0q61fx1"
+    },
+    {
+     "title": "RentCafe (4.5, 6 reviews; stored Nov 30 2026)",
+     "url": "https://www.rentcafe.com/apartments/ca/inglewood/the-demilo-0/default.aspx"
+    },
+    {
+     "title": "Apartments.com",
+     "url": "https://www.apartments.com/the-demilo-inglewood-ca/nq619xn"
+    },
+    {
+     "title": "ApartmentFinder (fees, #412)",
+     "url": "https://apartmentfinder.com/California/Inglewood-Apartments/The-Demilo-Apartments-wp6gexj"
+    },
+    {
+     "title": "Greystar property page",
+     "url": "https://www.greystar.com/properties/inglewood-ca/the-demilo"
+    },
+    {
+     "title": "Urbanize LA: The Demilo rendering vs reality (Dec 2024)",
+     "url": "https://la.urbanize.city/node/24596"
+    },
+    {
+     "title": "FTC: Greystar agrees to pay $24M over deceptive advertised rent/fees (Dec 2, 2025)",
+     "url": "https://ftc.gov/news-events/news/press-releases/2025/12/greystar-agrees-pay-24-million-stop-deceptive-advertising-practices-result-ftc-colorado-lawsuit"
+    },
+    {
+     "title": "DOJ: proposed settlement with Greystar in RealPage algorithmic-pricing case (Aug 2025)",
+     "url": "https://www.justice.gov/opa/pr/justice-department-reaches-proposed-settlement-greystar-largest-us-landlord-end-its"
+    },
+    {
+     "title": "CA AG Bonta: $7M settlement with Greystar (algorithmic pricing)",
+     "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-announces-7-million-settlement-greystar-participating"
+    }
+   ]
+  }
+ ]
+}
