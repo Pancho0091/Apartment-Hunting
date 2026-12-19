@@ -11,6 +11,7 @@ cause, fix, lesson, and a check that would catch it next time. Dated entries are
 | C-2 | After any script change, rebuild with unchanged inputs: `git diff --ignore-cr-at-eol --stat -- data Apartment-Search-2027.html` must be empty except for the build date. | Habit |
 | C-3 | No `strftime` codes that only work on Linux/macOS (`%-d`, `%-m`). | Habit |
 | C-5 | Before a merge step writes to an existing field, count its value types across all of `data/buildings.json` (e.g. `Counter(type(b.get(k)).__name__ for b in buildings)`). | Habit |
+| C-6 | Every geocode: the matched house number and street direction (N/S/E/W) equal the input's, when the input has them. | Habit |
 | C-4 | Ad-hoc Python on Windows runs as `python -I -X utf8`, never relying on `PYTHONIOENCODING` with `-I`. | Habit |
 
 Nothing is enforced in code yet.
@@ -46,3 +47,14 @@ Nothing is enforced in code yet.
 - **Lesson:** fields in `buildings.json` come from several research rounds with different shapes; check the shapes
   in the data before writing to a field, not the shape of one sample record.
 - **Check:** C-5.
+
+### E-4 · 2026-12-18 · Geocoder offered the wrong street direction (caught by Claude Code before use)
+- **What happened:** for "154 S Occidental Blvd, Los Angeles, CA" (no ZIP) the Census geocoder returned
+  154 **N** Occidental Blvd, 90026, about 0.3 km from the real building, with no warning.
+- **Root cause:** the building is new construction and not in the Census address ranges, so the geocoder fell back to
+  the nearest same-numbered address and dropped the "S". The earlier check (C-2 era) compared house numbers only.
+- **Fix:** placed Onyx154 at 150 S Occidental (exact match, next door) and said so in its location note. Re-checked all
+  70 earlier geocodes for a direction or number change: none was wrong (Avant's address range; W Barris and N Gaviota
+  only added a direction the input lacked).
+- **Lesson:** a geocoder "match" can change the street direction; compare direction and house number, not just "matched".
+- **Check:** C-6.

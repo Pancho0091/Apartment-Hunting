@@ -225,7 +225,7 @@ def apply_geocodes(buildings, path):
 
 REFRESH_DIR = "refresh-2026-12-18"
 REFRESH_DATE = "2026-12-18"
-VERIFIED = ("confirmed", "corrected")
+VERIFIED = ("confirmed", "corrected", "from listing")  # "from listing": the owner pasted the listing text
 
 
 def _num(v):
@@ -270,6 +270,33 @@ def _apply_recheck(b, r):
         b["ruled_out"] = {"reason": reason.strip(), "missing": None, "price": None, "on": REFRESH_DATE}
 
 
+def _add_listing(r, buildings, by_name, area_by_id, batch, tier):
+    """Add one new listing (a sweep find or one the owner supplied); skip it if a listing has that name already."""
+    if r["name"] in by_name:
+        return 0
+    a = area_by_id.get(r.get("area_id")) or {}
+    b = {
+        "id": slug(r["name"]), "name": r["name"], "address": r.get("address"), "area_id": a.get("id"),
+        "region": a.get("region"), "lat": r.get("lat"), "lng": r.get("lng"),
+        "location_note": r.get("location_note") or "Placed at its street address (US Census geocoder, Dec 18 2026); filed under the nearest scored neighborhood.",
+        "sqft": None, "base_rent": None, "effective_rent": None, "special": None, "parking_fee": None,
+        "year_built": None, "req": {}, "packages_detail": None, "ac_evidence": None, "red_flags": "", "internet": None,
+        "notes": "", "listing_url": None, "sources": [],
+        "reviews": {"reputation_score": None, "confidence": "low", "complaints": [], "praise": [], "dealbreakers": "",
+                    "recent_trend": "unknown", "management": {"score": None, "summary": ""}},
+        "source": "claude", "landlord": "company", "my_status": "new", "my_note": "", "detail": {}, "detail_sources": [],
+        "required_fees_total": None, "batch": batch,
+        "dec": {"tier": tier, "cat_policy": r.get("cat_policy"),
+                "available": r.get("available"), "why": r.get("evidence"), "check_notes": r.get("verdict_reason"),
+                "est_monthly_cost": None, "cost_includes_parking": False, "to_confirm": None, "reviews": None,
+                "legal": None, "crime": None, "pet_rent": r.get("pet_rent")},
+    }
+    _apply_recheck(b, r)
+    buildings.append(b)
+    by_name[b["name"]] = b
+    return 1
+
+
 def apply_refresh(buildings, areas):
     """Dec 18 2026 re-check: two research passes and a red team over 211 listings, plus 20 new finds from
     HotPads, Trulia and Realtor.com (data/research/refresh-2026-12-18/)."""
@@ -287,29 +314,11 @@ def apply_refresh(buildings, areas):
             n += 1
     added = 0
     for r in json.loads((d / "finds.json").read_text(encoding="utf-8")):
-        if r["name"] in by_name:
-            continue
-        a = area_by_id.get(r.get("area_id")) or {}
-        b = {
-            "id": slug(r["name"]), "name": r["name"], "address": r.get("address"), "area_id": a.get("id"),
-            "region": a.get("region"), "lat": r.get("lat"), "lng": r.get("lng"),
-            "location_note": "Placed at its street address (US Census geocoder, Dec 18 2026); filed under the nearest scored neighborhood.",
-            "sqft": None, "base_rent": None, "effective_rent": None, "special": None, "parking_fee": None,
-            "year_built": None, "req": {}, "packages_detail": None, "ac_evidence": None, "red_flags": "", "internet": None,
-            "notes": "", "listing_url": None, "sources": [],
-            "reviews": {"reputation_score": None, "confidence": "low", "complaints": [], "praise": [], "dealbreakers": "",
-                        "recent_trend": "unknown", "management": {"score": None, "summary": ""}},
-            "source": "claude", "landlord": "company", "my_status": "new", "my_note": "", "detail": {}, "detail_sources": [],
-            "required_fees_total": None, "batch": "dec18-find",
-            "dec": {"tier": "New find, Dec 18 (" + (r.get("source_site") or "listing site") + ")", "cat_policy": r.get("cat_policy"),
-                    "available": r.get("available"), "why": r.get("evidence"), "check_notes": r.get("verdict_reason"),
-                    "est_monthly_cost": None, "cost_includes_parking": False, "to_confirm": None, "reviews": None,
-                    "legal": None, "crime": None, "pet_rent": r.get("pet_rent")},
-        }
-        _apply_recheck(b, r)
-        buildings.append(b)
-        by_name[b["name"]] = b
-        added += 1
+        added += _add_listing(r, buildings, by_name, area_by_id, "dec18-find",
+                              "New find, Dec 18 (" + (r.get("source_site") or "listing site") + ")")
+    owner = RESEARCH / "owner-adds.json"
+    for r in json.loads(owner.read_text(encoding="utf-8")) if owner.exists() else []:
+        added += _add_listing(r, buildings, by_name, area_by_id, "owner-add", "Added by you (" + (r.get("source_site") or "listing") + ")")
     killed = warned = 0
     rt = json.loads((d / "redteam.json").read_text(encoding="utf-8"))
     for f in rt["flags"]:

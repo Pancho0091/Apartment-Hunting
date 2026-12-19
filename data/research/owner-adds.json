@@ -1,0 +1,35 @@
+[
+ {
+  "name": "Onyx154",
+  "address": "154 S Occidental Blvd, Los Angeles, CA 90057",
+  "area": "Koreatown (per the listing)",
+  "still_listed": "yes",
+  "base_rent": null,
+  "effective_rent": 2031,
+  "special": "4 weeks free; the advertised $2,031–$2,491 for a 1BR already includes it (lease length not stated)",
+  "sqft": null,
+  "parking_per_month": 150,
+  "pet_rent": null,
+  "cats": "yes",
+  "cat_policy": "Listing says \"Dog and cat friendly\"; pet rent and deposit not stated",
+  "washer_dryer": "yes",
+  "bedroom": "unclear",
+  "parking": "yes",
+  "restricted": "unclear",
+  "available": "Available now (listed over a week before Dec 18)",
+  "listing_url": "https://www.apartments.com/onyx154-apartments-los-angeles-ca/cx8h32e/",
+  "sources": [
+   "Facebook Marketplace listing supplied by the owner, 2026-12-18",
+   "https://www.apartments.com/onyx154-apartments-los-angeles-ca/cx8h32e/"
+  ],
+  "evidence": "Facebook Marketplace post: new 2026 construction; 1 bed / 1 bath from $2,031 (to $2,491 by floor) after 4 weeks free; 1 bed + loft $2,400–$2,999; parking $150/mo, 1 car per unit; in-unit laundry, central AC, garage parking; dog and cat friendly. Square footage, pet rent and the lease length for the special are not in the post. All-in from about $2,181 plus any pet rent.",
+  "verdict": "from listing",
+  "verdict_reason": "Added from a listing the owner found; not re-checked by a second pass. Ask for the 1BR square footage (the requirement is 700+), pet rent and deposit, and the lease length the 4 weeks free needs.",
+  "verify_sources": [],
+  "lat": 34.069263,
+  "lng": -118.281129,
+  "area_id": "historic-filipinotown-westlake",
+  "location_note": "Placed at 150 S Occidental Blvd next door (the Census geocoder has no 154 S Occidental; it offered 154 N Occidental, which is wrong). The listing calls this Koreatown; it is filed under the nearest scored neighborhood.",
+  "source_site": "Facebook Marketplace"
+ }
+]

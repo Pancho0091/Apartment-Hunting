@@ -304,7 +304,7 @@
   const areaName = b => { const a = S.areaById.get(b.area_id); return a ? a.name : ""; };
   /* Shown place name; never guesses a region the listing does not have (regionOf defaults for filtering only). */
   const whereText = b => areaName(b) || b.region || "Neighborhood not set";
-  const isNew = b => b.batch === "dec18-find";   // latest search round (Dec 18 HotPads / Trulia / Realtor.com sweep)
+  const isNew = b => b.batch === "dec18-find" || b.batch === "owner-add";   // latest finds: the Dec 18 sweep and listings you added
   /* Downtown LA focus: the DTLA sub-districts plus Little Tokyo and Chinatown (LA market only). */
   const isDTLA = b => { const n = areaName(b); return n.startsWith("Downtown LA") || n === "Little Tokyo" || n === "Chinatown"; };
   /* Downtown guide places: "area:<id>" (a scored neighborhood) or "sub:<name>" (a sub-district that is not a scored
@@ -2477,7 +2477,7 @@
   }
   const RECHECK_LISTED = { yes: "Yes", no: "No", unclear: "Could not tell" };
   const RECHECK_VERDICT = { confirmed: "Confirmed", corrected: "Corrected (values above are the corrected ones)", refuted: "Refuted",
-    unverifiable: "Could not be re-verified; treat cat and laundry claims as not confirmed", "not re-checked": "Not re-checked (nothing changed)" };
+    "from listing": "From the listing you supplied; not re-checked by a second pass", unverifiable: "Could not be re-verified; treat cat and laundry claims as not confirmed", "not re-checked": "Not re-checked (nothing changed)" };
   const fmtShort = iso => { const d = new Date(iso + "T12:00:00"); return isNaN(d) ? iso : d.toLocaleDateString("en-US", { month: "short", day: "numeric" }); };
   const section = (title, ...body) => h("section", { class: "dsec" }, h("h3", { class: "dsec-title" }, h("span", { text: title })), ...body);
   function sources(list, label) {

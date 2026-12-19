@@ -45,6 +45,8 @@ browser; use Export / Import at the bottom of the page to back them up or move t
   laundry "yes" counts only when the second pass confirmed it; refuted, delisted and red-team "kill" listings are
   ruled out; red-team warnings go to "Watch out for". Listing drawers show a "Re-check, Dec 18" section and the
   "Recent finds" chip shows the new finds.
+- `data/research/owner-adds.json` — listings the owner found and pasted in (same fields as the Dec 18 finds, with
+  `verdict: "from listing"`). They show under "Recent finds" with a "Added by you" verdict.
 - `data/research/dec2026/geocoded.json` — street-address coordinates for the 50 December listings (US Census geocoder).
 - `data/research/` — raw research: neighborhood reports (`out_*`), requirement checks (`verified_*`),
   resident reviews (`reviews_out_*`).

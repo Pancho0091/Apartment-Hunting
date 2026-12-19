@@ -46093,5 +46093,85 @@
   "checked_on": "2026-12-18",
   "freeway_band": "under 1 mi",
   "area_walk_score": null
+ },
+ {
+  "id": "onyx154",
+  "name": "Onyx154",
+  "address": "154 S Occidental Blvd, Los Angeles, CA 90057",
+  "area_id": "historic-filipinotown-westlake",
+  "region": "Los Angeles",
+  "lat": 34.069263,
+  "lng": -118.281129,
+  "location_note": "Placed at 150 S Occidental Blvd next door (the Census geocoder has no 154 S Occidental; it offered 154 N Occidental, which is wrong). The listing calls this Koreatown; it is filed under the nearest scored neighborhood.",
+  "sqft": null,
+  "base_rent": null,
+  "effective_rent": 2031,
+  "special": "4 weeks free; the advertised $2,031–$2,491 for a 1BR already includes it (lease length not stated)",
+  "parking_fee": 150,
+  "year_built": null,
+  "req": {
+   "cats": "yes",
+   "wd": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": "https://www.apartments.com/onyx154-apartments-los-angeles-ca/cx8h32e/",
+  "sources": [
+   "Facebook Marketplace listing supplied by the owner, 2026-12-18",
+   "https://www.apartments.com/onyx154-apartments-los-angeles-ca/cx8h32e/"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "owner-add",
+  "dec": {
+   "tier": "Added by you (Facebook Marketplace)",
+   "cat_policy": "Listing says \"Dog and cat friendly\"; pet rent and deposit not stated",
+   "available": "Available now (listed over a week before Dec 18)",
+   "why": "Facebook Marketplace post: new 2026 construction; 1 bed / 1 bath from $2,031 (to $2,491 by floor) after 4 weeks free; 1 bed + loft $2,400–$2,999; parking $150/mo, 1 car per unit; in-unit laundry, central AC, garage parking; dog and cat friendly. Square footage, pet rent and the lease length for the special are not in the post. All-in from about $2,181 plus any pet rent.",
+   "check_notes": "Added from a listing the owner found; not re-checked by a second pass. Ask for the 1BR square footage (the requirement is 700+), pet rent and deposit, and the lease length the 4 weeks free needs.",
+   "est_monthly_cost": null,
+   "cost_includes_parking": false,
+   "to_confirm": null,
+   "reviews": null,
+   "legal": null,
+   "crime": null,
+   "pet_rent": null
+  },
+  "recheck": {
+   "still_listed": "yes",
+   "verdict": "from listing",
+   "verdict_reason": "Added from a listing the owner found; not re-checked by a second pass. Ask for the 1BR square footage (the requirement is 700+), pet rent and deposit, and the lease length the 4 weeks free needs.",
+   "evidence": "Facebook Marketplace post: new 2026 construction; 1 bed / 1 bath from $2,031 (to $2,491 by floor) after 4 weeks free; 1 bed + loft $2,400–$2,999; parking $150/mo, 1 car per unit; in-unit laundry, central AC, garage parking; dog and cat friendly. Square footage, pet rent and the lease length for the special are not in the post. All-in from about $2,181 plus any pet rent.",
+   "cat_policy": "Listing says \"Dog and cat friendly\"; pet rent and deposit not stated",
+   "pet_rent": null,
+   "available": "Available now (listed over a week before Dec 18)",
+   "restricted": "unclear",
+   "on": "2026-12-18"
+  },
+  "checked_on": "2026-12-18",
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 88
  }
 ]
