@@ -19,7 +19,7 @@ DETAIL_KEYS = ("costs", "pets", "parking", "building", "unit", "internet", "loca
 
 
 def main():
-    raw = destar(json.loads((RES / "areas.json").read_text()))
+    raw = destar(json.loads((RES / "areas.json").read_text(encoding="utf-8")))
     areas = []
     for r in raw.get("neighborhoods", raw if isinstance(raw, list) else []):
         a = dict(r)
@@ -31,7 +31,7 @@ def main():
 
     buildings, seen = [], set()
     for f in sorted(RES.glob("find*.json")):
-        for c in destar(json.loads(f.read_text())):
+        for c in destar(json.loads(f.read_text(encoding="utf-8"))):
             key = c["name"].lower()
             if key in seen:
                 continue
@@ -81,7 +81,7 @@ def main():
 
     apply_verify(buildings, sorted(RES.glob("verify*.json")))
     fill_f = RES / "areas_fill.json"
-    for x in destar(json.loads(fill_f.read_text())) if fill_f.exists() else []:
+    for x in destar(json.loads(fill_f.read_text(encoding="utf-8"))) if fill_f.exists() else []:
         a = by_name.get(norm_name(x["neighborhood"]))
         if not a:
             continue
@@ -92,8 +92,8 @@ def main():
         if x.get("walk") and x["walk"].get("walk_score") is not None:
             a.setdefault("walk", {}).update(x["walk"])
     add_freeway_distance(buildings, areas, f"geo-{MARKET}.json")
-    (ROOT / f"data/buildings-{MARKET}.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False))
-    (ROOT / f"data/neighborhoods-{MARKET}.json").write_text(json.dumps(areas, indent=1, ensure_ascii=False))
+    (ROOT / f"data/buildings-{MARKET}.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
+    (ROOT / f"data/neighborhoods-{MARKET}.json").write_text(json.dumps(areas, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
     print(f"{MARKET}: {len(buildings)} listings, {len(areas)} neighborhoods; "
           f"no area: {[b['name'] for b in buildings if not b['area_id']]}")
 

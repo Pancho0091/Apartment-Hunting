@@ -46,7 +46,7 @@ def to_num(v, prefer_min=None):
 def main():
     for f in sorted(SRC.glob("find8_*.json")):
         out, dropped = [], []
-        for c in json.loads(f.read_text()):
+        for c in json.loads(f.read_text(encoding="utf-8")):
             flags = c.get("red_flags") or ""
             if any(k.lower() in flags.lower() for k in DROP_FLAGS) or (f.stem, c["name"]) in DUPES or not c.get("address") \
                     or c["address"].strip().lower() == "unknown":
@@ -66,7 +66,7 @@ def main():
             if notes:
                 c["floor_plan"] = "; ".join(x for x in [c.get("floor_plan"), *notes] if x)
             out.append(c)
-        (ROOT / "data/research" / f.name).write_text(json.dumps(out, indent=1, ensure_ascii=False))
+        (ROOT / "data/research" / f.name).write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
         print(f"{f.name}: kept {len(out)}, dropped {dropped}")
 
 

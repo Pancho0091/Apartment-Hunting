@@ -87,7 +87,7 @@ def geom_d(g):
 
 
 def load(name):
-    return json.loads((SRC / name).read_text())
+    return json.loads((SRC / name).read_text(encoding="utf-8"))
 
 
 def clipped(features):
@@ -176,5 +176,5 @@ out = {
     "credits": cfg["credits"],
 }
 dest = ROOT / f"data/geo-{MARKET}.json"
-dest.write_text(json.dumps(out, separators=(",", ":")))
+dest.write_text(json.dumps(out, separators=(",", ":")), encoding="utf-8", newline="\n")
 print(f"{dest.name} {dest.stat().st_size // 1024} KB · {len(freeways)} freeways · {len(hood_polys)} hoods · size {MW}x{MH}")

@@ -35,7 +35,7 @@ def load(name, default):
     p = DATA / name
     if not p.exists():
         return default
-    return json.loads(p.read_text())
+    return json.loads(p.read_text(encoding="utf-8"))
 
 
 # Drop research-process remarks (geocoder access etc.) from location notes.
@@ -115,20 +115,20 @@ for key, m in markets.items():
     m["neighborhoods"] = [prune(a) for a in m["neighborhoods"]]
     counts[key] = len(m["buildings"])
 
-data = {"updated": datetime.date.today().strftime("%b %-d, %Y"), "markets": markets}
+data = {"updated": datetime.date.today().strftime("%b {d}, %Y").format(d=datetime.date.today().day), "markets": markets}
 
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-html = (SRC / "index.html").read_text()
+html = (SRC / "index.html").read_text(encoding="utf-8")
 parts = {
-    "/*__CSS__*/": (SRC / "styles.css").read_text(),
-    "/*__ILLUS__*/": (SRC / "illustrations.js").read_text(),
-    "/*__MAP__*/": (SRC / "map.js").read_text(),
-    "/*__APP__*/": (SRC / "app.js").read_text(),
+    "/*__CSS__*/": (SRC / "styles.css").read_text(encoding="utf-8"),
+    "/*__ILLUS__*/": (SRC / "illustrations.js").read_text(encoding="utf-8"),
+    "/*__MAP__*/": (SRC / "map.js").read_text(encoding="utf-8"),
+    "/*__APP__*/": (SRC / "app.js").read_text(encoding="utf-8"),
     "/*__DATA__*/": payload,
 }
 for k, v in parts.items():
     assert k in html, k
     html = html.replace(k, v.replace("</script", "<\\/script") if k != "/*__CSS__*/" else v)
 out = ROOT / "Apartment-Search-2027.html"
-out.write_text(html)
+out.write_text(html, encoding="utf-8", newline="\n")
 print(f"wrote {out.name}: {out.stat().st_size // 1024} KB, listings " + ", ".join(f"{k} {n}" for k, n in counts.items()))

@@ -12,8 +12,9 @@ after specials, not income- or age-restricted. AC and dishwasher dropped. Areas:
 Orange County — not the San Fernando or San Gabriel valleys.
 
 ## Where things are
-- This repo, branch `dec-2026-merge` (PR #6 into `main`): app + data with the December sweeps merged.
-  Rebuild: `python3 -I scripts/build_data.py data/research && python3 -I scripts/build_html.py`;
+- This repo, `main` (PR #6 merged): app + data with the December sweeps merged. Local copy since 2026-12-18:
+  `Claude Code Projects/Apartment Hunting/` (front door `CLAUDE.md`).
+  Rebuild: `python -I scripts/build_data.py data/research && python -I scripts/build_html.py`;
   check: `PW=$(npm root -g)/playwright/index.mjs node scripts/check.mjs /tmp/shots`.
 - `data/research/dec2026/`: 50 vetted candidates, 80 ruled-out buildings, raw sweep / due-diligence / red-team files.
 - claude.ai artifacts (snapshots, not synced with the repo): "Apartment Search 2027" dashboard and
@@ -27,7 +28,7 @@ Avant C217 (South Park), The Hamilton #304 (Boyle Heights — apply only via the
 La Pat Apartments #17 (Westminster). Rosemont and Lyman are managed by North Oak (BBB F) — get terms in writing.
 
 ## Open items
-- Merge PR #6.
+- ~~Merge PR #6.~~ Done (main b44cd38). 2026-12-18: build scripts fixed for Windows (E-1 in `docs/ERROR_LOG.md`).
 - Most listings have "enclosed bedroom" unconfirmed; new Dec listings sit at their neighborhood's center on the map.
 - Not yet covered: Reddit, Facebook Marketplace, HotPads/Trulia/Realtor.com (blocked to automated reads) —
   needs a browser pass.

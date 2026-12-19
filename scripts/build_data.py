@@ -59,7 +59,7 @@ def apply_verify(buildings, files):
     """Apply verification results (VERIFY2 schema): firm yes/no facts, size, rent and costs override older data."""
     by_id = {b["id"]: b for b in buildings}
     for f in files:
-        for v in destar(json.loads(f.read_text())):
+        for v in destar(json.loads(f.read_text(encoding="utf-8"))):
             b = by_id.get(v.get("id"))
             if not b:
                 continue
@@ -140,7 +140,7 @@ def add_freeway_distance(buildings, areas, geo_name="geo.json"):
     geo_f = ROOT / "data" / geo_name
     if not geo_f.exists():
         return
-    geo = json.loads(geo_f.read_text())
+    geo = json.loads(geo_f.read_text(encoding="utf-8"))
     W, E, S, N = geo["bounds"]
     MW, MH = geo["size"]
     segs = []
@@ -218,7 +218,7 @@ def apply_december(buildings, areas):
         by_name.setdefault(dec_base(b["name"]), b)
     area_by_name = {a["name"]: a for a in areas}
     added = updated = 0
-    for r in json.loads((d / "apartments.json").read_text()):
+    for r in json.loads((d / "apartments.json").read_text(encoding="utf-8")):
         b = by_addr.get(addr_key(r["address"])) or by_name.get(dec_base(r["name"]))
         area_label = (r.get("area") or "").split(" (")[0]
         target = DEC_AREA.get(area_label) or DEC_AREA.get(area_label.split(",")[0])
@@ -269,7 +269,7 @@ def apply_december(buildings, areas):
                                            "cat_policy", "reviews", "legal", "crime", "available", "pet_rent")}
         b["checked_on"] = DEC_DATE
     flagged = 0
-    for r in json.loads((d / "ruled_out.json").read_text()):
+    for r in json.loads((d / "ruled_out.json").read_text(encoding="utf-8")):
         for part in re.split(r",|:", re.sub(r"\(.*?\)", "", r["name"])):
             base = dec_base(part)
             b = by_name.get(base) if len(base) > 3 and base != "the" else None
@@ -282,23 +282,23 @@ def apply_december(buildings, areas):
 
 
 def main():
-    prior = json.loads((ROOT / "data/prior/apartments.json").read_text())
-    prior_areas = {norm_name(a["neighborhood"]): a for a in json.loads((ROOT / "data/prior/neighborhoods.json").read_text())}
+    prior = json.loads((ROOT / "data/prior/apartments.json").read_text(encoding="utf-8"))
+    prior_areas = {norm_name(a["neighborhood"]): a for a in json.loads((ROOT / "data/prior/neighborhoods.json").read_text(encoding="utf-8"))}
 
     research, coords = {}, {}
     for f in sorted(RESEARCH.glob("out_*.json")):
-        d = json.loads(f.read_text())
+        d = json.loads(f.read_text(encoding="utf-8"))
         for a in d.get("neighborhoods", []):
             research[norm_name(a["neighborhood"])] = a
         for b in d.get("buildings", []):
             coords[b["name"]] = b
     reviews = {}
     for f in sorted(RESEARCH.glob("reviews_out_*.json")):
-        for v in json.loads(f.read_text()):
+        for v in json.loads(f.read_text(encoding="utf-8")):
             reviews[v["name"]] = v
     verified = {}
     for f in sorted(RESEARCH.glob("verified_*.json")):
-        for v in json.loads(f.read_text()):
+        for v in json.loads(f.read_text(encoding="utf-8")):
             verified[v["name"]] = v
 
     areas = []
@@ -312,12 +312,12 @@ def main():
             a["remote_work"] = {k: p.get(k) for k in ("remote_work_score", "cafes", "coworking", "packages", "internet", "groceries") if p.get(k)}
         areas.append(a)
     extras_f = RESEARCH / "areas_extras.json"
-    extras = {norm_name(x["neighborhood"]): x.get("extras") for x in (json.loads(extras_f.read_text()) if extras_f.exists() else [])}
+    extras = {norm_name(x["neighborhood"]): x.get("extras") for x in (json.loads(extras_f.read_text(encoding="utf-8")) if extras_f.exists() else [])}
     for a in areas:
         if extras.get(a["name"]) and not a.get("extras"):
             a["extras"] = extras[a["name"]]
     fill_f = RESEARCH / "areas_fill.json"
-    for x in json.loads(fill_f.read_text()) if fill_f.exists() else []:
+    for x in json.loads(fill_f.read_text(encoding="utf-8")) if fill_f.exists() else []:
         for a in areas:
             if a["name"] == norm_name(x["neighborhood"]):
                 a.setdefault("extras", {})
@@ -327,7 +327,7 @@ def main():
     # Round-3 listing detail, keyed by listing id (enrich_*.json) or embedded in find3_* candidates.
     enrich = {}
     for f in sorted(RESEARCH.glob("enrich_*.json")):
-        for e in destar(json.loads(f.read_text())):
+        for e in destar(json.loads(f.read_text(encoding="utf-8"))):
             enrich[e["id"]] = e
 
     buildings, missing = [], []
@@ -386,7 +386,7 @@ def main():
         return best
     seen = {b["name"].lower() for b in buildings}
     for f in sorted(RESEARCH.glob("find*.json")):
-        for c in destar(json.loads(f.read_text())):
+        for c in destar(json.loads(f.read_text(encoding="utf-8"))):
             if c["name"].lower() in seen:
                 continue
             seen.add(c["name"].lower())
@@ -440,7 +440,7 @@ def main():
     # Deep review passes (reviews_dtla*.json) keyed by listing id; they replace thinner earlier reviews.
     by_id = {b["id"]: b for b in buildings}
     for f in sorted(RESEARCH.glob("reviews_dtla*.json")):
-        for v in json.loads(f.read_text()):
+        for v in json.loads(f.read_text(encoding="utf-8")):
             b = by_id.get(v.get("id")) or by_id.get(slug(v.get("name") or ""))
             if b:
                 b["reviews"] = {**(b.get("reviews") or {}), **{k: x for k, x in v.items() if k != "id" and x not in (None, [], "")}}
@@ -467,7 +467,7 @@ def main():
     add_freeway_distance(buildings, areas)
 
     updates = RESEARCH / "updates.json"
-    for u in json.loads(updates.read_text()) if updates.exists() else []:
+    for u in json.loads(updates.read_text(encoding="utf-8")) if updates.exists() else []:
         for b in buildings:
             if b["name"] != u["name"]:
                 continue
@@ -487,8 +487,8 @@ def main():
     apply_december(buildings, areas)
     add_freeway_distance(buildings, areas)
 
-    (ROOT / "data/buildings.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False))
-    (ROOT / "data/neighborhoods.json").write_text(json.dumps(areas, indent=1, ensure_ascii=False))
+    (ROOT / "data/buildings.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
+    (ROOT / "data/neighborhoods.json").write_text(json.dumps(areas, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
     print(f"{len(buildings)} buildings, {len(areas)} neighborhoods")
     for name, nb in missing:
         print("NO AREA:", name, "->", nb)

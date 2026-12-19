@@ -54,7 +54,7 @@ def geom_d(g):
 
 
 def load(name):
-    return json.loads((SRC / name).read_text())
+    return json.loads((SRC / name).read_text(encoding="utf-8"))
 
 
 # Land (OSM coastline)
@@ -157,6 +157,6 @@ out = {
     "credits": "Coastline © OpenStreetMap contributors (ODbL). Neighborhoods: L.A. Times Mapping L.A. Freeways and rail: Natural Earth.",
 }
 dest = ROOT / "data/geo.json"
-dest.write_text(json.dumps(out, separators=(",", ":")))
+dest.write_text(json.dumps(out, separators=(",", ":")), encoding="utf-8", newline="\n")
 print(f"geo.json {dest.stat().st_size // 1024} KB · land {len(land_d) // 1024} KB · hoods {len(hoods_d) // 1024} KB · "
       f"{len(freeways)} freeways · rail {len(rail_d)} chars · size {MW}x{MH}")

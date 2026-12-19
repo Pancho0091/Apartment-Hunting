@@ -19,7 +19,7 @@ SRC = ROOT / "data/research/timing"
 
 def load(name, default):
     p = SRC / name
-    return json.loads(p.read_text()) if p.exists() else default
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
 
 # Research notes were written about "the client"; the tool speaks to the reader.
@@ -37,8 +37,8 @@ def dumps(obj):
 
 
 def main():
-    area_ids = {a["id"] for a in json.loads((ROOT / "data/neighborhoods.json").read_text())}
-    listing_ids = {b["id"] for b in json.loads((ROOT / "data/buildings.json").read_text())}
+    area_ids = {a["id"] for a in json.loads((ROOT / "data/neighborhoods.json").read_text(encoding="utf-8"))}
+    listing_ids = {b["id"] for b in json.loads((ROOT / "data/buildings.json").read_text(encoding="utf-8"))}
 
     market = load("timing_market.json", {})
     areas = load("timing_areas.json", {})
@@ -65,7 +65,7 @@ def main():
 
     conc, unknown = {}, []
     for f in sorted(SRC.glob("concessions_*.json")):
-        for c in json.loads(f.read_text()):
+        for c in json.loads(f.read_text(encoding="utf-8")):
             if str(c.get("id")).startswith("_operator:"):
                 # Operator-level pattern from a property pass: fold into the operators list.
                 op = {
@@ -90,11 +90,11 @@ def main():
             conc[c["id"]] = {k: c.get(k) for k in ("pattern", "seen", "renewal_note", "negotiation_note", "evidence", "sources")
                              if c.get(k) not in (None, [], "")}
 
-    (ROOT / "data/timing-la.json").write_text(dumps(timing))
-    (ROOT / "data/concessions-la.json").write_text(dumps(conc))
+    (ROOT / "data/timing-la.json").write_text(dumps(timing), encoding="utf-8", newline="\n")
+    (ROOT / "data/concessions-la.json").write_text(dumps(conc), encoding="utf-8", newline="\n")
     guide = ROOT / "data/research/dtla/dtla_guide.json"
     if guide.exists():  # Downtown LA sub-district guide (Nov 2026 deep dive)
-        (ROOT / "data/dtla-guide.json").write_text(dumps(json.loads(guide.read_text())))
+        (ROOT / "data/dtla-guide.json").write_text(dumps(json.loads(guide.read_text(encoding="utf-8"))), encoding="utf-8", newline="\n")
     linked = sum(1 for a in area_rows if a.get("area_id"))
     print(f"timing-la.json: {len(area_rows)} areas ({linked} linked), {len(timing.get('lease_ups') or [])} lease-ups, "
           f"{len(timing.get('operators') or [])} operators · concessions-la.json: {len(conc)} listings"

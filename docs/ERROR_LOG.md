@@ -1,0 +1,28 @@
+# Error log
+
+Every mistake, whoever made it or found it, gets an entry here before the work moves on: what happened, root
+cause, fix, lesson, and a check that would catch it next time. Dated entries are frozen; append corrections.
+
+## Standing checks
+
+| # | Check | Kind |
+|---|---|---|
+| C-1 | Every `read_text` / `write_text` / `open` in `scripts/` names `encoding="utf-8"` (writes also `newline="\n"`). Grep: `grep -n 'read_text()\|write_text(' scripts/*.py` must show no call without `encoding=`. | Habit |
+| C-2 | After any script change, rebuild with unchanged inputs: `git diff --ignore-cr-at-eol --stat -- data Apartment-Search-2027.html` must be empty except for the build date. | Habit |
+| C-3 | No `strftime` codes that only work on Linux/macOS (`%-d`, `%-m`). | Habit |
+
+Nothing is enforced in code yet.
+
+## Entries
+
+### E-1 · 2026-12-18 · Build scripts fail on Windows (caught by Claude Code on first rebuild)
+- **What happened:** after cloning to Windows, `build_data.py` crashed with `TypeError: 'NoneType' object is not
+  subscriptable` in `apply_december`, and `build_html.py` crashed with `ValueError: Invalid format string`.
+- **Root cause:** the scripts were written on Linux. `Path.read_text()` with no encoding uses the Windows code page
+  (cp1252), so non-ASCII neighborhood names (dashes, accents) did not match and the area lookup returned `None`.
+  `strftime("%-d")` is a glibc extension that Windows does not support. Writes would also have turned LF into CRLF.
+- **Fix:** every read and write in `scripts/` now passes `encoding="utf-8"` (writes also `newline="\n"`); the
+  build date formats the day without `%-d`; `.gitattributes` sets `eol=lf`. A rebuild then reproduced the
+  committed `data/` and HTML exactly (no diff beyond line endings).
+- **Lesson:** scripts here run on more than one OS; never rely on platform defaults for text encoding or dates.
+- **Check:** C-1, C-2, C-3.
