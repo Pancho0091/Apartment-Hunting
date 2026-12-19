@@ -19,7 +19,7 @@
   const PHASES = [
     { id: "shortlist", title: "Shortlist", start: "2026-10-26", end: "2026-11-15",
       why: "Narrow the list while nothing is urgent. Two requirements are rarely stated in listings, so confirm them by phone before spending a weekend on tours.",
-      tasks: [["narrow", "Narrow the list to the buildings worth touring"], ["cats", "Get the cat policy in writing"], ["wd", "Call to confirm the in-unit washer/dryer and a real bedroom door"], ["status", "Set a status on every listing you keep"]] },
+      tasks: [["narrow", "Narrow the list to the buildings worth touring"], ["cats", "Get the cat policy in writing"], ["wd", "Call to confirm the in-unit washer/dryer"], ["status", "Set a status on every listing you keep"]] },
     { id: "renewal", title: "Let the renewal offer lapse", date: "2026-11-13", hard: "renewal",
       why: "The renewal offer ($2,726.83 a month, all-in) expires on Nov 13. Let it lapse as a decision, not by accident.",
       tasks: [["decide", "Decide not to renew at $2,726.83"], ["mtm", "Optional fallback: ask The Jayne for its month-to-month or short-term rate, in writing"]] },
@@ -68,10 +68,10 @@
   ];
   const REP = { key: "rep", name: "Building reviews", def: 20 };
   const REQS = [
-    /* Dec 2026: cats became non-negotiable; central AC, dishwasher and package handling are no longer requirements. */
+    /* Dec 2026: cats became non-negotiable; central AC, dishwasher and package handling are no longer requirements.
+       Dec 18 2026: an enclosed bedroom is no longer required either (studios, lofts and junior 1BRs of 700+ sq ft count). */
     { key: "cats", short: "Cats", name: "Cats allowed" },
     { key: "wd", short: "W/D", name: "In-unit washer/dryer" },
-    { key: "bedroom", short: "Bedroom", name: "Enclosed bedroom" },
     { key: "parking", short: "Parking", name: "Parking" },
   ];
   const REVIEW_PARTS = [["management", "Management"], ["maintenance", "Maintenance"], ["cleanliness", "Cleanliness"], ["noise", "Noise"], ["security", "Security"], ["pests", "Pests"], ["costs", "Fees and renewals"]];
@@ -117,7 +117,7 @@
     if (Array.isArray(saved.regions)) { if (!saved.hideRegions) saved.hideRegions = MARKET_INFO.la.regions.filter(r => !saved.regions.includes(r)); delete saved.regions; }
     const f = Object.assign(freshFilters(), saved);
     for (const k of Object.keys(DEFAULT_FILTERS)) if (Array.isArray(DEFAULT_FILTERS[k]) && !Array.isArray(f[k])) f[k] = DEFAULT_FILTERS[k].slice();
-    f.mustHave = f.mustHave.filter(k => REQS.some(r => r.key === k));   // AC, dishwasher and packages were dropped in Dec 2026
+    f.mustHave = f.mustHave.filter(k => REQS.some(r => r.key === k));   // AC, dishwasher, packages (and on Dec 18 the bedroom) were dropped in Dec 2026
     return f;
   }
   const defaultWeights = Object.fromEntries(FACTORS.concat(REP).map(f => [f.key, f.def]));
@@ -485,7 +485,7 @@
       ledger = { inView: h("b", { class: "tnum" }), inViewSub: h("small"), meet: h("b", { class: "tnum" }), med: h("b", { class: "tnum" }), topSlot: h("span", { class: "toppick-slot" }), topSub: h("small") };
       $("stats").replaceChildren(
         cell("In view", ledger.inView, ledger.inViewSub),
-        cell("Meet everything", ledger.meet, h("small", { text: "all five confirmed" })),
+        cell("Meet everything", ledger.meet, h("small", { text: "all " + (["zero", "one", "two", "three", "four", "five", "six"][REQS.length] || REQS.length) + " confirmed" })),
         cell("Median rent", ledger.med, h("small", { text: "per month, in view" })),
         cell("Renewal baseline", h("b", { text: "$" + JAYNE.allIn.toLocaleString("en-US", { minimumFractionDigits: 2 }) }), h("small", { text: "The Jayne, all-in" })),
         cell("Top pick", ledger.topSlot, ledger.topSub, "wide"));
@@ -1487,7 +1487,7 @@
   }
   /* A market whose research has not run: say so plainly, show what it will be checked against. */
   const REQ_LIST = () => [
-    ["sqft", `${MIN_SQFT}+ sq ft`, "One bedroom"], ["rent", `Rent ≤ ${money(RENT_CAP)}`, "after specials"],
+    ["sqft", `${MIN_SQFT}+ sq ft`, "Studio, loft or 1BR"], ["rent", `Rent ≤ ${money(RENT_CAP)}`, "after specials"],
     ...REQS.map(r => [r.key, r.name, "confirmed by research"]),
   ];
   function marketEmpty(where) {
@@ -2553,7 +2553,6 @@
   const REQ_DETAIL = {
     wd: b => null,
     cats: b => (b.dec && b.dec.cat_policy) || (b.recheck && b.recheck.cat_policy) || dget(b, "pets", "limits") || null,
-    bedroom: b => reqVal(b, "bedroom") === "unclear" ? "Ask whether the bedroom has full walls and a door (not a loft, alcove or sliding panels)." : null,
     parking: b => b.parking_fee ? money(b.parking_fee) + "/mo" : reqVal(b, "parking") === "yes" ? "Available, fee unknown" : null,
   };
   /* Particulars dossier: every field, value or a dash. "Not confirmed" for yes/no fields research

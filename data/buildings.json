@@ -971,7 +971,7 @@
   },
   "packages_detail": "Not found.",
   "ac_evidence": "Not re-checked this pass (was not listed as a gap); keep prior-pass value.",
-  "red_flags": "No reviews found",
+  "red_flags": "Back in on 2026-12-18 (was ruled out 2026-12-15): Ruled out only for having no true 1-bedrooms. An enclosed bedroom stopped being a requirement on Dec 18, 2026.\n\nNo reviews found",
   "internet": "unverified ('high-speed internet ready')",
   "notes": "Zillow lists unit 304 (807 sq ft) at $2,200, available now, and unit 210 (662 sq ft) at $2,150, available Nov 1. Zillow confirms in-unit W/D, dishwasher and central air. Few amenities are advertised.",
   "listing_url": "https://zillow.com/apartments/los-angeles-ca/bixel-at-fifth/5XjPVB/",
@@ -1126,13 +1126,7 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95,
-  "ruled_out": {
-   "reason": "No true 1-bedrooms listed.",
-   "missing": "Not a true 1BR",
-   "price": "—",
-   "on": "2026-12-15"
-  }
+  "area_walk_score": 95
  },
  {
   "id": "arancia",
@@ -1354,7 +1348,7 @@
   },
   "packages_detail": "Point2Homes: 'luxor package lockers' (prior pass).",
   "ac_evidence": "Point2Homes unit features: 'central air conditioning' (prior pass).",
-  "red_flags": "No reviews found",
+  "red_flags": "Back in on 2026-12-18 (was ruled out 2026-12-15): Ruled out because its true 1-bedrooms start at $2,671 and the rest are open-concept lofts. An enclosed bedroom stopped being a requirement on Dec 18, 2026. The loft price is what counts now.\n\nNo reviews found",
   "internet": "unverified (only 'cable ready' listed)",
   "notes": "About 26 units of the 760 sq ft 1BR at $1,880-$1,965. Unit 0702 ($1,880) is available 10/31; unit 1307 ($1,965) is available 12/31/2026, which fits a January move. Parking is expensive at $250-$400/mo. This is an older office-to-residential conversion, not new construction. It is the best value found by a wide margin.",
   "listing_url": "https://www.westsiderentals.com/los-angeles-ca/thurman-lofts-397w5nf",
@@ -1575,13 +1569,7 @@
   "required_fees_total": 11.82,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95,
-  "ruled_out": {
-   "reason": "1-bedrooms now start at $2,671; open-concept lofts.",
-   "missing": "Budget (≤ $2,300), Enclosed bedroom",
-   "price": "$2,671+",
-   "on": "2026-12-15"
-  }
+  "area_walk_score": 95
  },
  {
   "id": "metro-417",
@@ -3440,7 +3428,7 @@
   },
   "packages_detail": "24-hour front desk / package receiving (prior pass).",
   "ac_evidence": "VeryApt: 'Central A/C' (prior pass).",
-  "red_flags": "Renter reported 3-6 month waitlist for building parking",
+  "red_flags": "Back in on 2026-12-18 (was ruled out 2026-12-15): Ruled out only because the bedroom closes with bi-fold doors. An enclosed bedroom stopped being a requirement on Dec 18, 2026.\n\nRenter reported 3-6 month waitlist for building parking",
   "internet": "unverified",
   "notes": "Round 4: an LAist article says the garage fits only about half of the 322 units; many residents park two blocks away.\n\nMany 700+ sq ft 1BRs at or under budget: unit 1-704 (740 sq ft) $2,055 (avail 10/22), 1-1104 (749 sq ft) $2,095, 1-614 (737 sq ft) $2,120, 1-407 (716 sq ft) $2,125 (avail 11/4). Hotpads lists in-unit laundry and A/C (type not stated). Older building; Equity Residential.",
   "listing_url": "https://www.westsiderentals.com/los-angeles-ca/pegasus-hdpmn63",
@@ -3629,13 +3617,7 @@
   "required_fees_total": null,
   "verified": true,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95,
-  "ruled_out": {
-   "reason": "Bedroom closed by bi-fold doors, not a real door.",
-   "missing": "Enclosed bedroom",
-   "price": "—",
-   "on": "2026-12-15"
-  }
+  "area_walk_score": 95
  },
  {
   "id": "mresidences-olympic-olive",
@@ -32459,7 +32441,7 @@
   },
   "packages_detail": null,
   "ac_evidence": "Zillow 'Air Conditioner' / Apartments.com 'Air Conditioning' - type not given.",
-  "red_flags": "Mostly studio plans; $300/mo parking plus $300 'space fee' (Rentable) pushes total cost up; AC type unclear.",
+  "red_flags": "Back in on 2026-12-18 (was ruled out 2026-12-18): Ruled out by the red team because every plan is a studio loft. An enclosed bedroom stopped being a requirement on Dec 18, 2026. At $2,340 it is still over the $2,300 cap, so it shows as over budget.\n\nMostly studio plans; $300/mo parking plus $300 'space fee' (Rentable) pushes total cost up; AC type unclear.",
   "internet": null,
   "notes": "Plan 1BA loft (likely studio/convertible). ApartmentList 758 sf unit, 5 units from $2,340; ApartmentIQ $2,905-$4,625; RentCafe studios from $2,734. Mostly studios - true 1BR unclear. Seen on 2026-11-05 (search snippets; listing dates mostly unknown).",
   "listing_url": "https://www.rentcafe.com/apartments/ca/los-angeles/the-brockman-lofts/default.aspx",
@@ -32583,12 +32565,6 @@
    "pet_rent": 50,
    "available": null,
    "restricted": "unclear",
-   "on": "2026-12-18"
-  },
-  "ruled_out": {
-   "reason": "Red team: Every plan is a studio loft. There is no enclosed bedroom.",
-   "missing": null,
-   "price": null,
    "on": "2026-12-18"
   }
  },
@@ -33308,7 +33284,7 @@
   },
   "packages_detail": null,
   "ac_evidence": null,
-  "red_flags": "RULED OUT: only studio floor plans listed (no 1BR); in-unit W/D unclear.",
+  "red_flags": "Back in on 2026-12-18 (was ruled out 2026-11-05): Ruled out only for having studio floor plans. An enclosed bedroom stopped being a requirement on Dec 18, 2026. In-unit washer/dryer and cats are still unconfirmed.\n\nEarlier note: only studio floor plans listed (no 1BR); in-unit W/D unclear.",
   "internet": null,
   "notes": "Plan Studio lofts only; sqft: up to ~1,397. Apartments.com lists studio plans only ($1,727-$3,067). Seen on 2026-11-05 (search snippets).",
   "listing_url": "https://www.apartments.com/pacific-electric-lofts-los-angeles-ca/8lkdep3",
@@ -33426,12 +33402,6 @@
    "available": "Unit 715 (floor 7): available now; quoted for a 12-month lease moving in Tue Jan 5, 2027; $600 deposit",
    "restricted": "unclear",
    "on": "2026-12-18"
-  },
-  "ruled_out": {
-   "reason": "only studio floor plans listed (no 1BR); in-unit W/D unclear.",
-   "missing": null,
-   "price": null,
-   "on": "2026-11-05"
   }
  },
  {
@@ -33590,7 +33560,7 @@
    "on": "2026-12-18"
   },
   "ruled_out": {
-   "reason": "Red team: The 701 sq ft plan is a Junior 1BR ('Jr 1H'), not an enclosed bedroom. The true 1BRs start at $3,060.",
+   "reason": "The 701 sq ft junior 1BR is no longer listed, and its remaining 700+ sq ft plans start at $3,135 (RentCafe, Dec 18), over the $2,300 cap. (Originally ruled out as a junior 1BR; an enclosed bedroom is no longer required.)",
    "missing": null,
    "price": null,
    "on": "2026-12-18"

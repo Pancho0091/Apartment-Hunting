@@ -321,6 +321,33 @@ def apply_text_ruled_out(buildings):
     print(f"Research notes marked RULED OUT: {n} listings now excluded")
 
 
+def apply_requirement_changes(buildings):
+    """Dec 18 2026: the enclosed-bedroom requirement was dropped. Listings ruled out only for lacking one come back,
+    with the old verdict kept in "Watch out for"; listings that still fail get their reason rewritten."""
+    path = RESEARCH / "requirement-changes-2026-12-18.json"
+    if not path.exists():
+        return
+    ch = json.loads(path.read_text(encoding="utf-8"))
+    by_name = {b["name"]: b for b in buildings}
+    n = 0
+    for r in ch.get("reinstate", []):
+        b = by_name.get(r["name"])
+        if b is None or not b.get("ruled_out"):
+            print("  requirement change: nothing to reinstate for", r["name"])
+            continue
+        old = b.pop("ruled_out")
+        prev = b.get("red_flags")
+        prev = "; ".join(map(str, prev)) if isinstance(prev, list) else (prev or "")
+        prev = re.sub(r"RULED OUT(\s*\(likely\))?:", "Earlier note:", prev)
+        b["red_flags"] = f"Back in on {ch['on']} (was ruled out {old.get('on')}): {r['why']}" + ("\n\n" + prev if prev else "")
+        n += 1
+    for r in ch.get("rewrite", []):
+        b = by_name.get(r["name"])
+        if b is not None and b.get("ruled_out"):
+            b["ruled_out"] = {**b["ruled_out"], "reason": r["reason"], "on": ch["on"]}
+    print(f"Requirement change ({ch['dropped_requirement']}): {n} listings back in")
+
+
 def apply_refresh(buildings, areas):
     """Dec 18 2026 re-check: two research passes and a red team over 211 listings, plus 20 new finds from
     HotPads, Trulia and Realtor.com (data/research/refresh-2026-12-18/)."""
@@ -650,6 +677,7 @@ def main():
     apply_geocodes(buildings, RESEARCH / DEC_DIR / "geocoded.json")
     apply_refresh(buildings, areas)
     apply_text_ruled_out(buildings)
+    apply_requirement_changes(buildings)
     add_freeway_distance(buildings, areas)
 
     (ROOT / "data/buildings.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")

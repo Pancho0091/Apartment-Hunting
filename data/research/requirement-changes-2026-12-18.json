@@ -1,0 +1,32 @@
+{
+ "dropped_requirement": "enclosed bedroom",
+ "on": "2026-12-18",
+ "reinstate": [
+  {
+   "name": "Pacific Electric Lofts",
+   "why": "Ruled out only for having studio floor plans. An enclosed bedroom stopped being a requirement on Dec 18, 2026. In-unit washer/dryer and cats are still unconfirmed."
+  },
+  {
+   "name": "Pegasus",
+   "why": "Ruled out only because the bedroom closes with bi-fold doors. An enclosed bedroom stopped being a requirement on Dec 18, 2026."
+  },
+  {
+   "name": "Bixel at Fifth",
+   "why": "Ruled out only for having no true 1-bedrooms. An enclosed bedroom stopped being a requirement on Dec 18, 2026."
+  },
+  {
+   "name": "Thurman Lofts",
+   "why": "Ruled out because its true 1-bedrooms start at $2,671 and the rest are open-concept lofts. An enclosed bedroom stopped being a requirement on Dec 18, 2026. The loft price is what counts now."
+  },
+  {
+   "name": "The Brockman Lofts",
+   "why": "Ruled out by the red team because every plan is a studio loft. An enclosed bedroom stopped being a requirement on Dec 18, 2026. At $2,340 it is still over the $2,300 cap, so it shows as over budget."
+  }
+ ],
+ "rewrite": [
+  {
+   "name": "Eighth & Grand",
+   "reason": "The 701 sq ft junior 1BR is no longer listed, and its remaining 700+ sq ft plans start at $3,135 (RentCafe, Dec 18), over the $2,300 cap. (Originally ruled out as a junior 1BR; an enclosed bedroom is no longer required.)"
+  }
+ ]
+}

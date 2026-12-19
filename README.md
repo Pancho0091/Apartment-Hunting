@@ -6,9 +6,9 @@ switchable with the tabs at the top of the tool. Same requirements everywhere.
 A web app for finding a 1BR in LA, Long Beach and Orange County before The Jayne lease ends on
 2027-01-29 (written notice due 2026-12-30).
 
-**Requirements (updated Dec 2026):** cats allowed (non-negotiable), in-unit washer and dryer, an enclosed
-bedroom, 700+ sq ft, parking, ≤ $2,300 a month after specials, no income or age limits. Central AC,
-dishwasher and package handling are no longer requirements.
+**Requirements (updated Dec 18 2026):** cats allowed (non-negotiable), in-unit washer and dryer, 700+ sq ft, parking, ≤ $2,300 a month after specials, no income or age limits. Central AC,
+dishwasher, package handling and (since Dec 18) an enclosed bedroom are no longer requirements; studios and lofts
+of 700+ sq ft count.
 
 **Open `Apartment-Search-2027.html` in any browser.** It is one self-contained file: all listing and
 neighborhood data is embedded, nothing is hosted. Each listing has **Save** and **No** buttons (tap again to clear); sort by "Saved first, No last" or use the
@@ -46,6 +46,8 @@ browser; use Export / Import at the bottom of the page to back them up or move t
   laundry "yes" counts only when the second pass confirmed it; refuted, delisted and red-team "kill" listings are
   ruled out; red-team warnings go to "Watch out for". Listing drawers show a "Re-check, Dec 18" section and the
   "Recent finds" chip shows the new finds.
+- `data/research/requirement-changes-2026-12-18.json` — the enclosed-bedroom requirement was dropped: listings ruled
+  out only for lacking one are back in (old verdict kept under "Watch out for"); others get an updated reason.
 - `data/research/owner-adds.json` — listings the owner found and pasted in (same fields as the Dec 18 finds, with
   `verdict: "from listing"`). They show under "Recent finds" with a "Added by you" verdict.
 - `data/research/dec2026/geocoded.json` — street-address coordinates for the 50 December listings (US Census geocoder).
@@ -65,4 +67,4 @@ Unit prices and specials date from Oct 14 and will change before a January move.
 Dec 2026: sources were the Zillow connector, Apartments.com, Zumper, Redfin, RentCafe, Apartment List,
 Westside Rentals, Craigslist, property-manager portals and owners' sites. HotPads, Trulia, Realtor.com,
 Reddit and Facebook could not be read. New listings are placed at their neighborhood's center (no geocoder),
-and most "enclosed bedroom" values are not confirmed — ask before touring.
+and (until Dec 18) most "enclosed bedroom" values were not confirmed; that requirement was dropped on Dec 18 2026.
