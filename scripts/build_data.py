@@ -240,6 +240,8 @@ def _apply_recheck(b, r):
                      ("parking_per_month", "parking_fee")):
         if _num(r.get(k_src)) is not None:
             b[k] = r[k_src]
+    if _num(r.get("fees_monthly")) is not None:
+        b["required_fees_total"] = r["fees_monthly"]
     if isinstance(r.get("special"), str) and r["special"].strip().lower() not in ("", "none", "no special"):
         b["special"] = r["special"]
     req = b.setdefault("req", {})
@@ -318,6 +320,9 @@ def apply_refresh(buildings, areas):
                               "New find, Dec 18 (" + (r.get("source_site") or "listing site") + ")")
     owner = RESEARCH / "owner-adds.json"
     for r in json.loads(owner.read_text(encoding="utf-8")) if owner.exists() else []:
+        if r["name"] in by_name:   # the owner's screenshots of a listing we hold: their data wins
+            _apply_recheck(by_name[r["name"]], r)
+            continue
         added += _add_listing(r, buildings, by_name, area_by_id, "owner-add", "Added by you (" + (r.get("source_site") or "listing") + ")")
     killed = warned = 0
     rt = json.loads((d / "redteam.json").read_text(encoding="utf-8"))

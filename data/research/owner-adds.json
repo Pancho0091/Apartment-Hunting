@@ -62,5 +62,34 @@
   "lng": -118.314254,
   "area_id": "hollywood",
   "source_site": "Apartments.com"
+ },
+ {
+  "name": "422 S Lake #307",
+  "address": "422 S Lake St, Los Angeles, CA 90057",
+  "area": "MacArthur Park (per Apartments.com)",
+  "still_listed": "yes",
+  "base_rent": 2075,
+  "effective_rent": 1836,
+  "special": "6 weeks free on a 12-month lease (\"24-Hour Look & Lease Special for New Residents\"; restrictions apply). Net $2,075 x 46/52 = about $1,836.",
+  "sqft": 750,
+  "parking_per_month": null,
+  "pet_rent": 50,
+  "fees_monthly": 5,
+  "cats": "yes",
+  "cat_policy": "Cat deposit $500; pet rent (cat) $50–75/mo, also listed as \"Cat Rent $50/mo\" (unclear whether that is one charge or two); restrictions: ask the leasing office",
+  "washer_dryer": "yes",
+  "bedroom": "unclear",
+  "parking": "yes",
+  "restricted": "unclear",
+  "available": "1 available 1BR unit (Apartments.com, Dec 18)",
+  "listing_url": null,
+  "sources": [
+   "Apartments.com listing for 422 South Lake (screenshots supplied by the owner, 2026-12-18)"
+  ],
+  "evidence": "Apartments.com (verified listing, updated Dec 18): 1 bed / 1 bath, 750 sq ft at $2,075, 1 unit available; 6 weeks free on a 12-month lease (24-hour look & lease, restrictions apply). Required utility billing charge $4.15–4.95/mo; electricity, gas, trash, water/sewer and renter's insurance vary. Cats: $500 deposit, $50–75/mo pet rent. One-time: $250 holding deposit, $50 application fee + $55 per applicant, $20 parcel locker, $500–750 deposit. Photo shows a stacked washer/dryer in the unit. Gated, elevator, balcony. Managed by Milhaus SRG; renter rating 1.0 from 4 reviews. Parking cost not shown in the screenshots ($100/mo from earlier research).",
+  "verdict": "from listing",
+  "verdict_reason": "Updated from the owner's Apartments.com screenshots; the Dec 18 second pass had already confirmed cats, in-unit laundry and the $2,075 price. Ask: is the special available for a late-January move-in (it is a 24-hour look & lease offer), whether the cat rent is $50 or $50 + $50–75, the parking price, and whether the bedroom is fully walled with a door. Read the 4 reviews (1.0 rating) before applying.",
+  "verify_sources": [],
+  "source_site": "Apartments.com"
  }
 ]

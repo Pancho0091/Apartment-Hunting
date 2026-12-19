@@ -12,6 +12,7 @@ cause, fix, lesson, and a check that would catch it next time. Dated entries are
 | C-3 | No `strftime` codes that only work on Linux/macOS (`%-d`, `%-m`). | Habit |
 | C-5 | Before a merge step writes to an existing field, count its value types across all of `data/buildings.json` (e.g. `Counter(type(b.get(k)).__name__ for b in buildings)`). | Habit |
 | C-6 | Every geocode: the matched house number and street direction (N/S/E/W) equal the input's, when the input has them. | Habit |
+| C-7 | Before committing owner-supplied listings, every `listing_url` and `sources` entry is a string seen in the screenshot, paste or a tool result. | Habit |
 | C-4 | Ad-hoc Python on Windows runs as `python -I -X utf8`, never relying on `PYTHONIOENCODING` with `-I`. | Habit |
 
 Nothing is enforced in code yet.
@@ -58,3 +59,12 @@ Nothing is enforced in code yet.
   only added a direction the input lacked).
 - **Lesson:** a geocoder "match" can change the street direction; compare direction and house number, not just "matched".
 - **Check:** C-6.
+
+### E-5 · 2026-12-18 · Made-up listing URL for 422 South Lake (caught by Claude Code before commit)
+- **What happened:** while entering the owner's Apartments.com screenshots, I wrote
+  `https://www.apartments.com/422-south-lake-los-angeles-ca/` as the listing URL. That URL appears nowhere in the
+  screenshots or any source; I guessed its shape.
+- **Root cause:** filling every field of the record template instead of leaving unknowns empty.
+- **Fix:** set to null before committing; the listing keeps the Zillow URL from the Dec 18 re-check.
+- **Lesson:** a URL is data. It is never written unless it was read from a page, a screenshot or a tool result.
+- **Check:** C-7.

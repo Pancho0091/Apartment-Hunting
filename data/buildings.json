@@ -42862,8 +42862,8 @@
   "location_note": "Placed at its street address (US Census geocoder, Dec 18 2026). Westlake is not a scored neighborhood; using the nearest one.",
   "sqft": 750,
   "base_rent": 2075,
-  "effective_rent": 2041,
-  "special": "6 weeks free (not re-verified)",
+  "effective_rent": 1836,
+  "special": "6 weeks free on a 12-month lease (\"24-Hour Look & Lease Special for New Residents\"; restrictions apply). Net $2,075 x 46/52 = about $1,836.",
   "parking_fee": 100,
   "year_built": 2017,
   "req": {
@@ -42879,6 +42879,7 @@
   "notes": "",
   "listing_url": "https://www.zillow.com/homedetails/422-S-Lake-St-307-Los-Angeles-CA-90057/2067947328_zpid/",
   "sources": [
+   "Apartments.com listing for 422 South Lake (screenshots supplied by the owner, 2026-12-18)",
    "Zillow connector searches, 90057 (https://www.zillow.com/homedetails/422-S-Lake-St-307-Los-Angeles-CA-90057/2067947328_zpid)",
    "https://www.zillow.com/homedetails/422-S-Lake-St-307-Los-Angeles-CA-90057/2067947328_zpid",
    "https://www.zillow.com/homedetails/422-S-Lake-St-307-Los-Angeles-CA-90057/2067947328_zpid/"
@@ -42902,7 +42903,7 @@
   "my_note": "",
   "detail": {},
   "detail_sources": [],
-  "required_fees_total": null,
+  "required_fees_total": 5,
   "batch": "dec-2026",
   "rent_control": "No (2017)",
   "dec": {
@@ -42921,13 +42922,13 @@
   },
   "recheck": {
    "still_listed": "yes",
-   "verdict": "confirmed",
-   "verdict_reason": "Zillow cats + in-unit laundry search (90057): $2,075 base plus a $5/mo required fee, 750 sq ft, not income-restricted. The 6-weeks-free special was not re-verified.",
-   "evidence": "Zillow connector: still active at $2,075 base plus a $5/mo required fee, 750 sq ft. It appears under both the in-unit laundry and the cats filters. The special was not re-verified.",
-   "cat_policy": null,
-   "pet_rent": null,
-   "available": null,
-   "restricted": "no",
+   "verdict": "from listing",
+   "verdict_reason": "Updated from the owner's Apartments.com screenshots; the Dec 18 second pass had already confirmed cats, in-unit laundry and the $2,075 price. Ask: is the special available for a late-January move-in (it is a 24-hour look & lease offer), whether the cat rent is $50 or $50 + $50–75, the parking price, and whether the bedroom is fully walled with a door. Read the 4 reviews (1.0 rating) before applying.",
+   "evidence": "Apartments.com (verified listing, updated Dec 18): 1 bed / 1 bath, 750 sq ft at $2,075, 1 unit available; 6 weeks free on a 12-month lease (24-hour look & lease, restrictions apply). Required utility billing charge $4.15–4.95/mo; electricity, gas, trash, water/sewer and renter's insurance vary. Cats: $500 deposit, $50–75/mo pet rent. One-time: $250 holding deposit, $50 application fee + $55 per applicant, $20 parcel locker, $500–750 deposit. Photo shows a stacked washer/dryer in the unit. Gated, elevator, balcony. Managed by Milhaus SRG; renter rating 1.0 from 4 reviews. Parking cost not shown in the screenshots ($100/mo from earlier research).",
+   "cat_policy": "Cat deposit $500; pet rent (cat) $50–75/mo, also listed as \"Cat Rent $50/mo\" (unclear whether that is one charge or two); restrictions: ask the leasing office",
+   "pet_rent": 50,
+   "available": "1 available 1BR unit (Apartments.com, Dec 18)",
+   "restricted": "unclear",
    "on": "2026-12-18"
   },
   "freeway_band": "under 1 mi",
