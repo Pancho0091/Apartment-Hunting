@@ -240,6 +240,8 @@ def _apply_recheck(b, r):
                      ("parking_per_month", "parking_fee")):
         if _num(r.get(k_src)) is not None:
             b[k] = r[k_src]
+    if _num(r.get("year_built")) is not None:
+        b["year_built"] = int(r["year_built"])
     if _num(r.get("fees_monthly")) is not None:
         b["required_fees_total"] = r["fees_monthly"]
     if isinstance(r.get("special"), str) and r["special"].strip().lower() not in ("", "none", "no special"):

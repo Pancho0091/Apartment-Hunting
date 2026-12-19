@@ -959,6 +959,13 @@
   /* The whole card is clickable with a pointer; keyboard and screen readers get a
      real button inside the heading (its click bubbles to the card handler). */
   const listingAttrs = b => ({ "data-listing": b.id, onclick: () => openBuilding(b) });
+  /* The listing page itself, opened in a new tab without opening the drawer. Shows which site it is on. */
+  const listingLink = (b, cls) => {
+    const host = b.listing_url ? hostOf(b.listing_url) : null;   // hostOf (below) returns null for non-http links
+    return host ? h("a", { class: "listing-link" + (cls ? " " + cls : ""), href: b.listing_url, target: "_blank", rel: "noopener noreferrer",
+      "aria-label": `Open the listing for ${b.name} on ${host} (new tab)`, onclick: e => e.stopPropagation(), onkeydown: e => e.stopPropagation() },
+      h("span", { text: host }), h("span", { "aria-hidden": "true", text: " ↗" })) : null;
+  };
   const openBtn = (text, label) => h("button", { type: "button", class: "card-open", "aria-label": label || null, text });
 
   /* ==========================================================================
@@ -1028,7 +1035,7 @@
         v === "all" ? (seal() || h("span", { class: "seal-fallback", text: "Meets everything" })) : null,
         h("div", { class: "specimen-title" },
           h("h3", { class: "specimen-name" }, openBtn(b.name)),
-          h("p", { class: "specimen-addr", text: b.address || "Address not listed" })),
+          h("p", { class: "specimen-addr", text: b.address || "Address not listed" }), listingLink(b)),
         h("div", { class: "specimen-figures" },
           h("div", { class: "fig fig-rent" },
             h("span", { class: "fig-k" }, "Rent", b.base_rent && rentOf(b) < b.base_rent ? h("s", { title: "List rent before specials", text: money(b.base_rent) }) : null),
@@ -1050,7 +1057,7 @@
       h("span", { class: "rowitem-no", text: pad2(i + 1) }),
       h("div", { class: "rowitem-main" },
         h("h3", { class: "rowitem-name" }, openBtn(b.name), v === "all" ? h("span", { class: "tick", title: "Meets everything", text: " ●" }) : null),
-        h("p", { class: "rowitem-sub", text: [areaName(b), S.areaById.get(b.area_id) ? regionOf(b) : b.region].filter(Boolean).join(" · ") || "Neighborhood not set" }),
+        h("p", { class: "rowitem-sub" }, h("span", { text: [areaName(b), S.areaById.get(b.area_id) ? regionOf(b) : b.region].filter(Boolean).join(" · ") || "Neighborhood not set" }), listingLink(b, "inline")),
         (() => { const t = flagTags(b, true); return t.length ? h("div", { class: "tags sm" }, ...t) : null; })()),
       reqRow(b, "compact"),
       h("span", { class: "rowitem-rent", text: money(rentOf(b)) }),
@@ -1069,7 +1076,7 @@
   const PARK_WORD = { garage: "Garage", covered: "Covered", surface: "Surface", tandem: "Tandem", street: "Street", unclear: "—" };
   /* Table columns. `fixed` cannot be hidden; `def` is on by default; the picker remembers the rest. */
   const TCOLS = [
-    { k: "name", t: "Building", fixed: true, v: b => b.name.toLowerCase(), cell: b => h("td", { class: "t-name" }, h("span", { class: "t-title" }, openBtn(b.name)), h("span", { class: "t-sub", text: whereText(b) })) },
+    { k: "name", t: "Building", fixed: true, v: b => b.name.toLowerCase(), cell: b => h("td", { class: "t-name" }, h("span", { class: "t-title" }, openBtn(b.name)), h("span", { class: "t-sub", text: whereText(b) }), listingLink(b, "t-link")) },
     { k: "rent", t: "Rent", grp: "Cost", def: true, num: true, v: rentOf, cell: b => h("td", { class: "num strong", text: money(rentOf(b)) }) },
     { k: "cost", t: "True monthly", grp: "Cost", def: true, num: true, v: trueCost, cell: b => { const c = costOf(b); return h("td", { class: "num strong", title: c.total == null ? null : ["rent " + money(c.rent), ...costParts(c)].join(" + ") + (c.missing.length ? ". " + costNote(c) + "." : "") }, costValue(b)); } },
     { k: "save", t: "vs. Jayne", grp: "Cost", def: true, num: true, v: savingsOf, cell: b => { const d = savingsOf(b), part = costOf(b).missing.length; return h("td", { class: "num " + (d == null ? "" : d >= 0 ? "pos" : "neg"), title: part ? (d >= 0 ? "Up to this much saved; some costs not found" : "At least this much more; some costs not found") : null, text: d == null ? "—" : (part ? (d >= 0 ? "≤ " : "≥ ") : "") + (d >= 0 ? "+" : "−") + money(Math.abs(d)) }); } },

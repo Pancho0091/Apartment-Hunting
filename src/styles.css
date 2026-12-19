@@ -1668,3 +1668,16 @@ html.view-timeline .sidebar, html.view-timeline .filters-btn, html.view-timeline
 @keyframes hz-drift { from { transform: translateX(-4px); } to { transform: translateX(4px); } }
 @keyframes hz-foam { from { opacity: .55; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .hero-live .hz-sway, .hero-live .hz-swell, .hero-live .hz-foam { animation: none; } }
+
+/* Listing page link on cards, rows and table rows: names the site, opens a new tab. */
+.listing-link {
+  display: inline-flex; align-items: center; min-height: 32px; margin-top: 2px; padding: 4px 0;
+  font: 500 .7rem/1.2 var(--font-mono); letter-spacing: .04em; color: var(--green);
+  text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--green) 35%, transparent); text-underline-offset: 3px;
+  position: relative; z-index: 1;
+}
+.listing-link:hover { color: var(--green-2); text-decoration-color: currentColor; }
+.listing-link:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 2px; }
+.listing-link.inline { margin: 0 0 0 .6em; min-height: 0; padding: 0; }
+.listing-link.t-link { display: flex; min-height: 0; padding: 2px 0 0; }
+.rowitem-sub .listing-link { white-space: nowrap; }

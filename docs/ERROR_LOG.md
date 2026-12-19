@@ -13,6 +13,7 @@ cause, fix, lesson, and a check that would catch it next time. Dated entries are
 | C-5 | Before a merge step writes to an existing field, count its value types across all of `data/buildings.json` (e.g. `Counter(type(b.get(k)).__name__ for b in buildings)`). | Habit |
 | C-6 | Every geocode: the matched house number and street direction (N/S/E/W) equal the input's, when the input has them. | Habit |
 | C-7 | Before committing owner-supplied listings, every `listing_url` and `sources` entry is a string seen in the screenshot, paste or a tool result. | Habit |
+| C-8 | Before adding a top-level `const`/`function` to `src/app.js`, grep for the name; after every rebuild, open the HTML and read the console for errors. | Habit |
 | C-4 | Ad-hoc Python on Windows runs as `python -I -X utf8`, never relying on `PYTHONIOENCODING` with `-I`. | Habit |
 
 Nothing is enforced in code yet.
@@ -68,3 +69,11 @@ Nothing is enforced in code yet.
 - **Fix:** set to null before committing; the listing keeps the Zillow URL from the Dec 18 re-check.
 - **Lesson:** a URL is data. It is never written unless it was read from a page, a screenshot or a tool result.
 - **Check:** C-7.
+
+### E-6 · 2026-12-18 · Duplicate `const hostOf` blanked the app (caught by Claude Code in the browser check)
+- **What happened:** adding listing links, I declared `const hostOf` in `src/app.js`; one already existed further down.
+  The page stopped at "Loading…" with `SyntaxError: Identifier 'hostOf' has already been declared`.
+- **Root cause:** I wrote a helper without searching `app.js` (2,800+ lines, one scope) for the name first.
+- **Fix:** removed mine and reused the existing `hostOf`, which also rejects non-http links.
+- **Lesson:** `app.js` is one big closure; any new top-level name can collide.
+- **Check:** C-8.
