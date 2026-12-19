@@ -11,7 +11,8 @@ bedroom, 700+ sq ft, parking, ≤ $2,300 a month after specials, no income or ag
 dishwasher and package handling are no longer requirements.
 
 **Open `Apartment-Search-2027.html` in any browser.** It is one self-contained file: all listing and
-neighborhood data is embedded, nothing is hosted. Statuses, notes and listings you add are saved in that
+neighborhood data is embedded, nothing is hosted. Each listing has **Save** and **No** buttons (tap again to clear); sort by "Saved first, No last" or use the
+"Saved" and "Hide No" chips. Statuses, notes and listings you add are saved in that
 browser; use Export / Import at the bottom of the page to back them up or move them.
 
 ## How it ranks

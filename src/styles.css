@@ -1681,3 +1681,30 @@ html.view-timeline .sidebar, html.view-timeline .filters-btn, html.view-timeline
 .listing-link.inline { margin: 0 0 0 .6em; min-height: 0; padding: 0; }
 .listing-link.t-link { display: flex; min-height: 0; padding: 2px 0 0; }
 .rowitem-sub .listing-link { white-space: nowrap; }
+
+/* Save / No marks on cards, rows and table rows. */
+.marks { display: flex; gap: 6px; margin-top: 10px; }
+.marks.sm { margin-top: 6px; }
+.mark {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 40px; min-width: 64px; padding: 0 12px;
+  border: 1px solid var(--hairline-strong); border-radius: 999px; background: var(--panel); color: var(--ink-2);
+  font: 500 .74rem/1 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; cursor: pointer;
+  position: relative; z-index: 1; transition: background 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+}
+.marks.sm .mark { min-height: 32px; min-width: 56px; padding: 0 10px; font-size: .68rem; }
+.mark:hover { border-color: var(--ink-2); }
+.mark:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.mark:disabled { opacity: .5; cursor: not-allowed; }
+.mark-watch.on { background: var(--green); border-color: var(--green); color: var(--panel); }
+.mark-pass.on { background: #b8432f; border-color: #b8432f; color: var(--panel); }
+.specimen.st-pass, .rowitem.st-pass { opacity: .55; }
+.specimen.st-pass:hover, .rowitem.st-pass:hover, .specimen.st-pass:focus-within, .rowitem.st-pass:focus-within { opacity: 1; }
+.ledger-table tr.st-pass td { opacity: .55; }
+.t-marks .marks { margin-top: 0; }
+.toast.has-act { pointer-events: auto; display: flex; align-items: center; gap: 14px; }
+.toast-act {
+  min-height: 32px; padding: 0 12px; border: 1px solid color-mix(in srgb, var(--panel) 45%, transparent); border-radius: 999px;
+  background: transparent; color: var(--panel); font: 500 .72rem/1 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; cursor: pointer;
+}
+.toast-act:focus-visible { outline: 2px solid var(--panel); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .mark { transition: none; } }

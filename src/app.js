@@ -75,7 +75,7 @@
     { key: "parking", short: "Parking", name: "Parking" },
   ];
   const REVIEW_PARTS = [["management", "Management"], ["maintenance", "Maintenance"], ["cleanliness", "Cleanliness"], ["noise", "Noise"], ["security", "Security"], ["pests", "Pests"], ["costs", "Fees and renewals"]];
-  const STATUSES = [{ key: "new", name: "Not reviewed" }, { key: "watch", name: "Watching" }, { key: "tour", name: "Tour" }, { key: "applied", name: "Applied" }, { key: "pass", name: "Passed on" }];
+  const STATUSES = [{ key: "new", name: "Not reviewed" }, { key: "watch", name: "Saved" }, { key: "tour", name: "Tour" }, { key: "applied", name: "Applied" }, { key: "pass", name: "No" }];
   /* Markets. Requirements, deadlines, the Jayne baseline, weights and statuses are shared;
      listings, neighborhoods, map, regions and match scaling belong to each market. */
   const MARKET_INFO = {
@@ -89,7 +89,7 @@
   /* Three-state filters where "not confirmed" matters: any / confirmed yes / yes or not confirmed. */
   const TRI_MODES = [["any", "Any"], ["yes", "Yes"], ["maybe", "Not ruled out"]];
   const LANDLORDS = { company: "Management company", private: "Private owner" };
-  const SORTS = [["score", "Best match"], ["value", "Best match per dollar"], ["rent", "Lowest rent"], ["cost", "Lowest true monthly cost"], ["sqft", "Largest"], ["ppsf", "Lowest $/sq ft"], ["reviews", "Best reviewed"], ["name", "Name"]];
+  const SORTS = [["score", "Best match"], ["saved", "Saved first, No last"], ["value", "Best match per dollar"], ["rent", "Lowest rent"], ["cost", "Lowest true monthly cost"], ["sqft", "Largest"], ["ppsf", "Lowest $/sq ft"], ["reviews", "Best reviewed"], ["name", "Name"]];
   const VIEWS = [["list", "Specimens"], ["table", "Table"], ["map", "Map"], ["areas", "Neighborhoods"], ["compare", "Compare"], ["timeline", "Timeline"], ["add", "Add"]];
   const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
 
@@ -194,19 +194,20 @@
   }
   /* One toast at a time; a second message replaces the text with a small bump. */
   let toastEl = null, toastTimer = 0;
-  function toast(msg) {
+  function toast(msg, action) {
     clearTimeout(toastTimer);
+    const body = () => [h("span", { text: msg }), action ? h("button", { type: "button", class: "toast-act", onclick: () => { action.run(); toastEl && toastEl.classList.remove("in"); }, text: action.label }) : null].filter(Boolean);
     if (toastEl && toastEl.isConnected) {
-      toastEl.textContent = msg; toastEl.classList.add("in");
+      toastEl.replaceChildren(...body()); toastEl.classList.toggle("has-act", !!action); toastEl.classList.add("in");
       anim(toastEl, [{ transform: "translate(-50%, 0) scale(.96)" }, { transform: "translate(-50%, 0) scale(1)" }], { duration: 260, easing: EASE.spring });
     } else {
-      toastEl = h("div", { class: "toast", role: "status", text: msg });
+      toastEl = h("div", { class: "toast" + (action ? " has-act" : ""), role: "status" }, ...body());
       document.body.append(toastEl);
       void toastEl.offsetWidth;
       toastEl.classList.add("in");
     }
     const t = toastEl;
-    toastTimer = setTimeout(() => { t.classList.remove("in"); setTimeout(() => { if (!t.classList.contains("in")) { t.remove(); if (toastEl === t) toastEl = null; } }, 320); }, 2400);
+    toastTimer = setTimeout(() => { t.classList.remove("in"); setTimeout(() => { if (!t.classList.contains("in")) { t.remove(); if (toastEl === t) toastEl = null; } }, 320); }, action ? 5000 : 2400);
   }
 
   /* Illustrations: window.Illus is owned by the illustration pass. Every call is defensive and memoized. */
@@ -311,6 +312,8 @@
      neighborhood; its listings sit in the nearest scored area and their location note says so). */
   const filedFrom = (b, name) => typeof b.location_note === "string" && b.location_note.includes(name + " is not a scored neighborhood");
   const inPlace = (b, place) => place.startsWith("area:") ? b.area_id === place.slice(5) : filedFrom(b, place.slice(4));
+  /* "Saved first, No last": Saved, then Tour / Applied, then not reviewed, then No; best match inside each group. */
+  const STATUS_RANK = { watch: 0, tour: 1, applied: 1, new: 2, pass: 3 };
   const statusName = k => (STATUSES.find(s => s.key === (k || "new")) || STATUSES[0]).name;
   /* Specials history (concessions research, LA): how often this building has run a special. */
   const PATTERN_WORD = { often: "Often", sometimes: "Sometimes", rarely: "Rarely", unknown: "—" };
@@ -443,6 +446,7 @@
     const key = {
       score: b => -(score(b) ?? -1), value: b => -((score(b) ?? 0) / (rentOf(b) || 9e9)), rent: b => rentOf(b) ?? 9e9, cost: b => trueCost(b) ?? 9e9,
       sqft: b => -(b.sqft ?? 0), ppsf: b => ppsf(b) ?? 9e9, reviews: b => -(repScore(b) ?? -1), name: b => b.name.toLowerCase(),
+      saved: b => (STATUS_RANK[b.my_status || "new"] ?? 2) * 1000 - (score(b) ?? -1),
     }[k] || (b => 0);
     // decorate once, so the comparator does not recompute scores
     return list.map(b => [key(b), rentOf(b) ?? 0, b]).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]).map(x => x[2]);
@@ -520,6 +524,8 @@
     { k: "cheap", t: "Under $2,100", on: f => f.maxRent <= 2100, set: (f, on) => { f.maxRent = on ? 2100 : RENT_CAP; } },
     { k: "rep", t: "Best reviewed", note: "7+", on: f => f.minRep >= 7, set: (f, on) => { f.minRep = on ? 7 : 0; } },
     { k: "new", t: "Recent finds", on: f => f.newOnly, set: (f, on) => { f.newOnly = on; } },
+    { k: "saved", t: "Saved", on: f => sameSet(f.statuses, ["watch"]), set: (f, on) => { f.statuses = on ? ["watch"] : STATUSES.map(x => x.key).filter(x => x !== "pass"); } },
+    { k: "hideno", t: "Hide No", on: f => !f.statuses.includes("pass"), set: (f, on) => { f.statuses = on ? f.statuses.filter(x => x !== "pass") : [...new Set([...f.statuses, "pass"])]; } },
   ];
   const CHECK_SVG = '<svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M2.6 6.3l2.3 2.3 4.6-5"/></svg>';
   let chipEls = null;
@@ -966,6 +972,26 @@
       "aria-label": `Open the listing for ${b.name} on ${host} (new tab)`, onclick: e => e.stopPropagation(), onkeydown: e => e.stopPropagation() },
       h("span", { text: host }), h("span", { "aria-hidden": "true", text: " ↗" })) : null;
   };
+  /* Save / No: one tap marks a listing; tapping the same button again clears it. Uses the listing status
+     (Saved = "watch", No = "pass"), so the drawer, filters and Export all see the same mark. */
+  function setMark(b, key) {
+    const prev = b.my_status || "new", next = prev === key ? "new" : key;
+    saveBuilding({ ...b, my_status: next }).then(ok => {
+      if (!ok) return;
+      const undo = { label: "Undo", run: () => { const cur = S.buildings.find(x => x.id === b.id); if (cur) saveBuilding({ ...cur, my_status: prev }); } };
+      const hidden = !S.f.statuses.includes(next);
+      toast(next === "new" ? "Mark cleared" : (next === "watch" ? "Saved" : "Marked No") + (hidden ? " · hidden by your filters" : ""), undo);
+    });
+  }
+  const markBtns = (b, cls) => {
+    const st = b.my_status || "new";
+    const btn = (key, label) => h("button", { type: "button", class: "mark mark-" + key + (st === key ? " on" : ""), "aria-pressed": st === key ? "true" : "false",
+      disabled: !S.canWrite, title: st === key ? "Clear this mark" : label === "Save" ? "Save this listing" : "Mark this listing No",
+      "aria-label": (st === key ? "Clear " : "") + (label === "Save" ? "Save" : "Mark No") + ": " + b.name,
+      onclick: e => { e.stopPropagation(); setMark(b, key); }, onkeydown: e => e.stopPropagation() },
+      h("span", { "aria-hidden": "true", text: key === "watch" ? (st === key ? "★ " : "☆ ") : "✕ " }), label === "Save" && st === key ? "Saved" : label);
+    return h("div", { class: "marks" + (cls ? " " + cls : ""), role: "group", "aria-label": "Mark " + b.name }, btn("watch", "Save"), btn("pass", "No"));
+  };
   const openBtn = (text, label) => h("button", { type: "button", class: "card-open", "aria-label": label || null, text });
 
   /* ==========================================================================
@@ -1027,7 +1053,7 @@
   }
   function specimenCard(b, i) {
     const v = verdict(b), rep = repScore(b), sc = score(b), p = ppsf(b), fails = v === "fail" ? failReasons(b) : [];
-    return h("article", { class: "specimen v-" + v, ...listingAttrs(b), style: { "--i": Math.min(i, 24) } },
+    return h("article", { class: "specimen v-" + v + " st-" + (b.my_status || "new"), ...listingAttrs(b), style: { "--i": Math.min(i, 24) } },
       h("div", { class: "specimen-frame" },
         h("header", { class: "specimen-head" },
           h("span", { class: "specimen-no" }, h("span", { class: "k", text: "No." }), h("span", { class: "specimen-no-n", text: pad2(i + 1) })),
@@ -1049,16 +1075,18 @@
         h("footer", { class: "specimen-foot" },
           h("div", { class: "match", title: "Match out of 100 against all listings, using your ranking weights. Best = 100, lowest = 0." }, jar(sc), h("span", { class: "match-k", text: "Match" }), h("b", { class: "match-v", text: fm(sc) })),
           savingsEl(b)),
-        (() => { const t = flagTags(b, true); return t.length ? h("div", { class: "tags" }, ...t) : null; })()));
+        (() => { const t = flagTags(b, true); return t.length ? h("div", { class: "tags" }, ...t) : null; })(),
+        markBtns(b)));
   }
   function rowItem(b, i) {
     const v = verdict(b), sc = score(b);
-    return h("article", { class: "rowitem v-" + v, ...listingAttrs(b) },
+    return h("article", { class: "rowitem v-" + v + " st-" + (b.my_status || "new"), ...listingAttrs(b) },
       h("span", { class: "rowitem-no", text: pad2(i + 1) }),
       h("div", { class: "rowitem-main" },
         h("h3", { class: "rowitem-name" }, openBtn(b.name), v === "all" ? h("span", { class: "tick", title: "Meets everything", text: " ●" }) : null),
         h("p", { class: "rowitem-sub" }, h("span", { text: [areaName(b), S.areaById.get(b.area_id) ? regionOf(b) : b.region].filter(Boolean).join(" · ") || "Neighborhood not set" }), listingLink(b, "inline")),
-        (() => { const t = flagTags(b, true); return t.length ? h("div", { class: "tags sm" }, ...t) : null; })()),
+        (() => { const t = flagTags(b, true); return t.length ? h("div", { class: "tags sm" }, ...t) : null; })(),
+        markBtns(b, "sm")),
       reqRow(b, "compact"),
       h("span", { class: "rowitem-rent", text: money(rentOf(b)) }),
       h("span", { class: "rowitem-num rowitem-size", text: b.sqft ? Math.round(b.sqft) + " ft²" : "—" }),
@@ -1098,7 +1126,7 @@
     { k: "typ", t: "Area 1BR", grp: "Location", num: true, v: typicalRent, cell: b => numCell(typicalRent(b), money) },
     { k: "doc", t: "Documented", grp: "Ranking", def: true, num: true, v: docPct, cell: b => h("td", { class: "num" }, h("span", { class: "t-match" }, h("span", { class: "meter xs doc-meter", "aria-hidden": "true" }, h("i", { style: { "--w": docPct(b) + "%" } })), docPct(b) + "%")) },
     { k: "landlord", t: "Landlord", grp: "Other", v: b => b.landlord || "company", cell: b => h("td", { class: "t-text", text: b.landlord === "private" ? "Private" : "Company" }) },
-    { k: "status", t: "Status", grp: "Other", def: true, v: b => b.my_status || "new", cell: b => h("td", { class: "t-text", text: statusName(b.my_status) }) },
+    { k: "status", t: "Save · No", grp: "Other", def: true, v: b => STATUS_RANK[b.my_status || "new"] ?? 2, cell: b => h("td", { class: "t-marks" }, markBtns(b, "sm"), ["tour", "applied"].includes(b.my_status) ? h("span", { class: "t-sub", text: statusName(b.my_status) }) : null) },
   ];
   const TCOL_DEFAULT = TCOLS.filter(c => c.def).map(c => c.k);
   const shownCols = () => { const on = Array.isArray(S.tcols) ? S.tcols : TCOL_DEFAULT; return TCOLS.filter(c => c.fixed || on.includes(c.k)); };
@@ -1140,7 +1168,7 @@
           const again = document.querySelector(`.th-btn[data-col="${c.k}"]`); if (again) again.focus({ preventScroll: true });
         } },
         c.t, h("span", { class: "th-arrow", "aria-hidden": "true", text: S.tsort.key === c.k ? (S.tsort.dir > 0 ? "↑" : "↓") : "↕" }))))));
-    const trs = rows.map((b, i) => h("tr", { class: "v-" + verdict(b), "data-listing": b.id, onclick: () => openBuilding(b) },
+    const trs = rows.map((b, i) => h("tr", { class: "v-" + verdict(b) + " st-" + (b.my_status || "new"), "data-listing": b.id, onclick: () => openBuilding(b) },
       h("td", { class: "num t-no", text: pad2(i + 1) }), ...COLS.map(c => c.cell(b))));
     const cap = h("caption", { class: "sr", text: `${rows.length} listings. Select a column heading to sort.` });
     const colKey = COLS.map(c => c.k).join(",");
