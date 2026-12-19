@@ -1,0 +1,352 @@
+{
+ "Avant": {
+  "address": "1360-1500 S Figueroa St (leasing at 1420 S Figueroa St), Los Angeles, CA 90015",
+  "lat": 34.038341,
+  "lng": -118.269425,
+  "matched": "1500 S FIGUEROA ST, LOS ANGELES, CA, 90015",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Glo": {
+  "address": "1050 Wilshire Blvd, Los Angeles, CA 90017",
+  "lat": 34.052067,
+  "lng": -118.262886,
+  "matched": "1050 WILSHIRE BLVD, LOS ANGELES, CA, 90017",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Jia": {
+  "address": "639 N Broadway, Los Angeles, CA 90012",
+  "lat": 34.059278,
+  "lng": -118.239918,
+  "matched": "639 N BROADWAY, LOS ANGELES, CA, 90012",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Urban Village Apartments": {
+  "address": "1081 Long Beach Blvd, Long Beach, CA 90813",
+  "lat": 33.780564,
+  "lng": -118.189437,
+  "matched": "1081 LONG BEACH BLVD, LONG BEACH, CA, 90813",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "1400 FIG Apartments": {
+  "address": "1400 S Figueroa St, Los Angeles, CA 90015",
+  "lat": 34.039265,
+  "lng": -118.268835,
+  "matched": "1400 S FIGUEROA ST, LOS ANGELES, CA, 90015",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Courtyard Apartments at La Pat Place": {
+  "address": "13872 La Pat Pl, Westminster, CA 92683",
+  "lat": 33.760808,
+  "lng": -118.01476,
+  "matched": "13872 LA PAT PL, WESTMINSTER, CA, 92683",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Wilshire Valencia": {
+  "address": "1515 Wilshire Blvd, Los Angeles, CA 90017",
+  "lat": 34.054765,
+  "lng": -118.268633,
+  "matched": "1515 WILSHIRE BLVD, LOS ANGELES, CA, 90017",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "The Paramount Platinum Triangle": {
+  "address": "1781 S Campton Ave, Anaheim, CA 92805",
+  "lat": 33.803775,
+  "lng": -117.891762,
+  "matched": "1781 S CAMPTON AVE, ANAHEIM, CA, 92805",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "One Santa Fe": {
+  "address": "300 S Santa Fe Ave, Los Angeles, CA 90013",
+  "lat": 34.043376,
+  "lng": -118.232522,
+  "matched": "300 S SANTA FE AVE, LOS ANGELES, CA, 90013",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Sofi Laguna Hills": {
+  "address": "24555 Los Alisos Blvd, Laguna Hills, CA 92653",
+  "lat": 33.605382,
+  "lng": -117.702865,
+  "matched": "24555 LOS ALISOS BLVD, LAGUNA HILLS, CA, 92653",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Rosemont Heights #204": {
+  "address": "2155 Bellevue Ave #204, Los Angeles, CA 90026",
+  "lat": 34.073513,
+  "lng": -118.267841,
+  "matched": "2155 BELLEVUE AVE, LOS ANGELES, CA, 90026",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "3430 11th Ave (front)": {
+  "address": "3430 11th Ave, Los Angeles, CA 90018",
+  "lat": 34.025158,
+  "lng": -118.329274,
+  "matched": "3430 11TH AVE, LOS ANGELES, CA, 90018",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Lyman Place 1118-A": {
+  "address": "1118 Lyman Pl, Los Angeles, CA 90029",
+  "lat": 34.091384,
+  "lng": -118.288584,
+  "matched": "1118 LYMAN PL, LOS ANGELES, CA, 90029",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "The Hamilton #304": {
+  "address": "1041 N Cummings St, Los Angeles, CA 90033",
+  "lat": 34.055689,
+  "lng": -118.207806,
+  "matched": "1041 N CUMMINGS ST, LOS ANGELES, CA, 90033",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "1809 S Manhattan Pl #6": {
+  "address": "1809 S Manhattan Pl, Los Angeles, CA 90019",
+  "lat": 34.041574,
+  "lng": -118.310199,
+  "matched": "1809 S MANHATTAN PL, LOS ANGELES, CA, 90019",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "406 S St Andrews Pl #2": {
+  "address": "406 S St Andrews Pl, Los Angeles, CA 90020",
+  "lat": 34.066981,
+  "lng": -118.311523,
+  "matched": "406 S ST ANDREWS PL, LOS ANGELES, CA, 90020",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Kingsley Diplomat #1D": {
+  "address": "730 S Kingsley Dr, Los Angeles, CA 90005",
+  "lat": 34.059067,
+  "lng": -118.303007,
+  "matched": "730 S KINGSLEY DR, LOS ANGELES, CA, 90005",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "201 S Alexandria #202": {
+  "address": "201 S Alexandria Ave, Los Angeles, CA 90004",
+  "lat": 34.071147,
+  "lng": -118.297964,
+  "matched": "201 S ALEXANDRIA AVE, LOS ANGELES, CA, 90004",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Trademark #224": {
+  "address": "437 S Hill St, Los Angeles, CA 90013",
+  "lat": 34.049568,
+  "lng": -118.251125,
+  "matched": "437 S HILL ST, LOS ANGELES, CA, 90013",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Lafayette Place #305": {
+  "address": "1625 Crenshaw Blvd, Los Angeles, CA 90019",
+  "lat": 34.044267,
+  "lng": -118.328722,
+  "matched": "1625 CRENSHAW BLVD, LOS ANGELES, CA, 90019",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "1275 S Dunsmuir #3": {
+  "address": "1275 S Dunsmuir Ave, Los Angeles, CA 90019",
+  "lat": 34.050872,
+  "lng": -118.35265,
+  "matched": "1275 S DUNSMUIR AVE, LOS ANGELES, CA, 90019",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "The Cooper Hollywood #318": {
+  "address": "6615 Franklin Ave, Los Angeles, CA 90028",
+  "lat": 34.105251,
+  "lng": -118.33379,
+  "matched": "6615 FRANKLIN AVE, LOS ANGELES, CA, 90028",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Formosa Deco #3": {
+  "address": "1623 N Formosa Ave, Los Angeles, CA 90046",
+  "lat": 34.1006,
+  "lng": -118.346835,
+  "matched": "1623 N FORMOSA AVE, LOS ANGELES, CA, 90046",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "2001 Valley St #2005A": {
+  "address": "2001 Valley St, Los Angeles, CA 90057",
+  "lat": 34.06482,
+  "lng": -118.270661,
+  "matched": "2001 VALLEY ST, LOS ANGELES, CA, 90057",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "509 S Grand View #4": {
+  "address": "509 S Grand View St, Los Angeles, CA 90057",
+  "lat": 34.061571,
+  "lng": -118.276314,
+  "matched": "509 S GRAND VIEW ST, LOS ANGELES, CA, 90057",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Kingsley Park #203": {
+  "address": "750 S Kingsley Dr, Los Angeles, CA 90005",
+  "lat": 34.058678,
+  "lng": -118.303005,
+  "matched": "750 S KINGSLEY DR, LOS ANGELES, CA, 90005",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Berendo Garden #405": {
+  "address": "928 S Berendo St, Los Angeles, CA 90006",
+  "lat": 34.054961,
+  "lng": -118.294058,
+  "matched": "928 S BERENDO ST, LOS ANGELES, CA, 90006",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "15642 Pasadena Ave #6": {
+  "address": "15642 Pasadena Ave, Tustin, CA 92780",
+  "lat": 33.736227,
+  "lng": -117.831693,
+  "matched": "15642 PASADENA AVE, TUSTIN, CA, 92780",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Casa Monterrey #107": {
+  "address": "6551 Warner Ave, Huntington Beach, CA 92647",
+  "lat": 33.715642,
+  "lng": -118.014222,
+  "matched": "6551 WARNER AVE, HUNTINGTON BEACH, CA, 92647",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "317 Linden Ave #3": {
+  "address": "317 Linden Ave, Long Beach, CA 90802",
+  "lat": 33.770895,
+  "lng": -118.186431,
+  "matched": "317 LINDEN AVE, LONG BEACH, CA, 90802",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "422 S Lake #307": {
+  "address": "422 S Lake St, Los Angeles, CA 90057",
+  "lat": 34.061713,
+  "lng": -118.274833,
+  "matched": "422 S LAKE ST, LOS ANGELES, CA, 90057",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Oasis Anaheim": {
+  "address": "3530 E La Palma Ave, Anaheim, CA 92806",
+  "lat": 33.855054,
+  "lng": -117.841578,
+  "matched": "3530 E LA PALMA AVE, ANAHEIM, CA, 92806",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Wilco": {
+  "address": "2525 Wilshire Blvd, Los Angeles, CA 90057",
+  "lat": 34.060271,
+  "lng": -118.280753,
+  "matched": "2525 WILSHIRE BLVD, LOS ANGELES, CA, 90057",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "La Pat Apartments #17": {
+  "address": "13812 La Pat Pl #17, Westminster, CA 92683",
+  "lat": 33.761585,
+  "lng": -118.014771,
+  "matched": "13812 LA PAT PL, WESTMINSTER, CA, 92683",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "745 Barris Dr #1/2": {
+  "address": "745 Barris Dr Unit 1/2, Fullerton, CA 92832",
+  "lat": 33.879519,
+  "lng": -117.939627,
+  "matched": "745 W BARRIS DR, FULLERTON, CA, 92832",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "1221 S Orange Grove Ave": {
+  "address": "1221 S Orange Grove Ave, Los Angeles, CA 90019",
+  "lat": 34.054099,
+  "lng": -118.364534,
+  "matched": "1221 S ORANGE GROVE AVE, LOS ANGELES, CA, 90019",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "1645 N Vista St": {
+  "address": "1645 N Vista St, Los Angeles, CA 90046",
+  "lat": 34.100835,
+  "lng": -118.351943,
+  "matched": "1645 N VISTA ST, LOS ANGELES, CA, 90046",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "4302 Garthwaite #4306": {
+  "address": "4302 Garthwaite Ave #4306, Los Angeles, CA 90008",
+  "lat": 34.005509,
+  "lng": -118.327864,
+  "matched": "4302 GARTHWAITE AVE, LOS ANGELES, CA, 90008",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "222 N Manhattan Pl #203": {
+  "address": "222 N Manhattan Pl #203, Los Angeles, CA 90004",
+  "lat": 34.075024,
+  "lng": -118.310197,
+  "matched": "222 N MANHATTAN PL, LOS ANGELES, CA, 90004",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Jasmine Collection #17": {
+  "address": "3761 Jasmine Ave #17, Los Angeles, CA 90034",
+  "lat": 34.022556,
+  "lng": -118.402617,
+  "matched": "3761 JASMINE AVE, LOS ANGELES, CA, 90034",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Franklin Plaza": {
+  "address": "7230 Franklin Ave, Los Angeles, CA 90046",
+  "lat": 34.103369,
+  "lng": -118.347223,
+  "matched": "7230 FRANKLIN AVE, LOS ANGELES, CA, 90046",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "Clover at Carlton #25": {
+  "address": "5643 Carlton Way, Los Angeles, CA 90028",
+  "lat": 34.100556,
+  "lng": -118.312396,
+  "matched": "5643 CARLTON WAY, LOS ANGELES, CA, 90028",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "2927½ 8th Ave (rear)": {
+  "address": "2927 1/2 8th Ave, Los Angeles, CA 90018",
+  "lat": 34.028391,
+  "lng": -118.326031,
+  "matched": "2927 1/2 8TH AVE, LOS ANGELES, CA, 90018",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "314 W 5th St #325": {
+  "address": "314 W 5th St #325, Los Angeles, CA 90013",
+  "lat": 34.048214,
+  "lng": -118.251022,
+  "matched": "314 W 5TH ST, LOS ANGELES, CA, 90013",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "1111 Orizaba Ave #A": {
+  "address": "1111 Orizaba Ave Unit A, Long Beach, CA 90804",
+  "lat": 33.780921,
+  "lng": -118.156821,
+  "matched": "1111 ORIZABA AVE, LONG BEACH, CA, 90804",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "1005 E 2nd St (upper)": {
+  "address": "1005 E 2nd St, Long Beach, CA 90802",
+  "lat": 33.768345,
+  "lng": -118.18037,
+  "matched": "1005 E 2ND ST, LONG BEACH, CA, 90802",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "620 Linden Ave": {
+  "address": "620 Linden Ave, Long Beach, CA 90802",
+  "lat": 33.774538,
+  "lng": -118.186287,
+  "matched": "620 LINDEN AVE, LONG BEACH, CA, 90802",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "1028 E 3rd St #5": {
+  "address": "1028 E 3rd St #5, Long Beach, CA 90802",
+  "lat": 33.770485,
+  "lng": -118.179563,
+  "matched": "1028 E 3RD ST, LONG BEACH, CA, 90802",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "818 W 20th St": {
+  "address": "818 W 20th St, San Pedro, CA 90731",
+  "lat": 33.72614,
+  "lng": -118.29504,
+  "matched": "818 W 20TH ST, SAN PEDRO, CA, 90731",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ },
+ "7221 Earldom Ave (lower unit)": {
+  "address": "7221 Earldom Ave, Los Angeles, CA 90293",
+  "lat": 33.956176,
+  "lng": -118.444239,
+  "matched": "7221 EARLDOM AVE, PLAYA DEL REY, CA, 90293",
+  "source": "US Census Geocoder (Public_AR_Current), 2026-12-18"
+ }
+}

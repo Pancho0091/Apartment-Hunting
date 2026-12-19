@@ -10,6 +10,7 @@ cause, fix, lesson, and a check that would catch it next time. Dated entries are
 | C-1 | Every `read_text` / `write_text` / `open` in `scripts/` names `encoding="utf-8"` (writes also `newline="\n"`). Grep: `grep -n 'read_text()\|write_text(' scripts/*.py` must show no call without `encoding=`. | Habit |
 | C-2 | After any script change, rebuild with unchanged inputs: `git diff --ignore-cr-at-eol --stat -- data Apartment-Search-2027.html` must be empty except for the build date. | Habit |
 | C-3 | No `strftime` codes that only work on Linux/macOS (`%-d`, `%-m`). | Habit |
+| C-4 | Ad-hoc Python on Windows runs as `python -I -X utf8`, never relying on `PYTHONIOENCODING` with `-I`. | Habit |
 
 Nothing is enforced in code yet.
 
@@ -26,3 +27,12 @@ Nothing is enforced in code yet.
   committed `data/` and HTML exactly (no diff beyond line endings).
 - **Lesson:** scripts here run on more than one OS; never rely on platform defaults for text encoding or dates.
 - **Check:** C-1, C-2, C-3.
+
+### E-2 · 2026-12-18 · Console output garbled, then a crash, in ad-hoc Python checks (caught by Claude Code)
+- **What happened:** inspection one-liners printed `�` for accented and dash characters, and one crashed with
+  `UnicodeEncodeError: 'charmap' codec can't encode character`.
+- **Root cause:** `PYTHONIOENCODING=utf-8` was set, but `python -I` (isolated mode, used on purpose here) ignores
+  every `PYTHON*` environment variable, so stdout stayed cp1252.
+- **Fix:** run ad-hoc scripts as `python -I -X utf8`; `-X` options still apply in isolated mode.
+- **Lesson:** isolated mode drops env-var configuration; pass interpreter options as `-X` flags instead.
+- **Check:** C-4.

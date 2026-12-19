@@ -204,6 +204,25 @@ def addr_key(addr):
     return (m.group(1), m.group(2).lower()) if m else None
 
 
+def apply_geocodes(buildings, path):
+    """Move listings to their geocoded street address (keyed by listing name). Keeps the
+    'X is not a scored neighborhood' sentence, which the app uses to file listings under DTLA sub-districts."""
+    if not path.exists():
+        return
+    geo = json.loads(path.read_text(encoding="utf-8"))
+    moved = 0
+    for b in buildings:
+        g = geo.get(b["name"])
+        if not g or g.get("lat") is None:
+            continue
+        b["lat"], b["lng"] = g["lat"], g["lng"]
+        keep = re.search(r"[^.]*is not a scored neighborhood[^.]*\.", b.get("location_note") or "")
+        b["location_note"] = ("Placed at its street address (US Census geocoder, Dec 18 2026)."
+                              + (" " + keep.group(0).strip() if keep else ""))
+        moved += 1
+    print(f"Geocoded: {moved} listings placed at their street address")
+
+
 def apply_december(buildings, areas):
     """Merge the Dec 2026 sweeps: update matching listings, add new ones, flag ruled-out buildings."""
     d = RESEARCH / DEC_DIR
@@ -485,6 +504,7 @@ def main():
                 b["checked_on"] = u.get("source", b["checked_on"])
 
     apply_december(buildings, areas)
+    apply_geocodes(buildings, RESEARCH / DEC_DIR / "geocoded.json")
     add_freeway_distance(buildings, areas)
 
     (ROOT / "data/buildings.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
