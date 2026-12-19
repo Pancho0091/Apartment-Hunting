@@ -31,5 +31,36 @@
   "area_id": "historic-filipinotown-westlake",
   "location_note": "Placed at 150 S Occidental Blvd next door (the Census geocoder has no 154 S Occidental; it offered 154 N Occidental, which is wrong). The listing calls this Koreatown; it is filed under the nearest scored neighborhood.",
   "source_site": "Facebook Marketplace"
+ },
+ {
+  "name": "5731 Lexington Ave #30",
+  "address": "5731 Lexington Ave Unit 30, Los Angeles, CA 90038",
+  "area": "Hollywood",
+  "still_listed": "yes",
+  "base_rent": null,
+  "effective_rent": 2099,
+  "special": null,
+  "sqft": 800,
+  "parking_per_month": null,
+  "pet_rent": null,
+  "cats": "unclear",
+  "cat_policy": "Listing says \"Pets Allowed\" and \"This building is pet-friendly\"; cats are not named and pet rent/deposit are not shown in the screenshots",
+  "washer_dryer": "yes",
+  "bedroom": "unclear",
+  "parking": "yes",
+  "restricted": "unclear",
+  "available": "Available now",
+  "listing_url": null,
+  "sources": [
+   "Apartments.com listing for 5731 Lexington Ave Unit 30 (screenshots supplied by the owner, 2026-12-18)"
+  ],
+  "evidence": "Apartments.com: $2,099 total monthly price (rent plus required monthly fees; excludes optional and usage-based fees), 1 bed / 1 bath, 800 sq ft (\"square footage is approximate\"; photos are virtually staged), 12-month lease, $2,099 deposit, available now. Brand-new unit with in-unit laundry, dishwasher, private patio, elevator, and parking in a gated driveway (cost not stated). Pets allowed.",
+  "verdict": "from listing",
+  "verdict_reason": "Added from a listing the owner found; not re-checked by a second pass. Ask: are cats allowed and what are the pet rent and deposit; is parking included or extra; the real square footage (listed as approximate); whether the bedroom is fully walled with a door.",
+  "verify_sources": [],
+  "lat": 34.092832,
+  "lng": -118.314254,
+  "area_id": "hollywood",
+  "source_site": "Apartments.com"
  }
 ]

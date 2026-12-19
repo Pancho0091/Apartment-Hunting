@@ -46173,5 +46173,84 @@
   "checked_on": "2026-12-18",
   "freeway_band": "under 1 mi",
   "area_walk_score": 88
+ },
+ {
+  "id": "5731-lexington-ave-30",
+  "name": "5731 Lexington Ave #30",
+  "address": "5731 Lexington Ave Unit 30, Los Angeles, CA 90038",
+  "area_id": "hollywood",
+  "region": "Los Angeles",
+  "lat": 34.092832,
+  "lng": -118.314254,
+  "location_note": "Placed at its street address (US Census geocoder, Dec 18 2026); filed under the nearest scored neighborhood.",
+  "sqft": 800,
+  "base_rent": null,
+  "effective_rent": 2099,
+  "special": null,
+  "parking_fee": null,
+  "year_built": null,
+  "req": {
+   "cats": "unclear",
+   "wd": "yes",
+   "bedroom": "unclear",
+   "parking": "yes"
+  },
+  "packages_detail": null,
+  "ac_evidence": null,
+  "red_flags": "",
+  "internet": null,
+  "notes": "",
+  "listing_url": null,
+  "sources": [
+   "Apartments.com listing for 5731 Lexington Ave Unit 30 (screenshots supplied by the owner, 2026-12-18)"
+  ],
+  "reviews": {
+   "reputation_score": null,
+   "confidence": "low",
+   "complaints": [],
+   "praise": [],
+   "dealbreakers": "",
+   "recent_trend": "unknown",
+   "management": {
+    "score": null,
+    "summary": ""
+   }
+  },
+  "source": "claude",
+  "landlord": "company",
+  "my_status": "new",
+  "my_note": "",
+  "detail": {},
+  "detail_sources": [],
+  "required_fees_total": null,
+  "batch": "owner-add",
+  "dec": {
+   "tier": "Added by you (Apartments.com)",
+   "cat_policy": "Listing says \"Pets Allowed\" and \"This building is pet-friendly\"; cats are not named and pet rent/deposit are not shown in the screenshots",
+   "available": "Available now",
+   "why": "Apartments.com: $2,099 total monthly price (rent plus required monthly fees; excludes optional and usage-based fees), 1 bed / 1 bath, 800 sq ft (\"square footage is approximate\"; photos are virtually staged), 12-month lease, $2,099 deposit, available now. Brand-new unit with in-unit laundry, dishwasher, private patio, elevator, and parking in a gated driveway (cost not stated). Pets allowed.",
+   "check_notes": "Added from a listing the owner found; not re-checked by a second pass. Ask: are cats allowed and what are the pet rent and deposit; is parking included or extra; the real square footage (listed as approximate); whether the bedroom is fully walled with a door.",
+   "est_monthly_cost": null,
+   "cost_includes_parking": false,
+   "to_confirm": null,
+   "reviews": null,
+   "legal": null,
+   "crime": null,
+   "pet_rent": null
+  },
+  "recheck": {
+   "still_listed": "yes",
+   "verdict": "from listing",
+   "verdict_reason": "Added from a listing the owner found; not re-checked by a second pass. Ask: are cats allowed and what are the pet rent and deposit; is parking included or extra; the real square footage (listed as approximate); whether the bedroom is fully walled with a door.",
+   "evidence": "Apartments.com: $2,099 total monthly price (rent plus required monthly fees; excludes optional and usage-based fees), 1 bed / 1 bath, 800 sq ft (\"square footage is approximate\"; photos are virtually staged), 12-month lease, $2,099 deposit, available now. Brand-new unit with in-unit laundry, dishwasher, private patio, elevator, and parking in a gated driveway (cost not stated). Pets allowed.",
+   "cat_policy": "Listing says \"Pets Allowed\" and \"This building is pet-friendly\"; cats are not named and pet rent/deposit are not shown in the screenshots",
+   "pet_rent": null,
+   "available": "Available now",
+   "restricted": "unclear",
+   "on": "2026-12-18"
+  },
+  "checked_on": "2026-12-18",
+  "freeway_band": "under 1 mi",
+  "area_walk_score": 95
  }
 ]
