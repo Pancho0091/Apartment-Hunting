@@ -10,6 +10,7 @@ cause, fix, lesson, and a check that would catch it next time. Dated entries are
 | C-1 | Every `read_text` / `write_text` / `open` in `scripts/` names `encoding="utf-8"` (writes also `newline="\n"`). Grep: `grep -n 'read_text()\|write_text(' scripts/*.py` must show no call without `encoding=`. | Habit |
 | C-2 | After any script change, rebuild with unchanged inputs: `git diff --ignore-cr-at-eol --stat -- data Apartment-Search-2027.html` must be empty except for the build date. | Habit |
 | C-3 | No `strftime` codes that only work on Linux/macOS (`%-d`, `%-m`). | Habit |
+| C-5 | Before a merge step writes to an existing field, count its value types across all of `data/buildings.json` (e.g. `Counter(type(b.get(k)).__name__ for b in buildings)`). | Habit |
 | C-4 | Ad-hoc Python on Windows runs as `python -I -X utf8`, never relying on `PYTHONIOENCODING` with `-I`. | Habit |
 
 Nothing is enforced in code yet.
@@ -36,3 +37,12 @@ Nothing is enforced in code yet.
 - **Fix:** run ad-hoc scripts as `python -I -X utf8`; `-X` options still apply in isolated mode.
 - **Lesson:** isolated mode drops env-var configuration; pass interpreter options as `-X` flags instead.
 - **Check:** C-4.
+
+### E-3 · 2026-12-18 · `apply_refresh` crashed on list-shaped `red_flags` (caught by Claude Code on the first build)
+- **What happened:** the first build with the Dec 18 refresh stopped with `TypeError: can only concatenate str (not
+  "list") to str` while prepending red-team warnings.
+- **Root cause:** I assumed `red_flags` is always a string. Older research rounds stored some as lists.
+- **Fix:** list values are joined with "; " before the warning is prepended; the field is a string afterwards.
+- **Lesson:** fields in `buildings.json` come from several research rounds with different shapes; check the shapes
+  in the data before writing to a field, not the shape of one sample record.
+- **Check:** C-5.

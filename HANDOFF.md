@@ -29,8 +29,11 @@ La Pat Apartments #17 (Westminster). Rosemont and Lyman are managed by North Oak
 
 ## Open items
 - ~~Merge PR #6.~~ Done (main b44cd38). 2026-12-18: build scripts fixed for Windows (E-1 in `docs/ERROR_LOG.md`).
-- Most listings have "enclosed bedroom" unconfirmed; new Dec listings sit at their neighborhood's center on the map.
-- Not yet covered: Reddit, Facebook Marketplace, HotPads/Trulia/Realtor.com (blocked to automated reads) —
-  needs a browser pass.
+- Most listings have "enclosed bedroom" unconfirmed. (Dec 18: December listings now sit at their street address.)
+- Dec 18 re-check done (README → `data/research/refresh-2026-12-18/`): 211 listings re-checked, two passes + red team,
+  17 ruled out, 25 warnings, 20 new finds (HotPads, Trulia, Realtor.com). Reddit was blocked in the browser.
+  Still open from the red team: no BBB / LAHD / LADBS check on the survivors; enclosed bedroom, cat limits
+  (one-cat caps), parking and pet rent are unread for most near-budget units; special lease lengths unchecked.
+- The built file is ~2.57 MB, over the 2.4 MB budget in UI_PASS_5 (the re-check text added ~180 KB).
 - Offered but not done: notice letter to The Jayne and leasing-office inquiry emails as Gmail drafts.
 - The repo is public: keep income and other personal details out of committed files.

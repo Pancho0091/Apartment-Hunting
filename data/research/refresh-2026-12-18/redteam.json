@@ -1,0 +1,394 @@
+{
+ "flags": [
+  {
+   "name": "3810 Wilshire Blvd #1811",
+   "severity": "kill",
+   "issue": "Likely scam. A $1,600 'utilities included' rental posted through TurboTenant, while Compass shows the same unit as an active SALE listing at $535,000. Other units in the building rent at $2,029–$3,800. Do not pay or apply.",
+   "sources": [
+    "https://www.westsiderentals.com/los-angeles-ca/3810-wilshire-blvd-unit-1811-17j2by7",
+    "https://compass.com/building/the-mercury-los-angeles-ca/842632242522283845"
+   ],
+   "targets": [
+    "3810 Wilshire Blvd #1811"
+   ]
+  },
+  {
+   "name": "Olympic by Windsor (unit 436)",
+   "severity": "kill",
+   "issue": "Over budget once pet rent and parking are added. RentCafe (read 2026-12-18) shows unit 436 at $2,089+ (729 sq ft, available Jan 20), no special and no posted parking price. Zillow shows about $10/mo in fees. Search snippets of Windsor's own floor-plan page say parking starts at $150/mo, and HotPads/Westside say $75/mo per pet. $2,089 + $10 + $75 + $150 = about $2,324. The pass-2 'about $2,289 before pet rent' figure left out the cat. The Windsor page itself returned 403, so the fee figures come from snippets: confirm them, but as it stands this fails.",
+   "sources": [
+    "https://www.rentcafe.com/apartments/ca/los-angeles/olympic-by-windsor/default.aspx",
+    "https://windsorcommunities.com/properties/olympic-by-windsor/floorplans",
+    "https://hotpads.com/olympic-by-windsor-los-angeles-ca-90015-wdk6es/pad"
+   ],
+   "targets": [
+    "Olympic by Windsor"
+   ]
+  },
+  {
+   "name": "1000 Grand by Windsor",
+   "severity": "kill",
+   "issue": "Over budget all-in. Zillow shows base $2,172 + $10 fee. Windsor's pet policy (per search snippets) is $75/mo per pet, and its floor-plan page says parking starts at $150 (one version says $190). $2,182 + $75 + $150 = about $2,407 with no confirmed special. The old 3-months-free is unverified and the free-parking promo ended Aug 30.",
+   "sources": [
+    "https://windsorcommunities.com/properties/1000-grand-by-windsor/floorplans",
+    "https://www.windsorcommunities.com/properties/1000-grand-by-windsor",
+    "https://www.zillow.com/homedetails/1000-S-Grand-Ave-APT-417-Los-Angeles-CA-90015/2093922586_zpid"
+   ],
+   "targets": [
+    "1000 Grand by Windsor"
+   ]
+  },
+  {
+   "name": "The Cooper Hollywood #318",
+   "severity": "kill",
+   "issue": "Fails the budget even with the special. $2,295 less 2 weeks free over 12 months = about $2,253, plus $50/mo cat rent (Showmojo) = about $2,303, before any parking charge. The special has not been reconfirmed either.",
+   "sources": [
+    "https://showmojo.com/l/3f59bef03e/6615-franklin-ave-121-los-angeles-ca-90028",
+    "https://www.zillow.com/homedetails/6615-Franklin-Ave-APT-318-Los-Angeles-CA-90028/457312653_zpid"
+   ],
+   "targets": [
+    "The Cooper Hollywood #318"
+   ]
+  },
+  {
+   "name": "Lafayette Place #305",
+   "severity": "kill",
+   "issue": "Over budget. $2,295 + $100 parking = $2,395. Even with the unverified 2-weeks-free special it is about $2,345 before pet rent.",
+   "sources": [
+    "https://www.zillow.com/homedetails/1625-Crenshaw-Blvd-APT-305-Los-Angeles-CA-90019/2100357706_zpid"
+   ],
+   "targets": [
+    "Lafayette Place #305"
+   ]
+  },
+  {
+   "name": "Hana (801 S Berendo #405)",
+   "severity": "kill",
+   "issue": "Over budget all-in. Zillow shows $2,296. ApartmentFinder gives cats at $35/mo, and parking was held at $75. $2,296 + $35 + $75 = about $2,406, even if $2,296 is already net of a concession.",
+   "sources": [
+    "https://www.zillow.com/homedetails/801-S-Berendo-St-405-Los-Angeles-CA-90005/2062603212_zpid",
+    "https://apartmentfinder.com/California/Los-Angeles-Apartments/The-Hana-Apartments-qr0lg2z"
+   ],
+   "targets": [
+    "Hana"
+   ]
+  },
+  {
+   "name": "Urban Village Apartments",
+   "severity": "kill",
+   "issue": "The 712 sq ft unit is over budget. $2,285 + $5 required fee + $50 parking = $2,340 before pet rent. The $2,217 low end on Zillow may be the 669 sq ft unit, which is under 700.",
+   "sources": [
+    "https://www.zillow.com/homedetails/1081-Long-Beach-Blvd-APT-202-Long-Beach-CA-90813/2057161394_zpid"
+   ],
+   "targets": [
+    "Urban Village Apartments"
+   ]
+  },
+  {
+   "name": "Sawyer",
+   "severity": "kill",
+   "issue": "Over budget, and the special needs an 18-month lease. Zillow now shows only 724 sq ft 1BRs at $2,371+ plus $38 fees, so the 793 sq ft / $2,097 unit is gone. Even with 6 weeks free on 18 months it comes to about $2,371 with cat rent and parking. HotPads also cites mold and noise complaints in 2024 reviews.",
+   "sources": [
+    "https://www.zillow.com/homedetails/411-S-Normandie-Ave-APT-623-Los-Angeles-CA-90020/465065850_zpid"
+   ],
+   "targets": [
+    "Sawyer"
+   ]
+  },
+  {
+   "name": "Arden",
+   "severity": "kill",
+   "issue": "Unit 214 at $2,298 is no longer on Zillow. The cheapest 1BR is $2,425 + $38 fees, which comes to about $2,396 even with the 18-month special.",
+   "sources": [
+    "https://www.zillow.com/homedetails/3921-Wilshire-Blvd-APT-312-Los-Angeles-CA-90005/347833723_zpid"
+   ],
+   "targets": [
+    "Arden"
+   ]
+  },
+  {
+   "name": "Hummingbird LA",
+   "severity": "kill",
+   "issue": "Units 211 and 203 are gone. The only 1BR left (Penthouse 11) is $2,350, over budget before any cat fee, and the special was not seen.",
+   "sources": [
+    "https://www.zillow.com/homedetails/139-S-Occidental-Blvd-PENTHOUSE-11-Los-Angeles-CA-90057/453620218_zpid"
+   ],
+   "targets": [
+    "Hummingbird (The Hummingbird LA)"
+   ]
+  },
+  {
+   "name": "Eighth & Grand",
+   "severity": "kill",
+   "issue": "The 701 sq ft plan is a Junior 1BR ('Jr 1H'), not an enclosed bedroom. The true 1BRs start at $3,060.",
+   "sources": [
+    "https://www.rentcafe.com/apartments/ca/los-angeles/8th-and-grand/default.aspx"
+   ],
+   "targets": [
+    "Eighth & Grand"
+   ]
+  },
+  {
+   "name": "The Brockman Lofts",
+   "severity": "kill",
+   "issue": "Every plan is a studio loft. There is no enclosed bedroom.",
+   "sources": [
+    "https://www.rentcafe.com/apartments/ca/los-angeles/the-brockman-lofts/default.aspx"
+   ],
+   "targets": [
+    "The Brockman Lofts"
+   ]
+  },
+  {
+   "name": "Avant (Essex)",
+   "severity": "warn",
+   "issue": "Closest to qualifying: $2,007 + $50 cat rent + $150 assigned garage = about $2,207, plus renter's insurance. Essex's leasing page (read 2026-12-18) confirms cats at $50/mo, a $500 deposit, 2 pets and spay/neuter, but it does not list recurring mandatory fees: it points to a separate CA 'Pricing & Fees' PDF. Get that PDF. Also confirm the $2,007 unit is 700+ sq ft (the range is 694–737) and that it has in-unit W/D: Avant did not appear in the Zillow cats + in-unit laundry search, and Zillow says W/D is in 'some or all' units. Income requirement is 2.4x rent (screening, not a restriction).",
+   "sources": [
+    "https://www.essexapartmenthomes.com/apartments/los-angeles/avant/leasing-info",
+    "https://www.zillow.com/homedetails/1420-S-Figueroa-St-B709-Los-Angeles-CA-90015/2069472368_zpid"
+   ],
+   "targets": [
+    "Avant"
+   ]
+  },
+  {
+   "name": "Wilshire Valencia (unit 207)",
+   "severity": "warn",
+   "issue": "Strong on price: $2,098 x 10/12 is about $1,748, plus $50 cat rent, about $30 in fees and parking. But RentCafe (read 2026-12-18) says the '2 Months Free' has 'Restrictions and Terms Apply… Offers vary by floor plan' with no lease length. It also shows an 'Income restricted' label near the studio plans, and press reports say 18 of the building's units are reserved for low-income households. Confirm unit 207 is market-rate and confirm the special's lease term before applying. Cats are capped at 50 lb each and 2 max, which should not matter for a cat. Parking price is unposted.",
+   "sources": [
+    "https://www.rentcafe.com/apartments/ca/los-angeles/wilshire-valencia0/default.aspx",
+    "https://la.urbanize.city/node/247"
+   ],
+   "targets": [
+    "Wilshire Valencia"
+   ]
+  },
+  {
+   "name": "Jia (Equity)",
+   "severity": "warn",
+   "issue": "Equity's page (read 2026-12-18) shows a 700 sq ft 1BR at $2,222 with no 1BR special and in-home W/D, but no cat terms and no parking price. Aggregators put cat rent at $45/mo, which makes $2,267, so any parking charge over about $33/mo breaks the budget. DTLA/Chinatown garage parking is rarely that cheap. Get the parking price first.",
+   "sources": [
+    "https://www.equityapartments.com/los-angeles/chinatown/jia-apartments",
+    "https://hotpads.com/jia-los-angeles-ca-90012-249n450/pad"
+   ],
+   "targets": [
+    "Jia"
+   ]
+  },
+  {
+   "name": "Glo (Equity)",
+   "severity": "warn",
+   "issue": "$2,181 + $45 cat rent (aggregators) = $2,226, so parking must be about $74 or less. No source gives a parking price, and the Redfin special expired Oct 24.",
+   "sources": [
+    "https://hotpads.com/glo-los-angeles-ca-90017-skfrds/pad",
+    "https://www.redfin.com/CA/Los-Angeles/Glo/apartment/143740438"
+   ],
+   "targets": [
+    "Glo"
+   ]
+  },
+  {
+   "name": "Rosemont Heights #204",
+   "severity": "warn",
+   "issue": "Square footage conflict. Zillow says 700 sq ft, but Apartments.com and ApartmentIQ snippets describe the building's 1BR plan as 575 sq ft (asking $2,195), and ApartmentIQ does not list unit 204. Confirm the actual sq ft and that the bedroom has a door. Pet terms and parking cost are unknown.",
+   "sources": [
+    "https://www.apartments.com/rosemont-heights-apartments-los-angeles-ca/kr0q3n9",
+    "https://edge.apartmentiq.io/los-angeles-ca/rosemont-heights",
+    "https://www.zillow.com/homedetails/2155-Bellevue-Ave-APT-204-Los-Angeles-CA-90026/2083339570_zpid/"
+   ],
+   "targets": [
+    "Rosemont Heights #204"
+   ]
+  },
+  {
+   "name": "Berendo Apartments #122",
+   "severity": "warn",
+   "issue": "One cat only (HotPads: 'Cats allowed, up to 1') and $100/mo pet rent. $2,145 + $100 = $2,245, so parking must be $55 or less. Zillow also gives 700 sq ft, not 725.",
+   "sources": [
+    "https://hotpads.com/berendo-apartments-los-angeles-ca-90020-skfv1k/pad",
+    "https://www.zillow.com/homedetails/400-S-Berendo-St-APT-122-Los-Angeles-CA-90020/449920572_zpid"
+   ],
+   "targets": [
+    "Berendo Apartments"
+   ]
+  },
+  {
+   "name": "Westminster Square #214",
+   "severity": "warn",
+   "issue": "Cats are capped at one ('up to 1'). Parking and pet fees are unknown.",
+   "sources": [
+    "https://hotpads.com/westminster-square-los-angeles-ca-90020-skf9gn/pad"
+   ],
+   "targets": [
+    "Westminster Square"
+   ]
+  },
+  {
+   "name": "The Mint #61",
+   "severity": "warn",
+   "issue": "Cats are capped at one. The 8-weeks-free special needs a 14-month lease and is for select units only. It is a converted 1920s building, so the enclosed bedroom is unconfirmed. Parking fee unknown.",
+   "sources": [
+    "https://hotpads.com/the-mint-los-angeles-ca-90017-tuydym/pad"
+   ],
+   "targets": [
+    "The Mint"
+   ]
+  },
+  {
+   "name": "Franklin Tower #101",
+   "severity": "warn",
+   "issue": "The $2,195 net needs a 14-month lease (5 weeks free from month 2). Gross is $2,395–2,595, which is over budget if you will not sign 14 months. Cats are 'small pets'; terms and parking fee are unknown.",
+   "sources": [
+    "https://hotpads.com/franklin-tower-los-angeles-ca-90028-249xn2p/pad"
+   ],
+   "targets": [
+    "Franklin Tower"
+   ]
+  },
+  {
+   "name": "4302 Garthwaite #4306",
+   "severity": "warn",
+   "issue": "The $2,104 price is after 5 weeks free on a 14-month lease. The base is $2,295, and W/D is still unclear.",
+   "sources": [
+    "https://www.zillow.com/homedetails/4302-Garthwaite-Ave-4306-Los-Angeles-CA-90008/466187256_zpid/"
+   ],
+   "targets": [
+    "4302 Garthwaite #4306"
+   ]
+  },
+  {
+   "name": "Franklin Plaza",
+   "severity": "warn",
+   "issue": "The special needs a 13-month lease. Pets are limited to 1 per unit and 25 lb. RentCafe currently shows only studio plans and no 1BR.",
+   "sources": [
+    "https://www.rentcafe.com/apartments/ca/los-angeles/franklin-plaza/default.aspx"
+   ],
+   "targets": [
+    "Franklin Plaza"
+   ]
+  },
+  {
+   "name": "One Santa Fe",
+   "severity": "warn",
+   "issue": "RentCafe says some units may be income restricted and that in-home W/D is in 'select apartments'. $2,215 + $44 fees + $50 cat rent = $2,309 before parking, so it only works if the 'up to' 1 month free + $1,000 actually applies to the unit.",
+   "sources": [
+    "https://www.rentcafe.com/apartments/ca/los-angeles/one-santa-fe-residential/default.aspx",
+    "https://www.zillow.com/homedetails/300-S-Santa-Fe-Ave-1-3-448-Los-Angeles-CA-90013/402097268_zpid"
+   ],
+   "targets": [
+    "One Santa Fe"
+   ]
+  },
+  {
+   "name": "1028 E 3rd St #5",
+   "severity": "warn",
+   "issue": "PadMapper says the washer/dryer is 'available to rent', so it is not included. It is also absent from the Zillow in-unit laundry search. $2,200 + $40 fee + W/D rental + garage is likely over budget.",
+   "sources": [
+    "https://www.padmapper.com/rentals/28129211p/1-bedroom-1-bath-apartment-at-1028-east-3rd-street-long-beach-ca-90802",
+    "https://www.zillow.com/homedetails/1028-E-3rd-St-5-Long-Beach-CA-90802/2062158656_zpid"
+   ],
+   "targets": [
+    "1028 E 3rd St #5"
+   ]
+  },
+  {
+   "name": "1221 Orange Grove Ave",
+   "severity": "warn",
+   "issue": "Zillow places it at 90046 next to West Hollywood, so it may be in the City of West Hollywood rather than LA proper. Confirm the city. Parking is unknown.",
+   "sources": [
+    "https://www.zillow.com/homedetails/1221-Orange-Grove-Ave-Los-Angeles-CA-90046/466624398_zpid"
+   ],
+   "targets": [
+    "1221 S Orange Grove Ave"
+   ]
+  },
+  {
+   "name": "Kingsley Park #203 / 201 S Alexandria #202 / 2827 S La Brea #8 / 317 Linden #3",
+   "severity": "warn",
+   "issue": "Each is at $2,290–2,295 base. Any cat rent or parking fee over $5–10 breaks the $2,300 cap. Ask for pet rent and parking before applying.",
+   "sources": [
+    "https://www.zillow.com/homedetails/750-S-Kingsley-Dr-203-Los-Angeles-CA-90005/448999973_zpid/",
+    "https://www.zillow.com/homedetails/201-S-Alexandria-Ave-APT-202-Los-Angeles-CA-90004/2061050226_zpid/",
+    "https://www.zillow.com/homedetails/2827-S-La-Brea-Ave-APT-8-Los-Angeles-CA-90016/2087985589_zpid",
+    "https://www.zillow.com/homedetails/317-Linden-Ave-APT-3-Long-Beach-CA-90802/2094540631_zpid/"
+   ],
+   "targets": [
+    "Kingsley Park #203",
+    "201 S Alexandria #202",
+    "2827 S La Brea Ave #8",
+    "317 Linden Ave #3"
+   ]
+  },
+  {
+   "name": "Trademark #224 / Clover at Carlton #25",
+   "severity": "warn",
+   "issue": "Base plus fees is already over $2,300 (Trademark $2,331; Clover $2,305). They only qualify if an unverified special applies to the unit and lease term.",
+   "sources": [
+    "https://www.zillow.com/homedetails/437-S-Hill-St-APT-224-Los-Angeles-CA-90013/2081678471_zpid",
+    "https://www.zillow.com/homedetails/5643-Carlton-Way-DD9994894-Los-Angeles-CA-90028/466740216_zpid"
+   ],
+   "targets": [
+    "Trademark #224",
+    "Clover at Carlton #25"
+   ]
+  },
+  {
+   "name": "509 S Grand View #4",
+   "severity": "warn",
+   "issue": "$1,695 for an 800 sq ft 1BR with in-unit W/D is well below nearby listings: studios on the same block run $1,299–1,495. The Zillow building page shows no price or unit. It is plausible but unusual: verify the manager, see the unit in person, and pay nothing up front. Parking is unconfirmed.",
+   "sources": [
+    "https://www.zillow.com/b/509-s-grand-view-st-los-angeles-ca-9TznNk",
+    "https://www.zillow.com/homedetails/509-S-Grand-View-St-4-Los-Angeles-CA-90057/2076805758_zpid/"
+   ],
+   "targets": [
+    "509 S Grand View #4"
+   ]
+  },
+  {
+   "name": "4024 Ursula Ave",
+   "severity": "warn",
+   "issue": "The listing says 'Washer/dryer in select units' and 'Laundry on-site', and some units are 664 sq ft. Confirm the specific unit has both in-unit W/D and 700+ sq ft. The low prices and $99 deposit call for in-person verification before any payment.",
+   "sources": [
+    "https://hotpads.com/4024-ursula-ave-los-angeles-ca-90008-25b4r20/pad"
+   ],
+   "targets": [
+    "4024 Ursula Ave"
+   ]
+  },
+  {
+   "name": "1645 N Vista St APT 2",
+   "severity": "warn",
+   "issue": "It does not appear in the Zillow cats + in-unit laundry search, so in-unit W/D may fail.",
+   "sources": [
+    "https://www.zillow.com/homedetails/1645-N-Vista-St-APT-2-Los-Angeles-CA-90046/2102655709_zpid"
+   ],
+   "targets": [
+    "1645 N Vista St"
+   ]
+  },
+  {
+   "name": "Promenade Towers",
+   "severity": "warn",
+   "issue": "Absent from the cats + in-unit laundry search, and the building site does not mention in-unit laundry. Cat rent is $65–90/mo per pet.",
+   "sources": [
+    "https://www.thepromenadetowers.com/apartments/ca/los-angeles/pet-friendly",
+    "https://www.zillow.com/homedetails/123-S-Figueroa-St-215-Los-Angeles-CA-90012/2052853962_zpid"
+   ],
+   "targets": [
+    "Promenade Towers"
+   ]
+  },
+  {
+   "name": "Ocean Center (residences)",
+   "severity": "warn",
+   "issue": "The 2-months-free special requires moving in by 12/31, which is before a late-January move-in. No prices are posted.",
+   "sources": [
+    "https://www.oceancenterapartments.com/Floor-Plans.aspx"
+   ],
+   "targets": [
+    "Ocean Center (residences)"
+   ]
+  }
+ ],
+ "missed": "1. No management or code-compliance check on any survivor. Neither pass checked BBB, lawsuits, LAHD code-enforcement cases or LADBS violations. I did not do it either: the LAHD and LADBS lookups need form searches, and I stayed read-only. This matters most for small-landlord units where the renter deals directly with the owner: 3430 11th Ave, 2022 7th Ave #B, 1809 S Manhattan, 509 S Grand View, 1355 1/2 W Vernon, 1111 Orizaba, 620 Linden.\n\n2. The enclosed bedroom is unverified for nearly every survivor, which is a hard requirement. Only 3430 11th Ave, Trademark, Urban Village, 1107 E Broadway, 2022 7th Ave B, Willow Brook and 1266 3/4 Kingsley carry a 'yes', and most of those rest only on a '1 bedroom' label.\n\n3. 'Cats yes' and 'in-unit W/D yes' mostly rest on Zillow search filters, not on listing text. The passes treated a filter match as confirmation. Cat limits (one cat), cat rent and per-unit W/D (several buildings say 'select units') were rarely read.\n\n4. Parking and cat rent were left blank for most near-budget units. On large DTLA buildings they add $150–250 a month, which turns 'qualifies' into 'fails': Olympic and 1000 Grand both fail once Windsor's $75 pet rent and $150 parking are counted.\n\n5. Special terms were rarely checked for minimum lease length (13, 14, 15 or 18 months), move-in deadlines (Ocean Center by 12/31), or 'select units' wording.\n\n6. Essex's mandatory-fee PDF was not read for Avant.\n\n7. Income-restricted labels on RentCafe (Wilshire Valencia, One Santa Fe) were not tied to specific units.\n\n8. The Rosemont Heights square footage conflict (575 vs 700 sq ft) went unnoticed.\n\n9. Whether the units are available for a late-January move-in was not checked for most survivors. Many say 'available now', which may mean paying rent from December or losing the unit.\n\nPages I could not read (403): Apartments.com, ApartmentIQ, and the Windsor floor-plan pages. Fee figures for those came from search snippets."
+}

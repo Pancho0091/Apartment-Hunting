@@ -1,0 +1,30 @@
+{
+ "sites": [
+  {
+   "site": "HotPads",
+   "status": "read",
+   "searched": "1BR, cats, in-unit laundry, max $2,300, 700+ sq ft filters (and without sq ft) for Long Beach, Los Angeles (2 pages), Signal Hill (0 results), Orange County, Santa Ana, Anaheim; opened ~25 building/unit pages. Filtered URL format: ?beds=1-1&sqft=700-&pets=cats&laundry=inUnit&price=0-2300"
+  },
+  {
+   "site": "Trulia",
+   "status": "read",
+   "searched": "1BR, cats, 700+ sq ft, max $2,300 (Trulia has no in-unit laundry URL filter, so laundry was checked on each detail page) for Long Beach (39), Signal Hill (0), Los Angeles pages 1-5, and OC cities (Santa Ana, Anaheim, Costa Mesa, Garden Grove, Huntington Beach rendered; 20 more OC cities via server pages). Several in-unit W/D finds dropped for street-parking-only: 142 Bonito Ave #148 and 1221 E 1st St #2 (Long Beach), 1404 N Sierra Bonita Ave #1/2 (no parking)."
+  },
+  {
+   "site": "Realtor.com",
+   "status": "read",
+   "searched": "1BR, cats, 700+ sq ft, max $2,300 for Long Beach (62 listings), Los Angeles pages 1-4, Signal Hill, and 19 OC cities (~363 detail pages scanned for in-unit washer/dryer). Dropped 375 Atlantic Ave #407 Long Beach (W/D but on-street parking only) and 453 W 7th St #4 (common laundry)."
+  },
+  {
+   "site": "Facebook Marketplace",
+   "status": "read (existing session, read-only; nothing clicked besides listings)",
+   "searched": "LA property rentals with $1,600-2,300, 1 bed, in-unit laundry, cat-friendly (with and without 700+ sq ft); the Long Beach location URL redirected to an unfiltered page. Opened 6 listings: all were rooms, no-pets, no in-unit laundry, or Valley/out-of-area. No qualifying finds."
+  },
+  {
+   "site": "Reddit (r/LArentals, r/AskLosAngeles, r/longbeach, r/orangecounty)",
+   "status": "blocked",
+   "searched": "The browser refused old.reddit.com ('Claude cannot access this site'), and WebFetch also refused it. Fallback web searches with site:reddit.com for Sawyer, Arden, Hummingbird, Berendo, 4024 Ursula, Urban Village, Griffis Pine Avenue and Oceanaire returned no Reddit threads."
+  }
+ ],
+ "reddit_intel": []
+}

@@ -1,6 +1,6 @@
 # Apartment Search 2027
 
-Markets: **Los Angeles** (297 listings, 46 neighborhoods), **Seattle** (20 / 15) and **New York** (11 / 17),
+Markets: **Los Angeles** (317 listings, 46 neighborhoods), **Seattle** (20 / 15) and **New York** (11 / 17),
 switchable with the tabs at the top of the tool. Same requirements everywhere.
 
 A web app for finding a 1BR in LA, Long Beach and Orange County before The Jayne lease ends on
@@ -37,6 +37,15 @@ browser; use Export / Import at the bottom of the page to back them up or move t
   missing requirements and reason) and `raw/` (search, due-diligence and red-team outputs). `build_data.py`
   merges them last: matching listings are updated, new ones added near their neighborhood's center, and
   ruled-out buildings fail with the reason. The "December picks" chip shows only these listings.
+- `data/research/refresh-2026-12-18/` — the Dec 18 re-check: 211 listings (the 50 December picks and every older
+  listing at $2,600 or less that had not failed cats or laundry) re-checked by five agents, a second pass that
+  re-verified every changed or passing claim, and a red team (`refresh.json`, `redteam.json`); 20 new finds from
+  HotPads, Trulia and Realtor.com, geocoded (`finds.json`); which sites could be read (`sites.json` — Reddit was
+  blocked, Facebook Marketplace gave nothing new). `build_data.py` applies it after the December merge: a cat or
+  laundry "yes" counts only when the second pass confirmed it; refuted, delisted and red-team "kill" listings are
+  ruled out; red-team warnings go to "Watch out for". Listing drawers show a "Re-check, Dec 18" section and the
+  "Recent finds" chip shows the new finds.
+- `data/research/dec2026/geocoded.json` — street-address coordinates for the 50 December listings (US Census geocoder).
 - `data/research/` — raw research: neighborhood reports (`out_*`), requirement checks (`verified_*`),
   resident reviews (`reviews_out_*`).
 - `scripts/build_data.py` — merges the above: `python3 -I scripts/build_data.py data/research`.

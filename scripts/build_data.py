@@ -223,6 +223,113 @@ def apply_geocodes(buildings, path):
     print(f"Geocoded: {moved} listings placed at their street address")
 
 
+REFRESH_DIR = "refresh-2026-12-18"
+REFRESH_DATE = "2026-12-18"
+VERIFIED = ("confirmed", "corrected")
+
+
+def _num(v):
+    return v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+
+
+def _apply_recheck(b, r):
+    """Copy one re-checked listing onto a building. A requirement becomes 'yes' only when the second pass
+    confirmed or corrected the claim; a 'no' always applies; otherwise an unknown stays 'unclear'."""
+    verified = r.get("verdict") in VERIFIED
+    for k_src, k in (("base_rent", "base_rent"), ("effective_rent", "effective_rent"), ("sqft", "sqft"),
+                     ("parking_per_month", "parking_fee")):
+        if _num(r.get(k_src)) is not None:
+            b[k] = r[k_src]
+    if isinstance(r.get("special"), str) and r["special"].strip().lower() not in ("", "none", "no special"):
+        b["special"] = r["special"]
+    req = b.setdefault("req", {})
+    for k_src, k in (("cats", "cats"), ("washer_dryer", "wd"), ("bedroom", "bedroom"), ("parking", "parking")):
+        v = r.get(k_src)
+        if v == "no":
+            req[k] = "no"
+        elif v == "yes" and verified:
+            req[k] = "yes"
+        elif req.get(k) is None:
+            req[k] = "unclear"
+    if r.get("listing_url"):
+        b["listing_url"] = r["listing_url"]
+    srcs = [s for s in (r.get("sources") or []) + (r.get("verify_sources") or []) if isinstance(s, str)]
+    b["sources"] = list(dict.fromkeys(srcs + (b.get("sources") or [])))
+    b["recheck"] = {k: r.get(k) for k in ("still_listed", "verdict", "verdict_reason", "evidence", "cat_policy",
+                                           "pet_rent", "available", "restricted")}
+    b["recheck"]["on"] = REFRESH_DATE
+    b["checked_on"] = REFRESH_DATE
+    reason = None
+    if r.get("verdict") == "refuted":
+        reason = "Second pass refuted it: " + (r.get("verdict_reason") or "")
+    elif r.get("still_listed") == "no":
+        reason = "No longer listed when re-checked. " + (r.get("evidence") or "")
+    elif r.get("restricted") == "yes" and verified:
+        reason = "Income- or age-restricted. " + (r.get("verdict_reason") or "")
+    if reason and not b.get("ruled_out"):
+        b["ruled_out"] = {"reason": reason.strip(), "missing": None, "price": None, "on": REFRESH_DATE}
+
+
+def apply_refresh(buildings, areas):
+    """Dec 18 2026 re-check: two research passes and a red team over 211 listings, plus 20 new finds from
+    HotPads, Trulia and Realtor.com (data/research/refresh-2026-12-18/)."""
+    d = RESEARCH / REFRESH_DIR
+    if not (d / "refresh.json").exists():
+        return
+    by_id = {b["id"]: b for b in buildings}
+    by_name = {b["name"]: b for b in buildings}
+    area_by_id = {a["id"]: a for a in areas}
+    n = 0
+    for r in json.loads((d / "refresh.json").read_text(encoding="utf-8")):
+        b = by_id.get(r.get("id")) or by_name.get(r["name"])
+        if b is not None:
+            _apply_recheck(b, r)
+            n += 1
+    added = 0
+    for r in json.loads((d / "finds.json").read_text(encoding="utf-8")):
+        if r["name"] in by_name:
+            continue
+        a = area_by_id.get(r.get("area_id")) or {}
+        b = {
+            "id": slug(r["name"]), "name": r["name"], "address": r.get("address"), "area_id": a.get("id"),
+            "region": a.get("region"), "lat": r.get("lat"), "lng": r.get("lng"),
+            "location_note": "Placed at its street address (US Census geocoder, Dec 18 2026); filed under the nearest scored neighborhood.",
+            "sqft": None, "base_rent": None, "effective_rent": None, "special": None, "parking_fee": None,
+            "year_built": None, "req": {}, "packages_detail": None, "ac_evidence": None, "red_flags": "", "internet": None,
+            "notes": "", "listing_url": None, "sources": [],
+            "reviews": {"reputation_score": None, "confidence": "low", "complaints": [], "praise": [], "dealbreakers": "",
+                        "recent_trend": "unknown", "management": {"score": None, "summary": ""}},
+            "source": "claude", "landlord": "company", "my_status": "new", "my_note": "", "detail": {}, "detail_sources": [],
+            "required_fees_total": None, "batch": "dec18-find",
+            "dec": {"tier": "New find, Dec 18 (" + (r.get("source_site") or "listing site") + ")", "cat_policy": r.get("cat_policy"),
+                    "available": r.get("available"), "why": r.get("evidence"), "check_notes": r.get("verdict_reason"),
+                    "est_monthly_cost": None, "cost_includes_parking": False, "to_confirm": None, "reviews": None,
+                    "legal": None, "crime": None, "pet_rent": r.get("pet_rent")},
+        }
+        _apply_recheck(b, r)
+        buildings.append(b)
+        by_name[b["name"]] = b
+        added += 1
+    killed = warned = 0
+    rt = json.loads((d / "redteam.json").read_text(encoding="utf-8"))
+    for f in rt["flags"]:
+        for t in f["targets"]:
+            b = by_name.get(t)
+            if b is None:
+                continue
+            if f["severity"] == "kill":
+                b["ruled_out"] = {"reason": "Red team: " + f["issue"], "missing": None, "price": None, "on": REFRESH_DATE}
+                if "scam" in f["issue"].lower():
+                    b["scam_flags"] = f["issue"]
+                killed += 1
+            else:
+                prev = b.get("red_flags")
+                prev = "; ".join(map(str, prev)) if isinstance(prev, list) else (prev or "")
+                b["red_flags"] = "Red team (Dec 18): " + f["issue"] + ("\n\n" + prev if prev else "")
+                warned += 1
+    print(f"Dec 18 refresh: {n} re-checked, {added} new finds, red team {killed} ruled out / {warned} warnings")
+
+
 def apply_december(buildings, areas):
     """Merge the Dec 2026 sweeps: update matching listings, add new ones, flag ruled-out buildings."""
     d = RESEARCH / DEC_DIR
@@ -505,6 +612,7 @@ def main():
 
     apply_december(buildings, areas)
     apply_geocodes(buildings, RESEARCH / DEC_DIR / "geocoded.json")
+    apply_refresh(buildings, areas)
     add_freeway_distance(buildings, areas)
 
     (ROOT / "data/buildings.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")

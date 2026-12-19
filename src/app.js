@@ -304,7 +304,7 @@
   const areaName = b => { const a = S.areaById.get(b.area_id); return a ? a.name : ""; };
   /* Shown place name; never guesses a region the listing does not have (regionOf defaults for filtering only). */
   const whereText = b => areaName(b) || b.region || "Neighborhood not set";
-  const isNew = b => b.batch === "dtla-nov05";   // latest search round
+  const isNew = b => b.batch === "dec18-find";   // latest search round (Dec 18 HotPads / Trulia / Realtor.com sweep)
   /* Downtown LA focus: the DTLA sub-districts plus Little Tokyo and Chinatown (LA market only). */
   const isDTLA = b => { const n = areaName(b); return n.startsWith("Downtown LA") || n === "Little Tokyo" || n === "Chinatown"; };
   /* Downtown guide places: "area:<id>" (a scored neighborhood) or "sub:<name>" (a sub-district that is not a scored
@@ -2475,6 +2475,10 @@
     const rows = pairs.filter(([, v]) => v != null && v !== "" && v !== false);
     return rows.length ? h("dl", { class: "kv" }, ...rows.flatMap(([k, v]) => [h("dt", { text: k }), v instanceof Node ? h("dd", null, v) : h("dd", { text: String(v) })])) : null;
   }
+  const RECHECK_LISTED = { yes: "Yes", no: "No", unclear: "Could not tell" };
+  const RECHECK_VERDICT = { confirmed: "Confirmed", corrected: "Corrected (values above are the corrected ones)", refuted: "Refuted",
+    unverifiable: "Could not be re-verified; treat cat and laundry claims as not confirmed", "not re-checked": "Not re-checked (nothing changed)" };
+  const fmtShort = iso => { const d = new Date(iso + "T12:00:00"); return isNaN(d) ? iso : d.toLocaleDateString("en-US", { month: "short", day: "numeric" }); };
   const section = (title, ...body) => h("section", { class: "dsec" }, h("h3", { class: "dsec-title" }, h("span", { text: title })), ...body);
   function sources(list, label) {
     if (!list || !list.length) return null;
@@ -2513,7 +2517,7 @@
   }
   const REQ_DETAIL = {
     wd: b => null,
-    cats: b => (b.dec && b.dec.cat_policy) || dget(b, "pets", "limits") || null,
+    cats: b => (b.dec && b.dec.cat_policy) || (b.recheck && b.recheck.cat_policy) || dget(b, "pets", "limits") || null,
     bedroom: b => reqVal(b, "bedroom") === "unclear" ? "Ask whether the bedroom has full walls and a door (not a loft, alcove or sliding panels)." : null,
     parking: b => b.parking_fee ? money(b.parking_fee) + "/mo" : reqVal(b, "parking") === "yes" ? "Available, fee unknown" : null,
   };
@@ -2625,6 +2629,13 @@
           ["Why", b.dec.why], ["Red-team flags", b.dec.check_notes], ["Ask before touring", b.dec.to_confirm],
           ["Cats", b.dec.cat_policy], ["Reviews", b.dec.reviews], ["Legal / violations", b.dec.legal],
           ["Crime nearby", b.dec.crime], ["Available", b.dec.available],
+        ])) : null,
+      b.recheck ? section("Re-check, " + fmtShort(b.recheck.on),
+        kv([
+          ["Still listed", RECHECK_LISTED[b.recheck.still_listed] || null],
+          ["Second pass", b.recheck.verdict ? RECHECK_VERDICT[b.recheck.verdict] || b.recheck.verdict : null],
+          ["What we found", b.recheck.evidence], ["Second-pass note", b.recheck.verdict_reason],
+          ["Cats", b.recheck.cat_policy], ["Available", b.recheck.available],
         ])) : null,
       section("My notes",
         h("div", { class: "notes-card" },
