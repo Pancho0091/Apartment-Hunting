@@ -301,6 +301,26 @@ def _add_listing(r, buildings, by_name, area_by_id, batch, tier):
     return 1
 
 
+BATCH_DATES = {"dtla-nov05": "2026-11-05"}
+
+
+def apply_text_ruled_out(buildings):
+    """Some research rounds (the Nov 5 Downtown search) wrote "RULED OUT: <reason>" into red_flags without setting
+    ruled_out, so the app still counted those listings as passing. Turn that note into a real exclusion."""
+    n = 0
+    for b in buildings:
+        if b.get("ruled_out"):
+            continue
+        m = re.search(r"RULED OUT(\s*\(likely\))?:\s*([^\n]+)", str(b.get("red_flags") or ""))
+        if not m:
+            continue
+        reason = ("Likely: " if m.group(1) else "") + m.group(2).strip()
+        b["ruled_out"] = {"reason": reason, "missing": None, "price": None,
+                          "on": BATCH_DATES.get(b.get("batch"), b.get("checked_on"))}
+        n += 1
+    print(f"Research notes marked RULED OUT: {n} listings now excluded")
+
+
 def apply_refresh(buildings, areas):
     """Dec 18 2026 re-check: two research passes and a red team over 211 listings, plus 20 new finds from
     HotPads, Trulia and Realtor.com (data/research/refresh-2026-12-18/)."""
@@ -629,6 +649,7 @@ def main():
     apply_december(buildings, areas)
     apply_geocodes(buildings, RESEARCH / DEC_DIR / "geocoded.json")
     apply_refresh(buildings, areas)
+    apply_text_ruled_out(buildings)
     add_freeway_distance(buildings, areas)
 
     (ROOT / "data/buildings.json").write_text(json.dumps(buildings, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")

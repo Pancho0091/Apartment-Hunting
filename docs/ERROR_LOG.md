@@ -14,9 +14,10 @@ cause, fix, lesson, and a check that would catch it next time. Dated entries are
 | C-6 | Every geocode: the matched house number and street direction (N/S/E/W) equal the input's, when the input has them. | Habit |
 | C-7 | Before committing owner-supplied listings, every `listing_url` and `sources` entry is a string seen in the screenshot, paste or a tool result. | Habit |
 | C-8 | Before adding a top-level `const`/`function` to `src/app.js`, grep for the name; after every rebuild, open the HTML and read the console for errors. | Habit |
+| C-9 | After each build: no listing has "RULED OUT" in `red_flags` without a `ruled_out` field (`build_data.py` now enforces this for the "RULED OUT:" form). | Enforced in code (partly) |
 | C-4 | Ad-hoc Python on Windows runs as `python -I -X utf8`, never relying on `PYTHONIOENCODING` with `-I`. | Habit |
 
-Nothing is enforced in code yet.
+C-9 is enforced by `apply_text_ruled_out()` in `build_data.py` for notes that start "RULED OUT:"; other wordings still need the habit.
 
 ## Entries
 
@@ -77,3 +78,14 @@ Nothing is enforced in code yet.
 - **Fix:** removed mine and reused the existing `hostOf`, which also rejects non-http links.
 - **Lesson:** `app.js` is one big closure; any new top-level name can collide.
 - **Check:** C-8.
+
+### E-7 · 2026-12-18 · 22 listings marked "RULED OUT" in a note still counted as passing (found by Claude Code)
+- **What happened:** the Nov 5 Downtown search wrote "RULED OUT: <reason>" into `red_flags` for 22 listings but never
+  set `ruled_out`, which is the field the app uses to fail a listing. They showed as "needs checks", and the studio-only
+  Pacific Electric Lofts became the app's Top pick (match 100). Found while answering a question about its unit 715.
+- **Root cause:** the find8 merge in `build_data.py` copies `red_flags` text as-is; nothing turned a verdict written as
+  prose into the structured field. No check compared the two.
+- **Fix:** `apply_text_ruled_out()` runs after every other merge and sets `ruled_out` from a "RULED OUT[ (likely)]:"
+  note (dated by batch: Nov 5). All 22 are now excluded; Seattle and New York had none.
+- **Lesson:** a verdict must live in the field the app reads, never only in free text.
+- **Check:** C-9.

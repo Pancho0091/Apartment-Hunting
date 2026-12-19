@@ -27611,7 +27611,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 82
+  "area_walk_score": 82,
+  "ruled_out": {
+   "reason": "1BR 901-923 sq ft list $2,877-$3,021 (Equity/ApartmentList/ApartmentAdvisor snapshots) — above $2,700 and no current special found.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "alloy",
@@ -27743,7 +27749,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 82
+  "area_walk_score": 82,
+  "ruled_out": {
+   "reason": "1BR A1 644 sq ft (<700) ~$3,017-3,037; 765 sq ft 1BR $3,698 (RentCafe). Even with Redfin '10 weeks free' the 700+ plan nets ~$3,000.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "brick-lofts",
@@ -27874,7 +27886,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 82
+  "area_walk_score": 82,
+  "ruled_out": {
+   "reason": "1BR 1,020-1,480 sq ft but asking ~$2,953-$3,622 — above $2,700.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "barker-block-lofts-510-530-s-hewitt-st",
@@ -28005,7 +28023,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 82
+  "area_walk_score": 82,
+  "ruled_out": {
+   "reason": "owner-rented 1BR lofts ~1,050-1,300+ sq ft at $3,000-$4,000 (e.g., #510 $3,495, #411 $3,400).",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "molino-lofts-500-527-molino-st",
@@ -28136,7 +28160,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 82
+  "area_walk_score": 82,
+  "ruled_out": {
+   "reason": "500 Molino 1BR lofts $3,600-$9,950; 527 Molino 1BR either 650 sq ft or $3,350+.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "toy-factory-lofts",
@@ -28266,7 +28296,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 82
+  "area_walk_score": 82,
+  "ruled_out": {
+   "reason": "1BR #302 773 sq ft at $3,100-3,300; larger units $4,800+. 1924 building converted 2006; one unit noted forced-air heat only. No Biscuit Company Lofts rentals found.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "mikado-little-tokyo",
@@ -28395,7 +28431,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "very small units (not a true 700+ sq ft 1BR) per Redfin snippet; 'up to 1 month free'.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "park-east",
@@ -29984,7 +30026,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Likely: VeryApt lists a building laundry room and Lucid lists only a dishwasher under laundry amenities — in-unit W/D appears absent.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "bunker-hill-towers-condo-rentals",
@@ -30117,7 +30165,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Likely: ApartmentList FAQ says the building does not offer in-unit laundry for 1BRs; only a 2BR listing showed W/D.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "tenten-wilshire",
@@ -30381,7 +30435,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "1BR $3,325-$3,685 (Related Rentals $3,500/$3,595 with unspecified 'special offer') — far over budget.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "the-grand-by-gehry",
@@ -30512,7 +30572,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "1BR $3,455-$4,705 (701-788 sq ft); even up to 8 wks free + $1,000 doesn't reach budget. In-unit W/D confirmed.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "the-elysian",
@@ -30643,7 +30709,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 90
+  "area_walk_score": 90,
+  "ruled_out": {
+   "reason": "1BR $3,300-$3,800 (856-892 sq ft); only an undated $500-off; also Echo Park edge rather than DTLA proper.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "255-grand",
@@ -30774,7 +30846,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Zillow says shared building laundry — no in-unit W/D. No 1BR price found.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "801-s-grand-ave-condo-tower",
@@ -30904,7 +30982,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Only 2BR rentals found (e.g. #1611 $4,700); 1985 tower — no 1BR in budget surfaced.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "title-guarantee-lofts-tala-local-at-title-guarantee",
@@ -32917,7 +33001,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "Apartments.com building page says no in-unit laundry or shared facilities. Some listings stale/expired.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "textile-building-lofts",
@@ -33047,7 +33137,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "1BR ≥700 sf only at $2,900-3,000, above the $2,700 collection cap. W/D/AC not checked.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "barker-block-owner-rented-condos",
@@ -33178,7 +33274,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 82
+  "area_walk_score": 82,
+  "ruled_out": {
+   "reason": "every ≥700 sf 1BR seen is $3,100+; only sub-700 unit at $2,500. Arts District (outside this territory).",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "pacific-electric-lofts",
@@ -33189,9 +33291,9 @@
   "lat": 34.0455,
   "lng": -118.2493,
   "location_note": "approximate coordinates from street address (not geocoded by a tool)",
-  "sqft": 1397,
-  "base_rent": 1727,
-  "effective_rent": 1727,
+  "sqft": 838,
+  "base_rent": 2017,
+  "effective_rent": 2017,
   "special": null,
   "parking_fee": 175,
   "year_built": null,
@@ -33202,7 +33304,7 @@
    "parking": "unclear",
    "packages": "unclear",
    "cats": "unclear",
-   "bedroom": "unclear"
+   "bedroom": "no"
   },
   "packages_detail": null,
   "ac_evidence": null,
@@ -33211,6 +33313,7 @@
   "notes": "Plan Studio lofts only; sqft: up to ~1,397. Apartments.com lists studio plans only ($1,727-$3,067). Seen on 2026-11-05 (search snippets).",
   "listing_url": "https://www.apartments.com/pacific-electric-lofts-los-angeles-ca/8lkdep3",
   "sources": [
+   "Pacific Electric Lofts leasing page, unit 715 (screenshot supplied by the owner, 2026-12-18)",
    "https://www.essexapartmenthomes.com/apartments/pacific-electric-lofts/amenities",
    "https://www.rentable.co/los-angeles-ca/pacific-electric-lofts",
    "https://www.apartments.com/pacific-electric-lofts-los-angeles-ca/8lkdep3"
@@ -33314,15 +33417,21 @@
   "freeway_band": "under 1 mi",
   "area_walk_score": 95,
   "recheck": {
-   "still_listed": "unclear",
-   "verdict": "unverifiable",
-   "verdict_reason": "Not rechecked. The current 1BR price is unknown.",
-   "evidence": "Web-search snippets of the Essex page and aggregators show in-home washer/dryer, parking at $175/month (unassigned or assigned covered), and cats allowed at $50/month. A direct fetch of the Essex page returned no content. The current 1BR price is unconfirmed, and the old $1,727 for 1,397 sq ft looks suspect.",
-   "cat_policy": "Snippets: cats allowed, $50/month cat rent, $500 deposit, up to 2 pets, spay/neuter required (unverified)",
-   "pet_rent": 50,
-   "available": null,
+   "still_listed": "yes",
+   "verdict": "from listing",
+   "verdict_reason": "From the owner's screenshot of the leasing page. It is a studio, so it fails the enclosed-bedroom requirement. Washer/dryer and cats are still unconfirmed for this building.",
+   "evidence": "Leasing page: Floor 7, Unit #715, Studio / 1 Bath, 838 sq ft, starting base rent $2,017 (12-month lease, move-in Jan 5, 2027), deposit $600, available now. The price is base rent only: utilities, parking, storage, Wi-Fi and pets are extra. The unit faces E 6th St near the Main St corner: by the street grid that side faces northeast (~40°), looking at the 11-story Santa Fe Lofts across 6th St. Expect mostly indirect light (direct sun only on spring and summer mornings; none in January, when the low sun is blocked by the building across the street) and street noise from the 6th & Main corner (area quiet score 2/10).",
+   "cat_policy": null,
+   "pet_rent": null,
+   "available": "Unit 715 (floor 7): available now; quoted for a 12-month lease moving in Tue Jan 5, 2027; $600 deposit",
    "restricted": "unclear",
    "on": "2026-12-18"
+  },
+  "ruled_out": {
+   "reason": "only studio floor plans listed (no 1BR); in-unit W/D unclear.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
   }
  },
  {
@@ -34073,6 +34182,12 @@
    "available": null,
    "restricted": "unclear",
    "on": "2026-12-18"
+  },
+  "ruled_out": {
+   "reason": "1BR plans only ~609–613 sf (<700 sf). 2BR not checked for price.",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
   }
  },
  {
@@ -35480,6 +35595,12 @@
    "available": null,
    "restricted": "unclear",
    "on": "2026-12-18"
+  },
+  "ruled_out": {
+   "reason": "typical 1BR 650 sf (<700); 840 sf unit $3,300 (>$2,700)",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
   }
  },
  {
@@ -35738,7 +35859,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 92
+  "area_walk_score": 92,
+  "ruled_out": {
+   "reason": "over $2,700 (1BR $4,700–6,000)",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "825-south-hill",
@@ -35867,7 +35994,13 @@
   "detail_sources": [],
   "required_fees_total": null,
   "freeway_band": "under 1 mi",
-  "area_walk_score": 95
+  "area_walk_score": 95,
+  "ruled_out": {
+   "reason": "1BR <700 sf and >$2,700; reported fully leased",
+   "missing": null,
+   "price": null,
+   "on": "2026-11-05"
+  }
  },
  {
   "id": "30sixty",

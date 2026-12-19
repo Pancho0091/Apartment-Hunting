@@ -92,5 +92,33 @@
   "verify_sources": [],
   "source_site": "Apartments.com",
   "year_built": 2018
+ },
+ {
+  "name": "Pacific Electric Lofts",
+  "address": "610 S Main St, Los Angeles, CA 90014",
+  "area": "Downtown LA – Historic Core",
+  "still_listed": "yes",
+  "base_rent": 2017,
+  "effective_rent": 2017,
+  "special": null,
+  "sqft": 838,
+  "parking_per_month": null,
+  "pet_rent": null,
+  "cats": "unclear",
+  "cat_policy": null,
+  "washer_dryer": "unclear",
+  "bedroom": "no",
+  "parking": "unclear",
+  "restricted": "unclear",
+  "available": "Unit 715 (floor 7): available now; quoted for a 12-month lease moving in Tue Jan 5, 2027; $600 deposit",
+  "listing_url": null,
+  "sources": [
+   "Pacific Electric Lofts leasing page, unit 715 (screenshot supplied by the owner, 2026-12-18)"
+  ],
+  "evidence": "Leasing page: Floor 7, Unit #715, Studio / 1 Bath, 838 sq ft, starting base rent $2,017 (12-month lease, move-in Jan 5, 2027), deposit $600, available now. The price is base rent only: utilities, parking, storage, Wi-Fi and pets are extra. The unit faces E 6th St near the Main St corner: by the street grid that side faces northeast (~40°), looking at the 11-story Santa Fe Lofts across 6th St. Expect mostly indirect light (direct sun only on spring and summer mornings; none in January, when the low sun is blocked by the building across the street) and street noise from the 6th & Main corner (area quiet score 2/10).",
+  "verdict": "from listing",
+  "verdict_reason": "From the owner's screenshot of the leasing page. It is a studio, so it fails the enclosed-bedroom requirement. Washer/dryer and cats are still unconfirmed for this building.",
+  "verify_sources": [],
+  "source_site": "Pacific Electric Lofts leasing page"
  }
 ]
