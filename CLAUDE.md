@@ -32,4 +32,4 @@ A clean rebuild of unchanged inputs must produce no diff in `data/` or the HTML.
 
 ## Git
 - `main` is the working branch. Commit, then push only when the owner says so (pushing to a public repo publishes).
-- The GitHub default branch is still `ccr-45d5e85d-c568lv`, an old feature branch; it equals `main` as of 2026-12-18.
+- `main` is the GitHub default branch (switched from the old `ccr-45d5e85d-c568lv` on 2026-12-18).
